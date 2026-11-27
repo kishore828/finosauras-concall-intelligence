@@ -1,0 +1,65 @@
+# Companies tracked by the poller (assignment scope: 5-10 companies across sectors).
+# Identifiers verified against BSE/NSE quote pages and company filings (2026-11-27).
+defaults:
+  sector: null
+
+companies:
+  - name: Wipro Limited
+    nse_symbol: WIPRO
+    bse_code: "507685"
+    sector: Information Technology
+    aliases: [Wipro]
+
+  - name: HCL Technologies Limited
+    nse_symbol: HCLTECH
+    bse_code: "532281"
+    sector: Information Technology
+    aliases: [HCLTech, HCL]
+
+  - name: Tech Mahindra Limited
+    nse_symbol: TECHM
+    bse_code: "532755"
+    sector: Information Technology
+    aliases: [Tech Mahindra]
+
+  - name: Sun Pharmaceutical Industries Limited
+    nse_symbol: SUNPHARMA
+    bse_code: "524715"
+    sector: Pharmaceuticals
+    aliases: [Sun Pharma]
+
+  - name: Cipla Limited
+    nse_symbol: CIPLA
+    bse_code: "500087"
+    sector: Pharmaceuticals
+    aliases: [Cipla]
+
+  - name: Maruti Suzuki India Limited
+    nse_symbol: MARUTI
+    bse_code: "532500"
+    sector: Automobiles
+    aliases: [Maruti Suzuki]
+
+  - name: Mahindra & Mahindra Limited
+    nse_symbol: "M&M"
+    bse_code: "500520"
+    sector: Automobiles
+    aliases: [Mahindra and Mahindra, M&M]
+
+  - name: UltraTech Cement Limited
+    nse_symbol: ULTRACEMCO
+    bse_code: "532538"
+    sector: Cement
+    aliases: [UltraTech]
+
+  - name: ICICI Bank Limited
+    nse_symbol: ICICIBANK
+    bse_code: "532174"
+    sector: Banking
+    aliases: [ICICI Bank]
+
+  - name: Pidilite Industries Limited
+    nse_symbol: PIDILITIND
+    bse_code: "500331"
+    sector: Consumer & Chemicals
+    aliases: [Pidilite]

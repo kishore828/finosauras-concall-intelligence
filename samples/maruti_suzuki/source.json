@@ -1,0 +1,36 @@
+{
+  "company": "Maruti Suzuki India Limited",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-27",
+  "source_url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/pdf/company-reports/2026-2027/Transcript_earnings_call_Maruti_Suzuki_Q2_FY_27.pdf",
+  "source_domain": "www.marutisuzuki.com",
+  "pages": 13,
+  "speakers": 9,
+  "model": "zai-cli",
+  "provider": "zai_cli",
+  "grounding": {
+    "notes": [
+      "page corrected to 3 for a tldr item",
+      "page corrected to 3 for a tldr item",
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 5 for a revenue_profitability item",
+      "page corrected to 3 for a management_outlook item",
+      "page corrected to 2 for metric Company domestic market share",
+      "page corrected to 3 for metric Company export sales",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 2 for metric Fronx exports timeline",
+      "page corrected to 5 for metric Net Sales",
+      "page corrected to 5 for metric Net profit",
+      "page corrected to 3 for a risks item",
+      "page corrected to 5 for a risks item",
+      "page corrected to 4 for a strategic_initiatives item",
+      "page corrected to 4 for a strategic_initiatives item"
+    ],
+    "verdict": "pass",
+    "points_checked": 124,
+    "points_dropped": 0,
+    "numeric_checks_failed": 0,
+    "forward_look_checks_failed": 0
+  },
+  "disclaimer": "Transcript fetched from the company's official investor site; exchanges (NSE/BSE) were IP-blocked from the build sandbox, so this filing was ingested offline from the same document the exchange announcement points to."
+}

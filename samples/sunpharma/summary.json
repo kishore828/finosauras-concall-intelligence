@@ -1,0 +1,1133 @@
+{
+  "schema_version": "1.1",
+  "company": "Sun Pharmaceutical Industries Limited",
+  "nse_symbol": "SUNPHARMA",
+  "bse_code": "524715",
+  "scrip_code": "524715",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-30",
+  "source": "company-ir",
+  "source_url": "https://sunpharma.com/wp-content/uploads/2026/11/FY27-Q2-Earnings-Call-Transcript.pdf",
+  "tldr": [
+    {
+      "point": "Q2 FY27 consolidated sales reached INR1,61,000 million, marking an 11.8% YoY growth, with an 80.8% gross margin and an EBITDA margin of 29.3%.",
+      "evidence": "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26. Gross margin was at 80.8% for the quarter... EBITDA margins came in at 29.3%.",
+      "page": 2
+    },
+    {
+      "point": "US business sales declined by 8.2% to USD455 million primarily due to lenalidomide erosion, and Ilumya faced a growth slowdown in the US.",
+      "evidence": "Overall, the US business reported sales of USD455 million for the quarter, declining by 8.2%. This decline is largely due to lenalidomide erosion.",
+      "page": 4
+    },
+    {
+      "point": "Management maintains its high single-digit top-line growth guidance and expects full-year R&D spend to reach the 6% to 7% range following a ramp-up in H2.",
+      "evidence": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year.",
+      "page": 7
+    },
+    {
+      "point": "Key risks include lenalidomide-related high base comparisons, a voluntary recall of 11 ophthalmology products, and a temporary halt at the Assam manufacturing plant.",
+      "evidence": "Please note that Q2 FY26 had some benefit from lenalidomide sales.",
+      "page": 2
+    }
+  ],
+  "key_developments": [
+    {
+      "point": "The Organon acquisition is subject to the satisfaction of remaining customary closing conditions and remains on track to close by early 2027.",
+      "evidence": "The Organon acquisition is subject to satisfaction of the remaining customary closing conditions and is on track to close by early 2027.",
+      "page": 2
+    },
+    {
+      "point": "Sun Pharma successfully completed the subscription of its debut NCD issue.",
+      "evidence": "The successful subscription of Sun Pharma's debut NCD issue underscores the strength of its credit profile and the broad investor confidence in the company's financial position.",
+      "page": 3
+    },
+    {
+      "point": "Ilumya approved in the US for the treatment of adults with active psoriatic arthritis, with a soft launch planned in November and full launch in following months.",
+      "evidence": "We are pleased to note that Ilumya is now approved in the US for the treatment of adults with active psoriatic arthritis. [...] We are planning for a soft launch in November with a full launch in the following months.",
+      "page": 3
+    },
+    {
+      "point": "Partnership with LIB Therapeutics strengthened the innovative medicine portfolio, adding Lerodalcibep for the PCSK9 market outside US and China.",
+      "evidence": "During the quarter, partnership with LIB Therapeutics strengthened our innovative medicine portfolio and expanded our presence in the rapidly growing PCSK9 market outside US and China. Lerodalcibep adds to a differentiated once-monthly therapy",
+      "page": 3
+    },
+    {
+      "point": "Organon acquisition integration planning progressing; regulatory approvals secured in majority of regions, on track to close in Q4 of FY27.",
+      "evidence": "Regarding Organon, integration planning for the Organon acquisition continues to progress across functions and work streams in line with plan. [...] We are now on track to close the transaction as per earlier communicated timelines, that is Q4 of FY27.",
+      "page": 4
+    },
+    {
+      "point": "Unloxcyt elevated to a Category 2A preferred recommendation in NCCN guidelines for advanced CSCC.",
+      "evidence": "Unloxcyt's elevation to a Category 2A preferred recommendation in the NCCN guidelines reinforces its growing clinical relevance in advanced CSCC.",
+      "page": 4
+    },
+    {
+      "point": "Sun Pharma announced agreements with the US government to extend Most Favored Nation pricing to state Medicaid programs, delaying Section 232 tariffs on innovative products for over 2 years and exempting from GLOBE and GUARD Medicare models.",
+      "evidence": "As part of the agreement, Sun Pharma will extend Most Favored Nation pricing to state Medicaid programs. This agreement delays Section 232 tariffs on innovative products for over 2 years and exempts Sun Pharma from the GLOBE and GUARD Medicare models.",
+      "page": 5
+    },
+    {
+      "point": "Partner launched semaglutide generics in Brazil during the quarter.",
+      "evidence": "Our partner also launched semaglutide generics in Brazil during the quarter.",
+      "page": 5
+    },
+    {
+      "point": "Unloxcyt received an update to the NCCN guidelines designating it as a preferred agent.",
+      "evidence": "we recently had an update to the NCCN guidelines. And really, what that means now is Unloxcyt is a preferred agent",
+      "page": 7
+    },
+    {
+      "point": "Released long-term data for Unloxcyt showing durable efficacy and tolerability.",
+      "evidence": "we released long-term data with Unloxcyt. Not only was the efficacy impressive, but the tolerability... has been durable over time.",
+      "page": 7
+    },
+    {
+      "point": "Announced new data for Leqselvi showing durability of efficacy alongside speed.",
+      "evidence": "We also recently announced new data for Leqselvi... it also shows that in addition to the speed, we see a durability of the efficacy",
+      "page": 7
+    },
+    {
+      "point": "Ilumya expanding to a new indication for psoriatic arthritis as the only physician-administered IL-23 and quarterly HCP-administered product for rheumatologists.",
+      "evidence": "As it relates to psoriatic arthritis, it is a new indication for us. The benefits of the product remain the same. So Ilumya in treating psoriatic arthritis will be the only IL-23 that is physician administered",
+      "page": 8
+    },
+    {
+      "point": "Sun Pharmaceutical launched 5 new products in the US generic business during the quarter.",
+      "evidence": "Yes, you may have missed it, but I did share in my opening that we launched 5 new products this quarter, which led to the growth.",
+      "page": 10
+    },
+    {
+      "point": "Sun Pharma voluntarily recalled 11 ophthalmology products and voluntarily initiated a temporary cessation of manufacturing activities at its Assam plant, keeping the Indian regulator informed.",
+      "evidence": "there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities, and we have kept the Indian regulator informed about it.",
+      "page": 13
+    },
+    {
+      "point": "Nidlegy product is filed and awaiting approval; management understands it may have a useful place in treatment options for difficult-to-treat patients.",
+      "evidence": "So what I understand is that the product is filed and we are awaiting approval.",
+      "page": 15
+    },
+    {
+      "point": "PCSK9 inhibitor is already approved in the Europe market, and the company is in a prelaunch phase going through country-by-country pricing and reimbursement dossiers.",
+      "evidence": "In the Europe market, since it is already approved, that looks kind of a near-term opportunity for us.",
+      "page": 15
+    }
+  ],
+  "management_commentary": [
+    {
+      "point": "Welcomed participants and outlined the agenda for the Q2 FY27 earnings call, noting that consolidated financials will be referred to.",
+      "evidence": "Good evening, and a warm welcome to our second quarter FY27 earnings call... Today, the team will provide an update on the financial performance and business highlights for the quarter",
+      "page": 2,
+      "speaker": "Dr. Abhishek Sharma",
+      "tone": "neutral"
+    },
+    {
+      "point": "Presented the Q2 FY27 and H1 consolidated financial results, highlighting robust revenue growth, gross margin expansion, and a strong net cash balance sheet.",
+      "evidence": "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26. Gross margin was at 80.8% for the quarter... Balance sheet continues to be strong with a net cash of USD3.3 billion at the consolidated level.",
+      "page": 2,
+      "speaker": "Ms. Jayashree Satagopan",
+      "tone": "confident"
+    },
+    {
+      "point": "Discussed performance highlights of Global Innovative Medicine, highlighting growth across US and ex-US markets and new partnerships.",
+      "evidence": "Thank you, Jayashree. I shall first provide you an update on Global Innovative Medicine. In Q2 FY27, our Innovative Medicines sales were up 6.9% to reach USD356 million.",
+      "page": 3,
+      "speaker": "Kirti Ganorkar",
+      "tone": "confident"
+    },
+    {
+      "point": "Provided operational updates on the US business, noting lenalidomide erosion impact and actions taken to improve Ilumya growth.",
+      "evidence": "Thank you, Kirti. Let me share performance highlights for our US business. Overall, the US business reported sales of USD455 million for the quarter, declining by 8.2%.",
+      "page": 4,
+      "speaker": "Richard Ascroft",
+      "tone": "neutral"
+    },
+    {
+      "point": "R&D investments tracking lower in Q2 due to clinical trial subject recruitment timelines, with a pick-up expected in H2.",
+      "evidence": "These numbers are tracking lower than our intended R&D spend, but we expect the second half of the year to catch up some of this R&D spend.",
+      "page": 5,
+      "speaker": "Dilip Shanghvi",
+      "tone": "neutral"
+    },
+    {
+      "point": "Key interventions have been put in place alongside the psoriatic arthritis launch to return Ilumya to typical growth patterns over the next few quarters.",
+      "evidence": "We put key interventions in place already. And as I mentioned, those interventions, coupled with the launch in psoriatic arthritis, we believe will return Ilumya to more typical growth patterns.",
+      "page": 6,
+      "speaker": "Richard Ascroft",
+      "tone": "confident"
+    },
+    {
+      "point": "Feeling confident about both Leqselvi and Unloxcyt launches, with month-over-month share improvements.",
+      "evidence": "I think we feel confident about both of the launches... Already, we see month-over-month improvements in share.",
+      "page": 7,
+      "speaker": "Richard Ascroft",
+      "tone": "confident"
+    },
+    {
+      "point": "Expectation that R&D spend will significantly ramp up in subsequent quarters to meet overall full-year guidance.",
+      "evidence": "So what I said is that we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance",
+      "page": 8,
+      "speaker": "Dilip Shanghvi",
+      "tone": "neutral"
+    },
+    {
+      "point": "Acknowledged that the slowdown in Ilumya is due to a variety of factors including market conditions and execution, and noted interventions have been put in place while seeing plenty of opportunity particularly in Medicare patients.",
+      "evidence": "No, it's really a variety of things. I think there's a bit of market, but frankly, part of it is execution as well, and that's the intervention we put in place.",
+      "page": 9,
+      "speaker": "Richard Ascroft",
+      "tone": "neutral"
+    },
+    {
+      "point": "Stated that about one-third of plaque psoriasis patients also have comorbid psoriatic arthritis.",
+      "evidence": "What I can share is about one-third of patients with plaque psoriasis also have comorbid psoriatic arthritis.",
+      "page": 9,
+      "speaker": "Richard Ascroft",
+      "tone": "neutral"
+    },
+    {
+      "point": "Highlighted that the IL-23 class remains dominant and preferred among clinicians, and Ilumya is unique as an HCP-administered product supporting patients requiring extra care.",
+      "evidence": "The IL-23 class remains the dominant class and the preferred class amongst clinicians in treating psoriasis patients.",
+      "page": 10,
+      "speaker": "Richard Ascroft",
+      "tone": "confident"
+    },
+    {
+      "point": "Clarified that the loss of exclusivity for Ilumya is not in the foreseeable future.",
+      "evidence": "It's not in the foreseeable future, Shashank.",
+      "page": 10,
+      "speaker": "Abhishek Sharma",
+      "tone": "neutral"
+    },
+    {
+      "point": "Reported that Emerging Markets constant currency growth was 7.6% this quarter, driven by product launches across several markets.",
+      "evidence": "This quarter, we did a constant currency growth of 7.6%. And this was again driven by product launches across several markets.",
+      "page": 11,
+      "speaker": "Abhishek Sharma",
+      "tone": "neutral"
+    },
+    {
+      "point": "Explaining that the company guides for an overall R&D budget rather than specific product or market level details.",
+      "evidence": "You're asking for a level of detailing, which generally is not something that we share because we guide for an overall R&D budget.",
+      "page": 11,
+      "speaker": "Dilip Shanghvi",
+      "tone": "neutral"
+    },
+    {
+      "point": "Describing India business growth as robust, noting that 50% to 60% comes from volume plus new products and the rest from pricing.",
+      "evidence": "So what I'm trying to say, our growth is quite robust in terms of volume and we are growing by volume and new products. So almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+      "page": 12,
+      "speaker": "Kirti Ganorkar",
+      "tone": "confident"
+    },
+    {
+      "point": "Stating that product quality and patient safety are paramount and remedial actions are being taken for the Assam plant issue.",
+      "evidence": "I think what is most important for us is the product quality and patient safety. And we have taken a remedial action so that we can put everything in place shortly.",
+      "page": 13,
+      "speaker": "Kirti Ganorkar",
+      "tone": "neutral"
+    },
+    {
+      "point": "Discussed the uncertainty related to R&D and how they evaluate commercial potential based on targeted therapeutic outcomes and risk-adjusted probability of approval.",
+      "evidence": "So I think that is the uncertainty related to R&D because there is, let's say, theoretically, one potential of a product.",
+      "page": 13,
+      "speaker": "Dilip Shanghvi",
+      "tone": "neutral"
+    },
+    {
+      "point": "Confirmed that acquisition-related costs for the Organon transaction will continue until day 1 and could be back-ended as the transaction closes in Q4 of FY27.",
+      "evidence": "So the acquisition-relating cost will continue until day 1, and some of these could be back-ended, right?",
+      "page": 14,
+      "speaker": "Jayashree Satagopan",
+      "tone": "neutral"
+    },
+    {
+      "point": "Nidlegy is licensed only for Europe and a few other markets, so it will not be a comparable opportunity to Unloxcyt which is a global product.",
+      "evidence": "It will not be a comparable opportunity because of 2 reasons. One is that Unloxcyt for us is a global product.",
+      "page": 15,
+      "speaker": "Dilip Shanghvi",
+      "tone": "neutral"
+    },
+    {
+      "point": "Pricing and reimbursement dossier submission process in Europe usually takes anywhere from 6 months to 12 months depending on the market and queries.",
+      "evidence": "usually, this process goes from anywhere from 6 months to 12 months, depending on the market and depending on the dossier kind of queries",
+      "page": 16,
+      "speaker": "Kirti Ganorkar",
+      "tone": "neutral"
+    },
+    {
+      "point": "GLP-1 drugs perform phenomenally well worldwide; in India, it typically takes 3 to 4 years to build a new product.",
+      "evidence": "And usually, our experience is it takes 3, 4 years for you to build any new product. So GLP-1 will also go through that phase",
+      "page": 16,
+      "speaker": "Kirti Ganorkar",
+      "tone": "neutral"
+    },
+    {
+      "point": "Even capturing a few percentage of the total patients for semaglutide will still make it a very, very large product.",
+      "evidence": "even if you get a few percentage of the total patients, it's still going to be a very, very large product.",
+      "page": 16,
+      "speaker": "Dilip Shanghvi",
+      "tone": "confident"
+    },
+    {
+      "point": "Clarified that the previously mentioned cost of debt refers to the weighted average cost of debt of Organon, which includes older bonds issued at much lower rates.",
+      "evidence": "So first of all, when I spoke about the cost of debt, it is the weighted average cost of debt of Organon.",
+      "page": 17,
+      "speaker": "Jayashree Satagopan",
+      "tone": "neutral"
+    },
+    {
+      "point": "Explained that recently issued NCDs are for normal financing to repay current borrowings in rupees, whereas Organon financing is mostly in dollar and euro, making them not comparable.",
+      "evidence": "Secondly, the NCDs that we issued now is not part of transaction financing. This is part of our normal financing to repay some of our current borrowings.",
+      "page": 17,
+      "speaker": "Jayashree Satagopan",
+      "tone": "neutral"
+    }
+  ],
+  "financial_performance": [
+    {
+      "point": "Q2 FY27 sales reached INR1,61,000 million, growing 11.8% YoY, with gross margins at 80.8% due to a better product mix and favorable currency tailwinds.",
+      "evidence": "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26. Gross margin was at 80.8% for the quarter, higher than the same period last year, largely on account of a better product mix and favorable currency tailwinds.",
+      "page": 2
+    },
+    {
+      "point": "Q2 FY27 EBITDA stood at INR47,439 million (up 4.8% YoY) with an EBITDA margin of 29.3%, which was lower YoY due to lenalidomide sales benefits in Q2 FY26.",
+      "evidence": "EBITDA for the quarter was INR47,439 million, an increase of 4.8% over Q2 last year. EBITDA margins came in at 29.3%. EBITDA margins are lower year-on-year. Please note that Q2 FY26 had some benefit from lenalidomide sales.",
+      "page": 2
+    },
+    {
+      "point": "Q2 FY27 reported net profit after tax was INR19,885 million, adjusted net profit was INR31,620 million, and EPS was INR8.3 per share.",
+      "evidence": "Reported net profit after tax for Q2 FY27 was INR19,885 million, while adjusted net profit for the quarter was INR31,620 million. EPS for the quarter was INR8.3 per share.",
+      "page": 3
+    },
+    {
+      "point": "H1 sales were INR3,12,836 million (11% growth YoY), gross margin was 80.6%, EBITDA was INR91,616 million (3.8% growth YoY), EBITDA margin was 29.1%, and adjusted net profit was INR62,515 million.",
+      "evidence": "For the first half, sales were at INR3,12,836 million, registering a growth of 11% over the first half last year. Gross margin was at 80.6% for the first half. EBITDA for the first half was INR91,616 million... adjusted net profit for H1 was INR62,515 million.",
+      "page": 3
+    },
+    {
+      "point": "Consolidated investments towards R&D for Q2 FY27 stood at INR7,784 million, representing 4.8% of sales, with Innovative R&D accounting for 32.4% of total R&D spend.",
+      "evidence": "Consolidated investments towards R&D for Q2 '27 stands at INR7,784 million or 4.8% of sales. Innovative R&D accounted for 32.4% of our total R&D spend.",
+      "page": 5
+    }
+  ],
+  "revenue_profitability": [
+    {
+      "point": "Q2 FY27 sales grew 11.8% YoY to INR1,61,000 million with an 80.8% gross margin.",
+      "evidence": "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26. Gross margin was at 80.8% for the quarter",
+      "page": 2
+    },
+    {
+      "point": "Q2 FY27 EBITDA was INR47,439 million with a 29.3% margin; adjusted EBITDA growth outpaced revenue growth when excluding prior year lenalidomide sales.",
+      "evidence": "EBITDA for the quarter was INR47,439 million, an increase of 4.8% over Q2 last year. EBITDA margins came in at 29.3%... Adjusted for lenalidomide, EBITDA growth has outpaced revenue growth.",
+      "page": 3
+    },
+    {
+      "point": "Formulation revenue in Emerging Markets was USD350 million, up 7.6% over Q2 last year (7.4% constant currency growth), accounting for 20.7% of total consolidated revenue.",
+      "evidence": "Our formulation revenue in Emerging Markets were USD350 million, up by 7.6% over Q2 last year. The underlying growth in a constant currency term was 7.4%.",
+      "page": 5
+    },
+    {
+      "point": "Formulation revenues in Rest of the World were USD241 million, higher than Q2 last year, accounting for approximately 14.3% of consolidated revenue.",
+      "evidence": "Formulation revenues in Rest of the World for the quarter were USD241 million, higher than Q2 last year. Rest of the world markets accounted for approximately 14.3% of consolidated revenue.",
+      "page": 5
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Global Innovative Medicine",
+      "notes": "Sales up 6.9% to reach USD356 million, accounting for 21.1% of Sun sales for the quarter, driven by US and ex-US markets (Ilumya, Cequa, Odomzo).",
+      "evidence": "In Q2 FY27, our Innovative Medicines sales were up 6.9% to reach USD356 million. The business accounted for 21.1% of Sun sales for the quarter.",
+      "page": 3
+    },
+    {
+      "segment": "India Formulations",
+      "notes": "Sales were INR55,523 million, recording a growth of 17.3%, accounting for 34.5% of total consolidated sales for the quarter. Launched 15 new products in India.",
+      "evidence": "The sales of India formulations were INR55,523 million for the quarter, recording a growth of 17.3%. India sales accounted for 34.5% of total consolidated sales for the quarter. [...] For Q2 FY27, the company launched 15 new products in India.",
+      "page": 3
+    },
+    {
+      "segment": "US Business",
+      "notes": "Sales reported at USD455 million, declining by 8.2% due to lenalidomide erosion; grew 6.5% quarter-over-quarter; accounted for 27% of consolidated sales with 5 generic products launched.",
+      "evidence": "Overall, the US business reported sales of USD455 million for the quarter, declining by 8.2%. This decline is largely due to lenalidomide erosion. On a quarter-over-quarter basis, the US business has grown by 6.5%.",
+      "page": 4
+    },
+    {
+      "segment": "Emerging Markets",
+      "notes": "Formulation revenue reached USD350 million (up 7.6% YoY reported, 7.4% constant currency), driven by branded generics and Innovative Medicines such as Ilumya in Romania and Brazil, alongside a partner's semaglutide generics launch in Brazil.",
+      "evidence": "Our formulation revenue in Emerging Markets were USD350 million, up by 7.6% over Q2 last year... Innovative Medicine has been an important driver for growth in emerging markets, with Ilumya doing well",
+      "page": 5
+    },
+    {
+      "segment": "Rest of the World",
+      "notes": "Formulation revenues were USD241 million, higher than Q2 last year, representing approximately 14.3% of consolidated revenue.",
+      "evidence": "Formulation revenues in Rest of the World for the quarter were USD241 million, higher than Q2 last year. Rest of the world markets accounted for approximately 14.3% of consolidated revenue.",
+      "page": 5
+    },
+    {
+      "segment": "Emerging Market",
+      "notes": "Emerging Market business contributes almost 20% to total business, possessing capabilities and field force to promote products like PCSK9 to cardiologists in many markets.",
+      "evidence": "our Emerging Market business, which contributes almost 20% to total business. So there are many markets where we have capabilities and field force to promote product to cardiologists.",
+      "page": 8
+    },
+    {
+      "segment": "US Generic Business",
+      "notes": "US generic business went up on a quarter-on-quarter basis driven by the launch of 5 new products during the quarter.",
+      "evidence": "So it seems like this quarter, the US generic business probably on a quarter-on-quarter basis has gone up... Yes, you may have missed it, but I did share in my opening that we launched 5 new products this quarter, which led to the growth.",
+      "page": 10
+    },
+    {
+      "segment": "Emerging Markets (EM)",
+      "notes": "Achieved a constant currency growth of 7.6% this quarter, driven by product launches across several markets.",
+      "evidence": "This quarter, we did a constant currency growth of 7.6%. And this was again driven by product launches across several markets.",
+      "page": 11
+    },
+    {
+      "segment": "India Business",
+      "notes": "India business growth is broad-based across all 12 major therapeutic areas. IPM growing by 1.6% in volume while Sun Pharma grows by 6% in volume. 50% to 60% of growth comes from volume plus new products and the rest from pricing.",
+      "evidence": "India business growth is across therapy areas. So all the therapy areas we are present, like there are 12 major therapeutic areas where we are present... almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+      "page": 12
+    }
+  ],
+  "guidance": [
+    {
+      "point": "Organon transaction on track to close in Q4 of FY27.",
+      "evidence": "We are now on track to close the transaction as per earlier communicated timelines, that is Q4 of FY27.",
+      "page": 2,
+      "area": "revenue|margin|capex|...",
+      "timeline": "Q4 of FY27"
+    },
+    {
+      "point": "Company maintains the high single digit top line growth guidance given at the beginning of the year for FY27.",
+      "evidence": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year.",
+      "page": 7,
+      "area": "revenue",
+      "timeline": "FY27"
+    },
+    {
+      "point": "Expecting R&D spend to hit 6% to 7% guidance for the full year through a significant ramp up in subsequent quarters.",
+      "evidence": "is it fair to assume you're hitting the 6% to 7% guidance for the full year for R&D spend... So what I said is that we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance",
+      "page": 8,
+      "area": "R&D spend",
+      "timeline": "full year"
+    }
+  ],
+  "management_outlook": [
+    {
+      "point": "The balance sheet continues to remain strong, backed by a net cash position of USD3.3 billion at the consolidated level.",
+      "evidence": "Balance sheet continues to be strong with a net cash of USD3.3 billion at the consolidated level.",
+      "page": 3
+    },
+    {
+      "point": "Actions are in place to improve performance and anticipate further growth from US Innovative Medicines and the new psoriatic arthritis indication.",
+      "evidence": "We put actions in place to improve performance and anticipate further growth from these as well as the new psoriatic arthritis indication that Kirti mentioned earlier.",
+      "page": 4
+    },
+    {
+      "point": "Expects R&D spend to catch up in the second half of the year as clinical trial subject recruitment infrastructure is established.",
+      "evidence": "we expect the second half of the year to catch up some of this R&D spend.",
+      "page": 5
+    },
+    {
+      "point": "Ilumya growth expected to return to typical growth patterns over the next few quarters driven by interventions and psoriatic arthritis launch.",
+      "evidence": "we believe will return Ilumya to more typical growth patterns.",
+      "page": 6
+    },
+    {
+      "point": "Unloxcyt NCCN guideline update as a preferred agent will accelerate access and clinician confidence.",
+      "evidence": "Unloxcyt is a preferred agent, and that will really help us continue to accelerate access for patients and guide clinician confidence.",
+      "page": 7
+    },
+    {
+      "point": "New data releases for Unloxcyt and Leqselvi will act as catalysts to accelerate growth.",
+      "evidence": "So we believe both of those 2 things will be a catalyst for Unloxcyt and will continue to accelerate growth.",
+      "page": 7
+    },
+    {
+      "point": "Sales force training is underway on the updated package insert for Ilumya in psoriatic arthritis, with launch expected over coming months.",
+      "evidence": "we're training actually our sales force today on the updated package insert, and we'll be launching over the coming months.",
+      "page": 8
+    },
+    {
+      "point": "Acquisition-related costs will continue until day 1 and could be back-ended, with a full estimate as the transaction closes in Q4 of FY27.",
+      "evidence": "So the acquisition-relating cost will continue until day 1, and some of these could be back-ended, right? As we close the transaction in Q4 of FY27, we will have a full estimate",
+      "page": 14
+    },
+    {
+      "point": "Plan is to file for PCSK9 inhibitor approvals in all emerging markets as soon as possible, subject to local strategies and approval timelines.",
+      "evidence": "Our plan is to file in all the markets as soon as we can. But different countries have different approval time lines.",
+      "page": 16
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Sales (H1 FY27)",
+      "value": "INR3,12,836 million",
+      "change_yoy": "11%",
+      "period": "H1 FY27",
+      "context": "Consolidated H1 sales",
+      "evidence": "For the first half, sales were at INR3,12,836 million, registering a growth of 11% over the first half last year.",
+      "page": 3
+    },
+    {
+      "metric": "Gross margin (Q2 FY27)",
+      "value": "80.8%",
+      "change_yoy": "Higher than same period last year",
+      "period": "Q2 FY27",
+      "context": "Consolidated gross margin",
+      "evidence": "Gross margin was at 80.8% for the quarter, higher than the same period last year",
+      "page": 2
+    },
+    {
+      "metric": "Consolidated R&D investment",
+      "value": "INR7,784 million",
+      "change_yoy": "not specified",
+      "period": "Q2 '27",
+      "context": "Total consolidated R&D spend",
+      "evidence": "Consolidated investments towards R&D for Q2 '27 stands at INR7,784 million or 4.8% of sales.",
+      "page": 5
+    },
+    {
+      "metric": "EBITDA margin (Q2 FY27)",
+      "value": "29.3%",
+      "change_yoy": "Lower year-on-year",
+      "period": "Q2 FY27",
+      "context": "Consolidated EBITDA margin",
+      "evidence": "EBITDA margins came in at 29.3%. EBITDA margins are lower year-on-year.",
+      "page": 3
+    },
+    {
+      "metric": "Reported Net Profit after tax (Q2 FY27)",
+      "value": "INR19,885 million",
+      "change_yoy": "Not specified",
+      "period": "Q2 FY27",
+      "context": "Consolidated reported net profit after tax",
+      "evidence": "Reported net profit after tax for Q2 FY27 was INR19,885 million",
+      "page": 3
+    },
+    {
+      "metric": "EPS (Q2 FY27)",
+      "value": "INR8.3 per share",
+      "change_yoy": "Not specified",
+      "period": "Q2 FY27",
+      "context": "Consolidated EPS",
+      "evidence": "EPS for the quarter was INR8.3 per share.",
+      "page": 3
+    },
+    {
+      "metric": "Effective tax rate (Q2 FY27)",
+      "value": "28.3%",
+      "change_yoy": "Versus 24.7% in Q2 FY26",
+      "period": "Q2 FY27",
+      "context": "Consolidated effective tax rate",
+      "evidence": "Effective tax rate for the quarter was 28.3% versus 24.7% in Q2 FY26.",
+      "page": 3
+    },
+    {
+      "metric": "Net cash (Q2 FY27)",
+      "value": "USD3.3 billion",
+      "change_yoy": "Not specified",
+      "period": "Q2 FY27",
+      "context": "Consolidated net cash",
+      "evidence": "Balance sheet continues to be strong with a net cash of USD3.3 billion at the consolidated level.",
+      "page": 3
+    },
+    {
+      "metric": "Sun Pharma market share in India",
+      "value": "8.6%",
+      "change_yoy": null,
+      "period": "MAT September '26",
+      "context": "Ranked number 1 in over INR2,618 billion Indian pharmaceutical market",
+      "evidence": "Sun Pharma is ranked number 1 and holds 8.6% market share in over INR2,618 billion Indian pharmaceutical market as per Pharmarack MAT September '26. Corresponding market share for the previous period was 8.3%.",
+      "page": 4
+    },
+    {
+      "metric": "EBITDA (H1 FY27)",
+      "value": "INR91,616 million",
+      "change_yoy": "3.8%",
+      "period": "H1 FY27",
+      "context": "Consolidated H1 EBITDA",
+      "evidence": "EBITDA for the first half was INR91,616 million, registering a growth of 3.8% over the first half of last year.",
+      "page": 3
+    },
+    {
+      "metric": "EBITDA margin (H1 FY27)",
+      "value": "29.1%",
+      "change_yoy": "Not specified",
+      "period": "H1 FY27",
+      "context": "Consolidated H1 EBITDA margin",
+      "evidence": "EBITDA margin percentage was at 29.1%.",
+      "page": 3
+    },
+    {
+      "metric": "Adjusted net profit (H1 FY27)",
+      "value": "INR62,515 million",
+      "change_yoy": "Not specified",
+      "period": "H1 FY27",
+      "context": "Consolidated H1 adjusted net profit",
+      "evidence": "Adjusted net profit for H1 was INR62,515 million.",
+      "page": 3
+    },
+    {
+      "metric": "Emerging Markets formulation revenue",
+      "value": "USD350 million",
+      "change_yoy": "7.6%",
+      "period": "Q2",
+      "context": "Consolidated formulation revenue in Emerging Markets",
+      "evidence": "Our formulation revenue in Emerging Markets were USD350 million, up by 7.6% over Q2 last year.",
+      "page": 5
+    },
+    {
+      "metric": "Innovative Medicines sales share",
+      "value": "21.1%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Percentage of Sun sales for the quarter",
+      "evidence": "The business accounted for 21.1% of Sun sales for the quarter.",
+      "page": 3
+    },
+    {
+      "metric": "India formulations sales",
+      "value": "INR55,523 million",
+      "change_yoy": "17.3%",
+      "period": "Q2 FY27",
+      "context": "India formulations sales",
+      "evidence": "The sales of India formulations were INR55,523 million for the quarter, recording a growth of 17.3%.",
+      "page": 4
+    },
+    {
+      "metric": "India sales share",
+      "value": "34.5%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Percentage of total consolidated sales for the quarter",
+      "evidence": "India sales accounted for 34.5% of total consolidated sales for the quarter.",
+      "page": 4
+    },
+    {
+      "metric": "Indian pharmaceutical market size",
+      "value": "INR2,618 billion",
+      "change_yoy": null,
+      "period": "MAT September '26",
+      "context": "As per Pharmarack MAT September '26",
+      "evidence": "Sun Pharma is ranked number 1 and holds 8.6% market share in over INR2,618 billion Indian pharmaceutical market as per Pharmarack MAT September '26.",
+      "page": 4
+    },
+    {
+      "metric": "Sun Pharma growth rate in India",
+      "value": "15.1%",
+      "change_yoy": null,
+      "period": "September '26",
+      "context": "Pharmarack September '26 growth driven primarily by strong volume expansions",
+      "evidence": "Sun Pharma's 15.1% Pharmarack September '26 growth was driven primarily by strong volume expansions.",
+      "page": 4
+    },
+    {
+      "metric": "Sun volume growth",
+      "value": "6.7%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Compares favorably to IPM growth of 1.8%",
+      "evidence": "Sun volume growth was 6.7% for the quarter compares favorably to IPM growth of 1.8%.",
+      "page": 4
+    },
+    {
+      "metric": "IPM growth",
+      "value": "1.8%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Compared against Sun volume growth of 6.7%",
+      "evidence": "Sun volume growth was 6.7% for the quarter compares favorably to IPM growth of 1.8%.",
+      "page": 4
+    },
+    {
+      "metric": "US business sales sequential growth",
+      "value": "6.5%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Quarter-over-quarter growth",
+      "evidence": "On a quarter-over-quarter basis, the US business has grown by 6.5%.",
+      "page": 4
+    },
+    {
+      "metric": "US sales share",
+      "value": "27%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Percentage of consolidated sales for the quarter",
+      "evidence": "The US accounted for 27% of consolidated sales for the quarter",
+      "page": 4
+    },
+    {
+      "metric": "Emerging Markets constant currency formulation revenue growth",
+      "value": "7.4%",
+      "change_yoy": "not specified",
+      "period": "Q2",
+      "context": "Underlying growth in constant currency terms for Emerging Markets",
+      "evidence": "The underlying growth in a constant currency term was 7.4%.",
+      "page": 5
+    },
+    {
+      "metric": "Emerging Markets contribution to consolidated revenue",
+      "value": "20.7%",
+      "change_yoy": "not specified",
+      "period": "Q2",
+      "context": "Share of total consolidated revenue",
+      "evidence": "Emerging markets accounted for 20.7% of total consolidated revenue for Q2.",
+      "page": 5
+    },
+    {
+      "metric": "Rest of the World formulation revenue",
+      "value": "USD241 million",
+      "change_yoy": "higher than Q2 last year",
+      "period": "Q2",
+      "context": "Consolidated formulation revenue in Rest of the World",
+      "evidence": "Formulation revenues in Rest of the World for the quarter were USD241 million, higher than Q2 last year.",
+      "page": 5
+    },
+    {
+      "metric": "Rest of the World contribution to consolidated revenue",
+      "value": "14.3%",
+      "change_yoy": "not specified",
+      "period": "Q2",
+      "context": "Share of consolidated revenue approximately",
+      "evidence": "Rest of the world markets accounted for approximately 14.3% of consolidated revenue.",
+      "page": 5
+    },
+    {
+      "metric": "Consolidated R&D investment as a percentage of sales",
+      "value": "4.8%",
+      "change_yoy": "not specified",
+      "period": "Q2 '27",
+      "context": "R&D spend relative to sales",
+      "evidence": "Consolidated investments towards R&D for Q2 '27 stands at INR7,784 million or 4.8% of sales.",
+      "page": 5
+    },
+    {
+      "metric": "Innovative R&D spend share",
+      "value": "32.4%",
+      "change_yoy": "not specified",
+      "period": "Q2 '27",
+      "context": "Percentage of total R&D spend allocated to Innovative R&D",
+      "evidence": "Innovative R&D accounted for 32.4% of our total R&D spend.",
+      "page": 5
+    },
+    {
+      "metric": "Emerging Market business contribution to total business",
+      "value": "almost 20%",
+      "change_yoy": null,
+      "period": "current",
+      "context": "share of total business",
+      "evidence": "our Emerging Market business, which contributes almost 20% to total business.",
+      "page": 8
+    },
+    {
+      "metric": "Emerging Markets constant currency growth",
+      "value": "7.6%",
+      "change_yoy": null,
+      "period": "this quarter",
+      "context": "Driven by product launches across several markets",
+      "evidence": "This quarter, we did a constant currency growth of 7.6%. And this was again driven by product launches across several markets.",
+      "page": 11
+    },
+    {
+      "metric": "New product launches in US",
+      "value": "5",
+      "change_yoy": null,
+      "period": "this quarter",
+      "context": "Led to growth in the US generic business on a quarter-on-quarter basis",
+      "evidence": "I did share in my opening that we launched 5 new products this quarter, which led to the growth.",
+      "page": 10
+    },
+    {
+      "metric": "India IPM volume growth",
+      "value": "1.6%",
+      "change_yoy": "",
+      "period": "reported period",
+      "context": "Indian Pharmaceutical Market volume growth according to AWACS numbers",
+      "evidence": "if you have seen AWACS number, the IPM is growing by 1.6% in terms of volume",
+      "page": 12
+    },
+    {
+      "metric": "India business volume growth",
+      "value": "6%",
+      "change_yoy": null,
+      "period": "recent period referenced by analyst",
+      "context": "India business volume growth mentioned by analyst",
+      "evidence": "we are now seeing a 6% kind of a volume growth. So what is driving this volume growth?",
+      "page": 14
+    },
+    {
+      "metric": "India business growth contribution from volume and new products",
+      "value": "50% to 60%",
+      "change_yoy": "",
+      "period": "reported period",
+      "context": "Drivers of India business growth",
+      "evidence": "almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+      "page": 12
+    },
+    {
+      "metric": "Latest debt interest rate for Organon",
+      "value": "7.875%",
+      "change_yoy": null,
+      "period": "Latest raising",
+      "context": "From SEC filing of Organon",
+      "evidence": "I think I'm looking at the SEC filing of Organon, the latest debt that they raised was at 7.875%.",
+      "page": 17
+    },
+    {
+      "metric": "NCD issuance interest rate",
+      "value": "8.2%",
+      "change_yoy": null,
+      "period": "Latest",
+      "context": "Disclosure to the exchange regarding latest NCDs raised",
+      "evidence": "And then I think you guys also filed a disclosure to the exchange saying that the latest NCDs were raised at 8.2%.",
+      "page": 17
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "What is driving the growth slowdown for Ilumya in the US, what actions have been taken, and what is the timeline for recovery?",
+      "answer": "Management identified key factors, implemented interventions, and expects the combination of these interventions and the psoriatic arthritis launch to restore typical growth over the next few quarters.",
+      "asked_by": "Kunal Dhamesha",
+      "asked_by_role": "Analyst, Macquarie Capital",
+      "topic": "Ilumya US Growth Slowdown and Recovery",
+      "evidence": "First one on the slowdown in growth for Ilumya in US Rick, can you highlight what is driving that? And what kind of actions we have taken?",
+      "page": 6
+    },
+    {
+      "question": "Is the sales force/access personnel investment for the psoriatic arthritis indication already in place in Q2, and are there extra launch expenses?",
+      "answer": "The structure is built into the existing sales force model (increasing reach to dermatologists and rheumatologists), and expenses are built into the overall budget without extra one-off costs.",
+      "asked_by": "Kunal Dhamesha",
+      "asked_by_role": "Analyst, Macquarie Capital",
+      "topic": "Psoriatic Arthritis Launch and Expenses",
+      "evidence": "And just on the psoriatic arthritis front... is it already there in quarter 2?... Do you foresee any one-off kind of launch expense",
+      "page": 6
+    },
+    {
+      "question": "Given double-digit H1 top-line growth versus the FY27 guidance of high single digit, is there an update, and how should specialty R&D run rate be viewed?",
+      "answer": "Management will stick to the guidance given at the beginning of the year, and R&D investment variations depend on clinical trial subject recruitment start and speed, which is expected to pick up.",
+      "asked_by": "Kunal Dhamesha",
+      "asked_by_role": "Analyst, Macquarie Capital",
+      "topic": "FY27 Guidance and R&D Run Rate",
+      "evidence": "And second one on the guidance for FY27... is there an update that you want to share?",
+      "page": 6
+    },
+    {
+      "question": "When should meaningful contributions be seen from Leqselvi (launched over a year ago) and Unloxcyt (launched ~9 months ago) in US specialties, and will psoriatic arthritis contribution be faster given existing Ilumya presence?",
+      "answer": "Not answered in this chunk (question posed at the very end of page 7).",
+      "asked_by": "Neha Manpuria",
+      "asked_by_role": "Analyst, Bank of America",
+      "topic": "US Specialty Launches Contribution Timeline",
+      "evidence": "Rick, on the specialties for the US, I just wanted to understand since it's been over a year since we have launched Leqselvi... when should we start seeing meaningful contribution",
+      "page": 7
+    },
+    {
+      "question": "Is it fair to assume hitting 6% to 7% guidance for full year R&D spend given second half catch up?",
+      "answer": "Expected R&D spend to significantly ramp up in subsequent quarters to meet overall guidance.",
+      "asked_by": "Neha Manpuria",
+      "asked_by_role": "Analyst",
+      "topic": "R&D spend guidance",
+      "evidence": "Dilip sir, on the R&D, is it fair to assume you're hitting the 6% to 7% guidance for the full year... we expect the R&D spend to significantly ramp up in the subsequent quarter.",
+      "page": 8
+    },
+    {
+      "question": "Regarding the new licensed PCSK9 inhibitor outside US and China, are you expanding further into cardiology/therapies beyond onco-derma and eye care, and what will be the marketing spend/team structure?",
+      "answer": "Leveraging existing Emerging Market business (about 20% of total) and field force in many markets, adding capabilities where needed in next couple of months; expenses part of overall guidance and budget.",
+      "asked_by": "Damayanti Kerai",
+      "asked_by_role": "Analyst, HSBC",
+      "topic": "PCSK9 inhibitor launch and therapy expansion",
+      "evidence": "My question is regarding the new licensed PCSK9 inhibitor... Kirti Ganorkar: Your question is quite broad. So I would say there are a couple of things like you know our Emerging Market business... it will be part of our overall guidance",
+      "page": 8
+    },
+    {
+      "question": "For semaglutide launched by partner in Brazil, can you update on filing and entry in other key markets over next 1 to 2 years?",
+      "answer": "Company does not disclose filing locations in advance, but commercialized products and approvals exist in India, South Africa, and Brazil.",
+      "asked_by": "Damayanti Kerai",
+      "asked_by_role": "Analyst, HSBC",
+      "topic": "Semaglutide filings and market rollouts",
+      "evidence": "can you update us regarding how you are looking to file this product in other markets... Kirti Ganorkar: I think in last call also, we guided all of you that we don't inform where we have filed and we will get approval for semaglutide.",
+      "page": 9
+    },
+    {
+      "question": "Is the slowdown in Ilumya due to market saturation, sales strategy/execution, or salespeople leaving?",
+      "answer": "It is a variety of things including market conditions and execution, for which interventions have been put in place, while opportunity remains strong particularly in Medicare patients.",
+      "asked_by": "Bino Pathiparampil",
+      "asked_by_role": "Analyst, Elara Capital",
+      "topic": "Ilumya slowdown and execution",
+      "evidence": "No, it's really a variety of things. I think there's a bit of market, but frankly, part of it is execution as well, and that's the intervention we put in place.",
+      "page": 9
+    },
+    {
+      "question": "What is the size of the opportunity for the Ilumya psoriatic arthritis indication and what does it add to the franchise?",
+      "answer": "No product-specific guidance is provided, but about one-third of plaque psoriasis patients also have comorbid psoriatic arthritis.",
+      "asked_by": "Krish Mehta",
+      "asked_by_role": "Analyst, Enam Holdings",
+      "topic": "Ilumya psoriatic arthritis indication market potential",
+      "evidence": "We don't provide product-specific guidance. What I can share is about one-third of patients with plaque psoriasis also have comorbid psoriatic arthritis.",
+      "page": 9
+    },
+    {
+      "question": "Do channel dominance in Part B and the shift towards IL-23 help defend the Ilumya franchise against other biologics losing exclusivity over the next 4-5 years?",
+      "answer": "The IL-23 class remains dominant and preferred by clinicians, and Ilumya has the unique attribute of being HCP-administered to support patients requiring extra care.",
+      "asked_by": "Shashank Krishnakumar",
+      "asked_by_role": "Analyst, Emkay Global",
+      "topic": "Ilumya competitive positioning against biologic LOEs",
+      "evidence": "The IL-23 class remains the dominant class and the preferred class amongst clinicians in treating psoriasis patients. And Ilumya is quite unique...",
+      "page": 10
+    },
+    {
+      "question": "What is the loss of exclusivity timeline for Ilumya that should be factored in?",
+      "answer": "It is not in the foreseeable future.",
+      "asked_by": "Shashank Krishnakumar",
+      "asked_by_role": "Analyst, Emkay Global",
+      "topic": "Ilumya loss of exclusivity (LOE)",
+      "evidence": "It's not in the foreseeable future, Shashank.",
+      "page": 10
+    },
+    {
+      "question": "Was the quarter-on-quarter increase in the US generic business driven by a short-term opportunity or business as usual?",
+      "answer": "It was driven by the launch of 5 new products during the quarter.",
+      "asked_by": "Shashank Krishnakumar",
+      "asked_by_role": "Analyst, Emkay Global",
+      "topic": "US generic business growth drivers",
+      "evidence": "Yes, you may have missed it, but I did share in my opening that we launched 5 new products this quarter, which led to the growth.",
+      "page": 10
+    },
+    {
+      "question": "When do we see a pickup in Emerging Markets and ROW constant currency growth which has been in the mid-single digits, and what drives it?",
+      "answer": "EM constant currency growth was 7.6% this quarter driven by product launches across several markets, while ROW growth is lower.",
+      "asked_by": "Tushar Manudhane",
+      "asked_by_role": "Analyst, Motilal Oswal Financial Services",
+      "topic": "Emerging Markets and ROW growth",
+      "evidence": "So as far as EM is concerned, I think there has been a pickup on a quarter-on-quarter basis. This quarter, we did a constant currency growth of 7.6%.",
+      "page": 10
+    },
+    {
+      "question": "Is the 17% India business growth broad-based in terms of therapy areas, and what are the details on volume growth versus new product introduction versus pricing?",
+      "answer": "Growth is across all 12 major therapeutic areas, with 50% to 60% coming from volume plus new products and the rest from pricing.",
+      "asked_by": "Dr. Kunal Dhamesha",
+      "asked_by_role": "Analyst, Macquarie Capital",
+      "topic": "India business growth drivers",
+      "evidence": "the India business growth is across therapy areas... almost like 50% to 60% of our growth comes from volume plus new product and the rest is coming from pricing.",
+      "page": 11
+    },
+    {
+      "question": "Regarding the Organon deal, what should be our effective cost of borrowing and what percentage of acquisition cost is attributable to goodwill?",
+      "answer": "Borrowing rate should be in line with Organon's current borrowing cost. Goodwill details will follow standard accounting rules and are too early to comment on.",
+      "asked_by": "Vishal Manchanda",
+      "asked_by_role": "Analyst, Systematix",
+      "topic": "Organon deal financial details",
+      "evidence": null,
+      "page": 12
+    },
+    {
+      "question": "Is the media article true that the Indian drug regulator asked Sun Pharma to discontinue production of ophthalmic products from its Assam plant, and will it have a material adverse impact?",
+      "answer": "11 ophthalmology products were voluntarily recalled and a temporary cessation of manufacturing activities was voluntarily initiated, keeping the Indian regulator informed.",
+      "asked_by": "Vishal Manchanda",
+      "asked_by_role": "Analyst, Systematix",
+      "topic": "Assam plant ophthalmic products regulatory status",
+      "evidence": null,
+      "page": 13
+    },
+    {
+      "question": "How do we evaluate the commercial potential of the 5 novel entities in clinical development?",
+      "answer": "Investments are made only if there is a decent return on investment after adjusting for risk-adjusted probability of approval, presuming a targeted therapeutic outcome.",
+      "asked_by": "Niharika Agarwal",
+      "asked_by_role": "Analyst",
+      "topic": "R&D Commercial Potential",
+      "evidence": "So we have a process by which we decide to invest on a product only if we feel that there will be a decent return on investment after adjusting for risk-adjusted probability of approval.",
+      "page": 13
+    },
+    {
+      "question": "Beyond Ilumya, Leqselvi and Unloxcyt, which pipeline products can materially alter specialty growth over next 2-3 years?",
+      "answer": "Mentioned lerodalcibep, a PCSK9 inhibitor, as a potential product ex-US and ex-China.",
+      "asked_by": "Niharika Agarwal",
+      "asked_by_role": "Analyst",
+      "topic": "Specialty Pipeline",
+      "evidence": "Kirti spoke about lerodalcibep, PCSK9 inhibitor, I think. Yes. Yes. But that's, ex US and ex China, that can be the next product, yes.",
+      "page": 14
+    },
+    {
+      "question": "Do we see any other exceptional expense coming from the Organon acquisition in the coming quarter?",
+      "answer": "Acquisition-related costs will continue until day 1 and some could be back-ended, with full estimates as the transaction closes in Q4 of FY27.",
+      "asked_by": "Juhi Kumari",
+      "asked_by_role": "Analyst",
+      "topic": "Organon Acquisition Expenses",
+      "evidence": "So the acquisition-relating cost will continue until day 1, and some of these could be back-ended, right? As we close the transaction in Q4 of FY27, we will have a full estimate",
+      "page": 14
+    },
+    {
+      "question": "What is driving the 6% volume growth in the India business, and is this sustainable in H2 and FY28?",
+      "answer": "Growth is the outcome of continuous efforts to build brands, do scientific promotion, expand field force, improve prescribers and prescriptions, and launch new products ahead of competition.",
+      "asked_by": "Tara Ganatra",
+      "asked_by_role": "Analyst",
+      "topic": "India Business Volume Growth",
+      "evidence": "So finally, it is outcome of all of this effort, including launches of new product ahead of competition and gaining market share.",
+      "page": 14
+    },
+    {
+      "question": "How quickly can the PCSK9 inhibitor become a commercial opportunity in Europe considering country-to-country price agreement reviews?",
+      "answer": "Pricing and reimbursement dossier submission process usually takes 6 to 12 months depending on the market, and the company is currently in the prelaunch phase.",
+      "asked_by": "Surya Patra",
+      "asked_by_role": "Analyst, PhillipCapital",
+      "topic": "PCSK9 inhibitor commercialization timeline in Europe",
+      "evidence": "once you have approval from EMA on European basis, then you have to go country by country and submit the dossier for pricing and reimbursement.",
+      "page": 15
+    },
+    {
+      "question": "Will the semaglutide/GLP-1 segment see growth in the second year following its first year of commercialization in India, and how does penetration compare?",
+      "answer": "It is the first year and takes 3 to 4 years to build a new product, while capturing even a few percentage of total patients will make it a very large product.",
+      "asked_by": "Surya Patra",
+      "asked_by_role": "Analyst, PhillipCapital",
+      "topic": "Semaglutide growth and penetration in India",
+      "evidence": "I think this is first year only. And if you see the GLP-1 drugs, how they perform worldwide, they are doing phenomenally well.",
+      "page": 16
+    },
+    {
+      "question": "What is the exact structuring of the debt piece of the transaction that we are thinking of on Organon, given the 7.875% rate in Organon's SEC filing and 8.2% on the company's NCD disclosure?",
+      "answer": "The cost of debt mentioned is the weighted average cost of debt of Organon, considering older lower-rate bonds. Furthermore, the recently issued NCDs are for normal rupee financing to repay current borrowings, separate from Organon's dollar and euro transaction financing.",
+      "asked_by": "Ashutosh Kumar Jha",
+      "asked_by_role": "Analyst",
+      "topic": "Organon transaction debt structuring and borrowing costs",
+      "evidence": "Is it fair to understand that the current borrowing cost... what is the exact structuring of the debt piece of the transaction that we are thinking of on Organon?",
+      "page": 17
+    }
+  ],
+  "risks": [
+    {
+      "point": "Q2 FY26 included specific benefits from lenalidomide sales which created a high base for EBITDA margin comparisons.",
+      "evidence": "Please note that Q2 FY26 had some benefit from lenalidomide sales.",
+      "page": 2
+    },
+    {
+      "point": "Decline in US business sales largely due to lenalidomide erosion.",
+      "evidence": "Overall, the US business reported sales of USD455 million for the quarter, declining by 8.2%. This decline is largely due to lenalidomide erosion.",
+      "page": 4
+    },
+    {
+      "point": "Slowdown in the Ilumya business in the US driven by a mix of factors.",
+      "evidence": "This quarter, we saw a slowdown in Ilumya business in the US driven by a mix of factors. This is a key reason behind slower growth in global innovative medicines.",
+      "page": 4
+    },
+    {
+      "point": "Ilumya has experienced a slowdown attributed to a combination of market conditions and execution issues.",
+      "evidence": "No, it's really a variety of things. I think there's a bit of market, but frankly, part of it is execution as well, and that's the intervention we put in place.",
+      "page": 9
+    },
+    {
+      "point": "Voluntary recall of 11 ophthalmology products and temporary cessation of manufacturing activities at the Assam plant.",
+      "evidence": "there are 11 ophthalmology products, which we have voluntarily recalled. And we voluntarily initiated a temporary cessation of our manufacturing activities",
+      "page": 13
+    },
+    {
+      "point": "Uncertainty related to R&D where final clinical outcomes may not match planned therapeutic outcomes.",
+      "evidence": "So I think that is the uncertainty related to R&D because there is, let's say, theoretically, one potential of a product. Now how much of market share we can get is linked with what kind of final clinical outcome we will get.",
+      "page": 13
+    },
+    {
+      "point": "Inherent business risks make it difficult to predict whether current volume growth rates in the India business will continue into subsequent quarters.",
+      "evidence": "See, in any business, there are risks, so we cannot say in next quarter or following in the next 2 quarters, the same growth will continue or not.",
+      "page": 14
+    }
+  ],
+  "strategic_initiatives": [
+    {
+      "point": "Partnership with LIB Therapeutics to expand presence in the PCSK9 market outside US and China using Lerodalcibep.",
+      "evidence": "During the quarter, partnership with LIB Therapeutics strengthened our innovative medicine portfolio and expanded our presence in the rapidly growing PCSK9 market outside US and China. Lerodalcibep adds to a differentiated once-monthly therapy",
+      "page": 3
+    },
+    {
+      "point": "Agreements signed with the US government aimed at prioritizing access to affordable medicines, extending Most Favored Nation pricing to state Medicaid programs in exchange for delaying Section 232 tariffs and Medicare model exemptions.",
+      "evidence": "During the quarter, Sun Pharma also announced agreements with the US government aimed at prioritizing access to affordable medicines for American patients. [...] As part of the agreement, Sun Pharma will extend Most Favored Nation pricing to state Medicaid programs. This agreement delays Section 232 tariffs on innovative products for over 2 years and exempts Sun Pharma from the GLOBE and GUARD Medicare models.",
+      "page": 5
+    },
+    {
+      "point": "Expanding Ilumya reach to rheumatologists using the existing sales force model alongside dermatologists for the psoriatic arthritis indication.",
+      "evidence": "Some of the prescriptions will be generated by dermatologists, but using the existing sales force, we will increase our reach and also begin calling on rheumatologists.",
+      "page": 6
+    },
+    {
+      "point": "Putting appropriate infrastructure in place to improve subject recruitment in clinical trials and ramp up R&D spend in H2.",
+      "evidence": "We expect that to pick up because we are putting in place appropriate infrastructure in place for that.",
+      "page": 7
+    },
+    {
+      "point": "Expanding coverage to rheumatologists who are familiar with buy-and-bill products like Ilumya.",
+      "evidence": "We are increasing, as I mentioned, to cover rheumatologists and those customers are familiar with products like Ilumya. We call them buy-and-bill products in the United States",
+      "page": 8
+    },
+    {
+      "point": "Adding capabilities and field force in specific markets where needed over the next couple of months to promote the PCSK9 inhibitor.",
+      "evidence": "There are some markets where we don't have capabilities where we need to go and add those. And that is what we'll do in the next couple of months.",
+      "page": 8
+    },
+    {
+      "point": "Interventions implemented to address execution issues related to the Ilumya product.",
+      "evidence": "No, it's really a variety of things. I think there's a bit of market, but frankly, part of it is execution as well, and that's the intervention we put in place.",
+      "page": 9
+    },
+    {
+      "point": "Continuous efforts to build brands, conduct scientific promotion, expand the field force, and increase prescribers and prescriptions in the India business.",
+      "evidence": "We are continuously making an effort to build brands, do scientific promotion, continuously expand the field force, improve the number of prescribers and the prescription from the doctors.",
+      "page": 14
+    }
+  ],
+  "management_sentiment": {
+    "overall": "positive",
+    "confidence": 0.85,
+    "tone_score": null,
+    "rationale": "Management expressed confidence in robust top-line growth, strong gross margins, robust cash reserves of USD3.3 billion, and strategic portfolio additions despite localized headwinds in the US market."
+  },
+  "missing_fields": [],
+  "grounding": {
+    "points_checked": 148,
+    "points_dropped": 0,
+    "numeric_checks_failed": 0,
+    "forward_look_checks_failed": 0,
+    "verdict": "pass",
+    "notes": [
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 5 for a key_developments item",
+      "page corrected to 8 for a key_developments item",
+      "page corrected to 3 for a financial_performance item",
+      "page corrected to 3 for a financial_performance item",
+      "page corrected to 3 for a revenue_profitability item",
+      "page corrected to 2 for a guidance item",
+      "page corrected to 3 for a management_outlook item",
+      "page corrected to 8 for a management_outlook item",
+      "page corrected to 3 for metric Sales (H1 FY27)",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 4 for metric Sun Pharma market share in India",
+      "page corrected to 3 for metric EBITDA (H1 FY27)",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 4 for metric India formulations sales",
+      "page corrected to 4 for metric India sales share",
+      "page corrected to 4 for metric Indian pharmaceutical market size",
+      "page corrected to 4 for metric Sun Pharma growth rate in India",
+      "page corrected to 4 for metric Sun volume growth",
+      "page corrected to 4 for metric IPM growth",
+      "page corrected to 5 for a strategic_initiatives item",
+      "page corrected to 8 for a strategic_initiatives item"
+    ]
+  },
+  "processing": {
+    "provider": "openai_compatible",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "2026-11-v1.2",
+    "chunks": 9,
+    "duration_s": 30.68,
+    "warnings": [
+      "digest for key_developments capped from 16 to 12 items for TL;DR",
+      "digest for management_commentary capped from 24 to 12 items for TL;DR",
+      "digest for key_metrics capped from 36 to 20 items for TL;DR",
+      "digest for notable_qa capped from 23 to 10 items for TL;DR",
+      "digest compacted cleanly to 25875 chars for final stage",
+      "stripped 2 stray extra key(s) from LLM items"
+    ]
+  }
+}

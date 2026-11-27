@@ -1,0 +1,252 @@
+{
+  "executed_at_utc": "2026-11-27T12:54:32.121189+00:00",
+  "mode": "unattended_scheduled_poll_historical_discovery",
+  "database": "PostgreSQL (pgserver)",
+  "broker": "Redis (redislite)",
+  "llm_provider": "openai_compatible",
+  "llm_model": "gemini-3.5-flash-lite",
+  "total_wall_time_s": 94.57,
+  "ws_to_summary_s": 64.1,
+  "ws_events_received": [
+    {
+      "type": "connected",
+      "state": null,
+      "event_id": null
+    },
+    {
+      "type": "filing.state",
+      "state": "queued",
+      "event_id": "d32c44fe3434482da5c73a1425030887"
+    },
+    {
+      "type": "filing.state",
+      "state": "queued",
+      "event_id": "8e629b53e170461e877dd4d2f4721d31"
+    },
+    {
+      "type": "filing.state",
+      "state": "queued",
+      "event_id": "eb5a31a2a7aa48178a64398fe660bfb0"
+    },
+    {
+      "type": "filing.state",
+      "state": "queued",
+      "event_id": "6a27c1a9044f4d7684d719084d92f77e"
+    },
+    {
+      "type": "filing.state",
+      "state": "downloading",
+      "event_id": "190942ce4c004905b87060110ea4d343"
+    },
+    {
+      "type": "filing.state",
+      "state": "downloading",
+      "event_id": "295d3c80cdb948e7bbdabf710f149383"
+    },
+    {
+      "type": "filing.state",
+      "state": "extracting",
+      "event_id": "0e524e5102d044768c8a577836a7eba5"
+    },
+    {
+      "type": "filing.state",
+      "state": "verifying",
+      "event_id": "ad8c83577202468f8d7e415111d3ee92"
+    },
+    {
+      "type": "filing.state",
+      "state": "not_a_transcript",
+      "event_id": "819384af6bef4a19aa35cccfe22f8428"
+    },
+    {
+      "type": "filing.state",
+      "state": "downloading",
+      "event_id": "c14cf0c0c8f54fa7850951209df4e098"
+    },
+    {
+      "type": "filing.state",
+      "state": "extracting",
+      "event_id": "608772bffb1e4afaac2ab79f52452c92"
+    },
+    {
+      "type": "filing.state",
+      "state": "verifying",
+      "event_id": "edbab75bee054ad18e43a8eccc862e66"
+    },
+    {
+      "type": "filing.state",
+      "state": "summarizing",
+      "event_id": "32f8b7b1a7514c3ab4cdd44cd309917e"
+    },
+    {
+      "type": "filing.state",
+      "state": "duplicate",
+      "event_id": "4b68de590de54b6c99d0bed014016ab4"
+    },
+    {
+      "type": "filing.state",
+      "state": "downloading",
+      "event_id": "ec0c20ff392440ed9ca8fb8d1479fd1a"
+    },
+    {
+      "type": "filing.state",
+      "state": "duplicate",
+      "event_id": "0794d19e3ca44f1db08930641448f9fa"
+    },
+    {
+      "type": "filing.state",
+      "state": "validating",
+      "event_id": "4286789b949240ddab89f6eb6417567a"
+    },
+    {
+      "type": "filing.state",
+      "state": "summarized",
+      "event_id": "142ce6d3f5e648a1b5103c749ba3483a"
+    },
+    {
+      "type": "summary.created",
+      "state": "summarized",
+      "event_id": "7d3ba95526534943ae88a07920053d63"
+    }
+  ],
+  "summary_event_keys": [
+    "company",
+    "company_id",
+    "data",
+    "event_id",
+    "filing_id",
+    "message",
+    "schema_version",
+    "state",
+    "ts",
+    "type"
+  ],
+  "summary_event_data_keys": [
+    "company",
+    "company_id",
+    "filing_id",
+    "quarter",
+    "schema_version",
+    "source_exchange",
+    "source_url",
+    "summary",
+    "summary_id"
+  ],
+  "health_ready": {
+    "status": "ready",
+    "checks": {
+      "database": true,
+      "redis": true,
+      "worker_heartbeat": true,
+      "ingestion": "success"
+    }
+  },
+  "stats": {
+    "companies": 1,
+    "filings_total": 4,
+    "filings_by_state": {
+      "duplicate": 2,
+      "not_a_transcript": 1,
+      "summarized": 1
+    },
+    "summaries_total": 1,
+    "transcripts_total": 1,
+    "announcements_total": 4,
+    "documents_total": 2,
+    "last_poll": {
+      "id": 2,
+      "exchange": null,
+      "mode": "poll",
+      "started_at": "2026-11-27T12:53:50.091070Z",
+      "finished_at": "2026-11-27T12:53:52.829287Z",
+      "status": "success",
+      "announcements_seen": 55,
+      "transcripts_found": 4,
+      "filings_created": 0,
+      "duplicates": 4
+    },
+    "worker_heartbeat": "2026-11-27T12:54:00.064438+00:00"
+  },
+  "filing_detail": {
+    "id": 1,
+    "company_id": 1,
+    "company_name": "Wipro Limited",
+    "state": "summarized",
+    "quarter": "Q2 FY27",
+    "call_date": "2026-10-15",
+    "source": "NSE",
+    "source_url": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_16102026163132_SEIntimation16102026.pdf",
+    "discovered_at": "2026-11-27T12:53:27.521318Z",
+    "completed_at": "2026-11-27T12:54:04.811541Z",
+    "attempts": 1,
+    "error_count": 0,
+    "failure_reason": null,
+    "needs_ocr": false,
+    "is_audio_only": false,
+    "duplicate_of_filing_id": null,
+    "document_sha256": "ae48a45550a9199f63af07ec9be1831df5d6c753a76c1ce70d52d17de3c1790c",
+    "has_summary": true,
+    "announcement": {
+      "id": 1,
+      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "posted_at": "2026-10-16T11:04:08+00:00",
+      "subcategory": null
+    },
+    "transcript": {
+      "n_pages": 16,
+      "word_count": 6505,
+      "speaker_count": 14,
+      "extraction_mode": "pymupdf"
+    },
+    "latest_summary_id": 1
+  },
+  "pdf_bytes": 473402,
+  "markdown_chars": 21027,
+  "transcript_chars": 38354,
+  "summary_key_metrics_count": 10,
+  "restart_persistence_verified": true,
+  "repoll_dedup": {
+    "announcements_seen": 55,
+    "transcripts_found": 4,
+    "filings_created": 0,
+    "duplicates": 4,
+    "filings_dispatched": 0,
+    "errors": []
+  },
+  "browser": {
+    "shots": {
+      "dashboard": {
+        "file": "/Users/kishore/my space/test/finosauras/docs/screenshots/dashboard.png",
+        "bytes": 147517,
+        "preview": "Fi\nFinosauras\nCONCALL INTELLIGENCE\n\u259a\nDashboard\n\u2630\nCompanies\n\u25a4\nFilings\n\u25cd\nAnnouncements\n\u2699\nJobs\nReal-time NSE & BSE earnings-call transcript pipeline. Data is served live from the API \u2014 nothing on this da"
+      },
+      "companies": {
+        "file": "/Users/kishore/my space/test/finosauras/docs/screenshots/companies.png",
+        "bytes": 53658,
+        "preview": "Fi\nFinosauras\nCONCALL INTELLIGENCE\n\u259a\nDashboard\n\u2630\nCompanies\n\u25a4\nFilings\n\u25cd\nAnnouncements\n\u2699\nJobs\nReal-time NSE & BSE earnings-call transcript pipeline. Data is served live from the API \u2014 nothing on this da"
+      },
+      "filings": {
+        "file": "/Users/kishore/my space/test/finosauras/docs/screenshots/filings.png",
+        "bytes": 77920,
+        "preview": "Fi\nFinosauras\nCONCALL INTELLIGENCE\n\u259a\nDashboard\n\u2630\nCompanies\n\u25a4\nFilings\n\u25cd\nAnnouncements\n\u2699\nJobs\nReal-time NSE & BSE earnings-call transcript pipeline. Data is served live from the API \u2014 nothing on this da"
+      },
+      "filing_detail": {
+        "file": "/Users/kishore/my space/test/finosauras/docs/screenshots/filing_detail.png",
+        "bytes": 239110,
+        "preview": "Fi\nFinosauras\nCONCALL INTELLIGENCE\n\u259a\nDashboard\n\u2630\nCompanies\n\u25a4\nFilings\n\u25cd\nAnnouncements\n\u2699\nJobs\nReal-time NSE & BSE earnings-call transcript pipeline. Data is served live from the API \u2014 nothing on this da"
+      },
+      "dashboard_mobile": {
+        "file": "/Users/kishore/my space/test/finosauras/docs/screenshots/dashboard_mobile.png",
+        "bytes": 65116,
+        "preview": "\u2630\nearnings-call transcript intelligence \u00b7 NSE / BSE\nPipeline dashboard\n\nLive view of exchange ingestion, transcript processing and AI summaries.\n\nPoll exchanges now\nCOMPANIES TRACKED\n1\nfrom watchlist."
+      },
+      "dashboard_tablet": {
+        "file": "/Users/kishore/my space/test/finosauras/docs/screenshots/dashboard_tablet.png",
+        "bytes": 118361,
+        "preview": "\u2630\nearnings-call transcript intelligence \u00b7 NSE / BSE\nPipeline dashboard\n\nLive view of exchange ingestion, transcript processing and AI summaries.\n\nPoll exchanges now\nCOMPANIES TRACKED\n1\nfrom watchlist."
+      }
+    },
+    "console_errors": [],
+    "failed_api_requests": []
+  }
+}

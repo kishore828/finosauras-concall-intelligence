@@ -1,0 +1,1061 @@
+{
+  "tldr": [
+    {
+      "page": 3,
+      "point": "Q2 FY27 standalone revenue grew by 21.7% to under INR 4,000 crores",
+      "evidence": "our stand-alone revenue was under INR4,000 crores with a growth of 21.7% in nominal terms"
+    },
+    {
+      "page": 3,
+      "point": "EBITDA margin declined by 430 basis points to 20.4% due to input cost inflation",
+      "evidence": "our EBITDA was lower by 430 basis points and came in at the lower end of our range, at 20.4%"
+    },
+    {
+      "page": 6,
+      "point": "Management expects EBITDA margin recovery to 20-24% corridor in Q3 and H2 FY27",
+      "evidence": "we remain very confident of Q3 and quite confident of the full second half that we should be able to deliver in our EBITDA margin corridor of 20% to 24%"
+    },
+    {
+      "page": 6,
+      "point": "Multiple price increases implemented (12-15% in Q1, additional 3-5% in October) to address inflation",
+      "evidence": "We have now taken one round of price on our 2 big brands, Fevicol and Dr. Fixit on October 1. We may follow up with another round"
+    },
+    {
+      "page": 4,
+      "point": "Key risks include elevated input costs, West Asia conflict impact, and El Nino effects on demand",
+      "evidence": "we are in an environment, which has got very high raw material inflation. And I think we talk about VAM as representative"
+    }
+  ],
+  "risks": [
+    {
+      "page": 3,
+      "point": "Elevated input costs impacted gross margins in Q2 FY27",
+      "evidence": "gross margins stand-alone declined sequentially as well as year-on-year as an indicator of the kind of extent of the input cost inflation"
+    },
+    {
+      "page": 4,
+      "point": "High raw material inflation and volatility affecting margins",
+      "evidence": "we are in an environment, which has got very high raw material inflation. And I think we talk about VAM as representative, but I think there is raw material inflation in many other raw materials of Pidilite."
+    },
+    {
+      "page": 4,
+      "point": "Uncertainty due to West Asia conflict affecting movement of goods",
+      "evidence": "You see the entire West Asia conflict, and therefore, movement of goods and so on and so forth. But forget cost of sea cargo, but even movement, and therefore, that is a challenge and continues to remain a challenge."
+    },
+    {
+      "page": 8,
+      "point": "Nina business faces headwinds during monsoon period",
+      "evidence": "the only business which has seen some headwind, it happens in the monsoon period has been Nina."
+    },
+    {
+      "page": 9,
+      "point": "Heightened inflation in certain product categories",
+      "evidence": "where there is very heightened inflation."
+    },
+    {
+      "page": 9,
+      "point": "Impact of El Nino on demand",
+      "evidence": "El Nino, which is also going to have some effect"
+    },
+    {
+      "page": 4,
+      "point": "Elevated crude prices impact",
+      "evidence": "elevated crude, if it remains"
+    },
+    {
+      "page": 5,
+      "point": "West Asia conflict escalation impact",
+      "evidence": "if West Asia conflict flares up even further"
+    },
+    {
+      "page": 17,
+      "point": "Exports to West Asia underperforming due to challenges in that region",
+      "evidence": "our exports out of India into West Asia or going shipped through West Asia, that area are still underperforming because there are challenges in that space."
+    },
+    {
+      "page": 17,
+      "point": "Supply chain disruptions requiring significant effort to ensure material availability and production",
+      "evidence": "it's particularly supply chain, to make sure that material is available, to make sure that material is produced and then shipped."
+    }
+  ],
+  "source": "company-ir",
+  "company": "Pidilite Industries Limited",
+  "quarter": "Q2 FY27",
+  "bse_code": "500331",
+  "guidance": [
+    {
+      "area": "margin",
+      "page": 4,
+      "point": "H1 margin was about 23.5%",
+      "evidence": "if you look at our margins at H1, it's about 23.5%.",
+      "timeline": "H1 FY27"
+    },
+    {
+      "area": "margin",
+      "page": 6,
+      "point": "EBITDA margin guidance of 20% to 24% for Q3 and full second half of FY27",
+      "evidence": "we should be able to deliver in our EBITDA margin corridor of 20% to 24%, ideally in the slightly higher end of the corridor.",
+      "timeline": "Q3 FY27, H2 FY27"
+    },
+    {
+      "area": "pricing",
+      "page": 9,
+      "point": "Additional price increases of 3% to 5% will be implemented in October",
+      "evidence": "We are now again going to take 3% to 5% price increase in some of these areas where there is very heightened inflation.",
+      "timeline": "October"
+    },
+    {
+      "area": "margin",
+      "page": 9,
+      "point": "Maintaining margin band towards higher end in H2",
+      "evidence": "with this hike, and let's say, $1,200, $1,300 plus/minus VAM, you are confident of maintaining the margin band more towards the higher end of the corridor in H2.",
+      "timeline": "H2 FY27"
+    },
+    {
+      "area": "revenue",
+      "page": 9,
+      "point": "UVG growth should remain double digit with country growth at 6.5-7%",
+      "evidence": "If the country's growth is in the 6.5, 7 range in real terms, our UVG growth should remain double digit",
+      "timeline": "ongoing"
+    }
+  ],
+  "call_date": "2026-10-29",
+  "grounding": {
+    "notes": [
+      "page corrected to 8 for a key_developments item",
+      "page corrected to 8 for a key_developments item",
+      "page corrected to 3 for a management_commentary item",
+      "page corrected to 6 for a management_commentary item",
+      "page corrected to 4 for a management_commentary item",
+      "page corrected to 5 for a management_commentary item",
+      "page corrected to 3 for a management_commentary item",
+      "page corrected to 4 for a segment_performance item",
+      "guidance item lacks forward-looking markers (kept, flagged): H1 margin was about 23.5%",
+      "guidance item lacks forward-looking markers (kept, flagged): Maintaining margin band towards higher end in H2",
+      "page corrected to 1 for metric H1 FY27 revenue growth",
+      "page corrected to 1 for metric H1 FY27 Consumer and Bazaar UVG",
+      "page corrected to 3 for metric H1 FY27 B2B UVG",
+      "page corrected to 5 for metric VAM price",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for metric VAM price",
+      "page corrected to 5 for a key_metrics item",
+      "page corrected to 4 for metric EBITDA margin",
+      "page corrected to 3 for metric Domestic subsidiaries growth",
+      "dropped key_metric (numbers absent from document): Fevicol growth improvement=50-100 bps",
+      "page corrected to 3 for metric country growth",
+      "page corrected to 4 for a risks item",
+      "page corrected to 5 for a risks item",
+      "page corrected to 4 for a strategic_initiatives item",
+      "page corrected to 4 for a strategic_initiatives item",
+      "page corrected to 3 for a strategic_initiatives item",
+      "page corrected to 10 for a strategic_initiatives item"
+    ],
+    "verdict": "warning",
+    "points_checked": 146,
+    "points_dropped": 1,
+    "numeric_checks_failed": 1,
+    "forward_look_checks_failed": 2
+  },
+  "notable_qa": [
+    {
+      "page": 4,
+      "topic": "margins and pricing",
+      "answer": "Explanation of high raw material inflation, VAM price volatility, and proactive pricing strategy",
+      "asked_by": "Abneesh Roy",
+      "evidence": null,
+      "question": "Question on margins and pricing delay due to geopolitical issues",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 6,
+      "topic": "competitive intensity",
+      "answer": "No, the competition is as active as it has been. There's no fundamental shift in competitive intensity.",
+      "asked_by": "Abneesh Roy",
+      "evidence": null,
+      "question": "Are you seeing some level of deceleration of intensity from local players in different subsegments?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 6,
+      "topic": "raw material linkage to crude",
+      "answer": "From a chemistry point of view, yes, bulk of raw materials would be linked to crude, but the linkage is not immediate due to other factors like demand and supply dynamics.",
+      "asked_by": "Abneesh Roy",
+      "evidence": null,
+      "question": "Will 30% to 40% of your raw materials be linked directly/indirectly to crude like in paints?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 7,
+      "topic": "New product launches",
+      "answer": "They are new products not previously in the portfolio, targeted at premium wood and stone segments",
+      "asked_by": "Abneesh Roy",
+      "evidence": null,
+      "question": "Are Araldite Wud and Araldite White really new products or similar to legacy brands?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 8,
+      "topic": "Domestic subsidiaries performance",
+      "answer": "Broad-based growth with ICA (wood finish) performing well and new products through joint ventures gaining market traction",
+      "asked_by": "Anand Naresh Shah",
+      "evidence": null,
+      "question": "What is driving the strong growth in domestic subsidiaries business?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 9,
+      "topic": "Price increases",
+      "answer": "First round took 12% to 15% price increases, followed by additional 3% to 5% increases in October for products with high inflation",
+      "asked_by": "Anand Naresh Shah",
+      "evidence": null,
+      "question": "Can you quantify the price hike announced in October?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 9,
+      "topic": "volume growth and product performance",
+      "answer": "Construction chemicals (Roff, Dr. Fixit, PPG) showing robust growth, Fevicol delivering better growth than past, portfolio getting richer with newer brands and products, brand building with renewed campaigns, using AI for customized messages, GDP indexation supporting growth",
+      "asked_by": "Sonali Salgaonkar",
+      "evidence": null,
+      "question": "Which categories and products are doing well for Pidilite and how should we look at volume growth going forward with the 10%, 15% hike?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 11,
+      "topic": "Pricing strategy and margin maintenance",
+      "answer": "The entire cost increase has been passed on in absolute terms, though not necessarily in percentage terms due to margin targets.",
+      "asked_by": "Sonali Salgaonkar",
+      "evidence": null,
+      "question": "How much of the cost increases have been passed through to customers via price hikes?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 11,
+      "topic": "AI adoption and productivity improvements",
+      "answer": "AI is being adopted across the company with workshops and hackathons, with initial focus on effectiveness before efficiency improvements in Phase 2.",
+      "asked_by": "Jay Doshi",
+      "evidence": null,
+      "question": "Do you see potential for improvement in employee productivity through AI adoption?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 12,
+      "topic": "AI and employee costs",
+      "answer": "Using AI to improve material variances in manufacturing and supply chain; focus on making people more effective rather than reducing numbers",
+      "asked_by": "Pratik Gothi",
+      "evidence": null,
+      "question": "On AI initiatives and employee costs",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 13,
+      "topic": "Demand environment",
+      "answer": "Broad-based demand with urban growth seeing an uptick while rural growth has been holding steady",
+      "asked_by": "Pratik Gothi",
+      "evidence": null,
+      "question": "On demand environment across regions and urban-rural divide",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 13,
+      "topic": "Construction chemicals",
+      "answer": "Robust growth in construction chemicals portfolio; momentum in retail side; projects business has healthy pipeline and conversions are happening well",
+      "asked_by": "Pratik Gothi",
+      "evidence": null,
+      "question": "On construction chemicals, waterproofing, tile adhesives, retail space versus project business",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 14,
+      "topic": "Portfolio growth strategy",
+      "answer": "Discussion about pioneering categories with large TAM and growth potential, mentioning examples like external renders, electronics, auto, and footwear manufacturing.",
+      "asked_by": "Keyur Pandya",
+      "evidence": null,
+      "question": "Which categories in pioneer can become large or has large TAM as in Roff or Fevicol or relatively larger TAM or you think that the possible future growth would be more by premiumization within core and growth category?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 16,
+      "topic": "Underlying Volume Growth guidance",
+      "answer": "For short-term, they aim to deliver double-digit UVG. Medium-term goal is to move from classic double digit to early teens, with focus on profitable underlying volume growth rather than chasing volume for volume's sake.",
+      "asked_by": "Keyur Pandya",
+      "evidence": null,
+      "question": "Can underlying volume growth increase from current 10-11% to higher numbers, and is this sustainable in the short to medium term?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 17,
+      "topic": "Demand sustainability in challenging macro environment",
+      "answer": "Teams are working hard to overcome supply chain challenges. Demand in India has held up well despite challenging macro conditions. They continue to invest in field marketing, brand building, and innovation to generate demand.",
+      "asked_by": "Tejash Shah",
+      "evidence": null,
+      "question": "With headwinds like war and job losses gathering pace, are you positively surprised by the demand on ground, and how do you see demand sustaining if macro doesn't improve?",
+      "asked_by_role": "Analyst, Avendus Spark Institutional Equities"
+    },
+    {
+      "page": 17,
+      "topic": "margin guidance",
+      "answer": "Margin target is 20-24% corridor, with focus on staying on higher end and inching up; trying to go really high could compromise growth in India",
+      "asked_by": "Tejash Shah",
+      "evidence": null,
+      "question": "Should we assume that if crude/raw materials fall 20-30%, the company will reset margin base for next 3-5 years?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 18,
+      "topic": "VAM capacity",
+      "answer": "No specific advantage to setting up VAM plant in India as it lacks natural advantage on ethylene or acetic acid; competitor's plant is nowhere close to hyperscale project needed for cost advantage",
+      "asked_by": "Siddhi Soni",
+      "evidence": null,
+      "question": "Are there plans to set up VAM plant or buy from elsewhere to reduce costs given competitor has set up VAM plant?",
+      "asked_by_role": "Analyst"
+    },
+    {
+      "page": 18,
+      "topic": "UnoFin product response",
+      "answer": "Handed over to Kavinder for response",
+      "asked_by": "Siddhi Soni",
+      "evidence": null,
+      "question": "What was the response to UnoFin product (plaster to replace long chains layered) in Delhi, Jaipur and Chandigarh?",
+      "asked_by_role": "Analyst"
+    }
+  ],
+  "nse_symbol": "PIDILITIND",
+  "processing": {
+    "model": "zai-cli",
+    "chunks": 11,
+    "provider": "zai_cli",
+    "warnings": [
+      "digest for management_commentary truncated from 39 to 10 items",
+      "digest for management_outlook truncated from 13 to 8 items",
+      "digest for key_metrics truncated from 19 to 15 items",
+      "digest for notable_qa truncated from 18 to 8 items",
+      "digest for risks truncated from 10 to 8 items",
+      "digest for strategic_initiatives truncated from 14 to 8 items"
+    ],
+    "duration_s": 111.29,
+    "prompt_version": "2026-11-v1.1"
+  },
+  "scrip_code": "500331",
+  "source_url": "https://www.pidilite.com/content/dam/pidilitecorporatewebsite/financial/quarterly-reports/fy-2026-27/q2/se-intimation-transcript-of-earnings-call-q2fy2027.pdf",
+  "key_metrics": [
+    {
+      "page": 3,
+      "value": "21.7%",
+      "metric": "Revenue growth",
+      "period": "Q2 FY27",
+      "context": "standalone revenue growth in nominal terms",
+      "evidence": "our stand-alone revenue was under INR4,000 crores with a growth of 21.7% in nominal terms",
+      "change_yoy": "21.7%"
+    },
+    {
+      "page": 3,
+      "value": "10.7%",
+      "metric": "Volume growth",
+      "period": "Q2 FY27",
+      "context": "underlying volume growth",
+      "evidence": "underpinned by underlying volume growth of 10.7%",
+      "change_yoy": "10.7%"
+    },
+    {
+      "page": 3,
+      "value": "11.1%",
+      "metric": "Consumer and Bazaar UVG",
+      "period": "Q2 FY27",
+      "context": "Consumer and Bazaar volume growth",
+      "evidence": "Consumer and Bazaar UVG was 11.1%",
+      "change_yoy": "11.1%"
+    },
+    {
+      "page": 3,
+      "value": "9.2%",
+      "metric": "B2B UVG",
+      "period": "Q2 FY27",
+      "context": "B2B volume growth",
+      "evidence": "B2B UVG was 9.2%",
+      "change_yoy": "9.2%"
+    },
+    {
+      "page": 3,
+      "value": "$1,630",
+      "metric": "VAM consumption rate",
+      "period": "Q2 FY27",
+      "context": "input cost indicator",
+      "evidence": "which in the second quarter was $1,630, nearly double of what it was in the same period last year",
+      "change_yoy": "double of same period last year"
+    },
+    {
+      "page": 3,
+      "value": "720 basis points",
+      "metric": "Gross margin decline",
+      "period": "Q2 FY27",
+      "context": "gross margin decline",
+      "evidence": "against the 720 basis points decline in gross margin",
+      "change_yoy": "declined"
+    },
+    {
+      "page": 1,
+      "value": "22%",
+      "metric": "H1 FY27 revenue growth",
+      "period": "H1 FY27",
+      "context": "standalone revenue growth",
+      "evidence": "our stand-alone revenues grew by 22%",
+      "change_yoy": "22%"
+    },
+    {
+      "page": 16,
+      "value": "11%",
+      "metric": "Underlying Volume Growth",
+      "period": "First half of FY27",
+      "context": "Year-to-date underlying volume growth",
+      "evidence": "this year, first half is 11%",
+      "change_yoy": "increase from 10.1%"
+    },
+    {
+      "page": 1,
+      "value": "11.6%",
+      "metric": "H1 FY27 Consumer and Bazaar UVG",
+      "period": "H1 FY27",
+      "context": "Consumer and Bazaar volume growth",
+      "evidence": "Consumer and Bazaar UVG for H1 was 11.6%",
+      "change_yoy": "11.6%"
+    },
+    {
+      "page": 3,
+      "value": "8.3%",
+      "metric": "H1 FY27 B2B UVG",
+      "period": "H1 FY27",
+      "context": "B2B volume growth",
+      "evidence": "B2B UVG was 8.3%",
+      "change_yoy": "8.3%"
+    },
+    {
+      "page": 5,
+      "value": "$800 to $900",
+      "metric": "VAM price",
+      "period": "FY26",
+      "context": "average price range",
+      "evidence": "in FY26, we had VAM at about $800 to $900 through the year",
+      "change_yoy": ""
+    },
+    {
+      "page": 3,
+      "value": "$2,000",
+      "metric": "VAM price",
+      "period": "Q1 FY27",
+      "context": "peak price during West Asia conflict",
+      "evidence": "VAM actually shot up to almost $2,000",
+      "change_yoy": ""
+    },
+    {
+      "page": 5,
+      "value": "$1,000",
+      "metric": "VAM price",
+      "period": "Q2 FY27",
+      "context": "cooled down price",
+      "evidence": "it sharply cooled down... reached almost about $1,000",
+      "change_yoy": ""
+    },
+    {
+      "page": 4,
+      "value": "26.3%",
+      "metric": "EBITDA margin",
+      "period": "Q1 FY27",
+      "context": "in-quarter margin",
+      "evidence": "We delivered a very robust in-quarter EBITDA margin of 26.3%",
+      "change_yoy": ""
+    },
+    {
+      "page": 9,
+      "value": "12% to 15%",
+      "metric": "Price increase",
+      "period": "First round (Q1)",
+      "context": "Products with high inflation",
+      "evidence": "we have taken about 12% to 15% price increase in our first round, which was most of it was during quarter 1",
+      "change_yoy": ""
+    },
+    {
+      "page": 3,
+      "value": "North of 20%",
+      "metric": "Domestic subsidiaries growth",
+      "period": "Q2 FY27",
+      "context": "Excluding Nina which faced monsoon headwinds",
+      "evidence": "Others have all grown north of 20%.",
+      "change_yoy": ""
+    },
+    {
+      "page": 9,
+      "value": "double digit",
+      "metric": "underlying volume growth",
+      "period": "6-8 quarters",
+      "context": "sustained",
+      "evidence": "we have sustained double-digit underlying volume growth for about 6 to 8 quarters.",
+      "change_yoy": ""
+    },
+    {
+      "page": 3,
+      "value": "6.5, 7 range",
+      "metric": "country growth",
+      "period": "real terms",
+      "context": "GDP growth",
+      "evidence": "If the country's growth is in the 6.5, 7 range in real terms",
+      "change_yoy": ""
+    }
+  ],
+  "missing_fields": [
+    "segment_performance"
+  ],
+  "schema_version": "1.1",
+  "key_developments": [
+    {
+      "page": 7,
+      "point": "Araldite Wud and Araldite White are new products not previously in the portfolio",
+      "evidence": "they are new. This is not something which existed in our portfolio."
+    },
+    {
+      "page": 8,
+      "point": "New product launches include Multi Lock and X-Per for Fevicol going national in November",
+      "evidence": "we have piloted products called Multi Lock and X-Per. They are going national in November."
+    },
+    {
+      "page": 7,
+      "point": "Wonderproof product in Dr. Fixit is performing well",
+      "evidence": "we have a product called Wonderproof which is actually doing really well as we are doing distinct."
+    },
+    {
+      "page": 8,
+      "point": "M-Seal Advance product is being piloted with features including easy hand washing",
+      "evidence": "we are just piloting a product called M-Seal Advance, which brings multiple features, one amongst them is to be able to wash your hand very easily."
+    },
+    {
+      "page": 7,
+      "point": "Stainoff product is receiving good response on quick commerce",
+      "evidence": "Our new Stainoff, which has just been done, is getting a very good response on quick commerce."
+    },
+    {
+      "page": 19,
+      "point": "Pidilite is working with Spanish joint venture partners Grupopuma on building a business around exterior renders.",
+      "evidence": "we have been working with our Spanish joint venture partners, Grupopuma, on building a business around these exterior renders."
+    },
+    {
+      "page": 19,
+      "point": "Pidilite has launched a product called NioPro in premium tile adhesives in partnership with Grupopuma.",
+      "evidence": "we have launched a product called NioPro, which is gaining good momentum in the premium tile adhesives, specialized tile adhesive range."
+    }
+  ],
+  "management_outlook": [
+    {
+      "page": 4,
+      "point": "Management expects margin recovery in H2 FY27",
+      "evidence": "you have said that in H2, there is a recovery in the margin."
+    },
+    {
+      "page": 7,
+      "point": "Innovation across the portfolio is fundamental and new",
+      "evidence": "a lot of innovation happening across the company, which are very fundamental, which are very new."
+    },
+    {
+      "page": 7,
+      "point": "New innovations in Consumer and Bazaar segment",
+      "evidence": "In Consumer and Bazaar segment new innovations are happening."
+    },
+    {
+      "page": 9,
+      "point": "Robust demand continues despite recent price hikes",
+      "evidence": "we are seeing reasonably robust demand. You have seen our first quarter number. We have entered third quarter quite well."
+    },
+    {
+      "page": 11,
+      "point": "The company aims to maintain gross margins at 50% level through calibrated pricing.",
+      "evidence": "if you have to be at 50% gross margin, you have to price in 2x of the cost increase"
+    },
+    {
+      "page": 11,
+      "point": "AI implementation will focus first on effectiveness before efficiency and productivity improvements.",
+      "evidence": "Efficiency that we will drive from it, productivity and reduction in manpower will be a subsequent discussion."
+    },
+    {
+      "page": 13,
+      "point": "Believes the momentum in construction chemicals will continue into the immediate future",
+      "evidence": "we continue to see the momentum. And we believe this momentum is here to continue as we move forward into the immediate future."
+    },
+    {
+      "page": 14,
+      "point": "Pioneering categories will see some take-off with continued work",
+      "evidence": "we do right work for each of them, and we continue to work with them so that they can take off."
+    },
+    {
+      "page": 14,
+      "point": "External renders could represent 15-20% of conventional exterior walls",
+      "evidence": "This can be 15% to 20% this is a very large TAM if you get to that number here."
+    },
+    {
+      "page": 14,
+      "point": "Growth opportunities in electronics, auto, and footwear manufacturing",
+      "evidence": "India is now getting big time into footwear, a lot of footwear companies are going to step in into India."
+    },
+    {
+      "page": 17,
+      "point": "Does not expect improvement in macro conditions for the rest of the year",
+      "evidence": "we are not building any improvement in macro for the rest of the year."
+    },
+    {
+      "page": 17,
+      "point": "Believes current macro represents a 'new normal' with conflicts, elevated crude prices, and supply chain disruptions",
+      "evidence": "This is now the new macro, which is basically conflicts are on in some parts, crude is elevated to a certain level and basically some supply chain disruptions keep happening all the time."
+    },
+    {
+      "page": 17,
+      "point": "Remains focused on delivering double-digit underlying volume growth despite challenging circumstances",
+      "evidence": "we stay firmly focused on trying delivering double-digit underlying volume growth even under these trying circumstances."
+    }
+  ],
+  "segment_performance": [
+    {
+      "page": 3,
+      "notes": "Grew by 21.8% with EBITDA improving by 53%",
+      "segment": "International subsidiaries",
+      "evidence": "international subsidiaries growing by 21.8%. EBITDA in the international subsidiaries also improved with a growth of 53%"
+    },
+    {
+      "page": 3,
+      "notes": "Revenue growth of 22%, led by Consumer and Bazaar businesses",
+      "segment": "Domestic subsidiaries",
+      "evidence": "Domestic subsidiaries too delivered a strong quarter with a revenue growth of 22.2%, again, led by the Consumer and Bazaar businesses"
+    },
+    {
+      "page": 4,
+      "notes": "Faced revenue headwinds due to inadequate workfront for waterproofing",
+      "segment": "Nina",
+      "evidence": "The only business that saw some revenue headwinds was Nina, which had challenges because they did not have adequate workfront available for doing waterproofing."
+    },
+    {
+      "page": 8,
+      "notes": "Growth north of 20% with margins improving; Nina faced headwinds during monsoon period",
+      "segment": "Domestic subsidiaries",
+      "evidence": "Others have all grown north of 20%."
+    },
+    {
+      "page": 8,
+      "notes": "Had a good quarter in terms of volume and top line",
+      "segment": "ICA (wood finish)",
+      "evidence": "That's had a good quarter in terms of volume and top line."
+    },
+    {
+      "page": 8,
+      "notes": "Manufacturing products including epoxy grouts, marble and stone finish and waterproofing products",
+      "segment": "Construction chemicals subsidiaries",
+      "evidence": "we have a bunch of subsidiaries that manufacture products, which are in the construction chemical space, starting with epoxy grouts, marble and stone finish and some other waterproofing products."
+    },
+    {
+      "page": 9,
+      "notes": "showing robust growth, Roff doing exceedingly well, Dr. Fixit continues to do well",
+      "segment": "construction chemicals",
+      "evidence": "construction chemical piece, where we are doing a lot of work where basically the growth tends to remain very robust. So if you look at our brands there, Roff is doing exceedingly well. Dr. Fixit continues to do well."
+    },
+    {
+      "page": 9,
+      "notes": "delivering better growth than past by 50-100 bps",
+      "segment": "Fevicol",
+      "evidence": "Fevicol has delivered better growth than it has done in the past by about 50 to 100 bps, and that makes a difference."
+    },
+    {
+      "page": 13,
+      "notes": "Robust growth in Dr. Fixit, Roff tile adhesives, grouts, Tenax, and beginning to see momentum in floor coating business",
+      "segment": "Construction chemicals",
+      "evidence": "we are seeing robust growth in these businesses. We are also beginning to see momentum in the floor coating business."
+    }
+  ],
+  "management_sentiment": {
+    "overall": "positive",
+    "rationale": "Management expresses confidence in margin recovery for H2 and maintains positive outlook on product innovations and robust demand despite inflationary pressures.",
+    "confidence": 0.8,
+    "tone_score": null
+  },
+  "financial_performance": [
+    {
+      "page": 3,
+      "point": "Q2 FY27 standalone revenue was under INR 4,000 crores",
+      "evidence": "our stand-alone revenue was under INR4,000 crores"
+    },
+    {
+      "page": 3,
+      "point": "Q2 FY27 standalone revenue grew by 21.7% in nominal terms",
+      "evidence": "our stand-alone revenue was under INR4,000 crores with a growth of 21.7% in nominal terms"
+    },
+    {
+      "page": 3,
+      "point": "Q2 FY27 EBITDA declined by 430 basis points to 20.4%",
+      "evidence": "our EBITDA was lower by 430 basis points and came in at the lower end of our range, at 20.4%"
+    },
+    {
+      "page": 3,
+      "point": "H1 FY27 standalone revenue grew by 22%",
+      "evidence": "our stand-alone revenues grew by 22%"
+    },
+    {
+      "page": 3,
+      "point": "H1 FY27 EBITDA was 23.5%, at the upper end of range",
+      "evidence": "our H1 EBITDA again came in strong, very much towards the upper end of the range at 23.5%"
+    }
+  ],
+  "management_commentary": [
+    {
+      "page": 3,
+      "tone": "neutral",
+      "point": "Q2 FY27 results overview with revenue growth and input cost impact",
+      "speaker": "Sandeep Batra",
+      "evidence": "In the current quarter, our stand-alone revenue was under INR4,000 crores with a growth of 21.7% in nominal terms"
+    },
+    {
+      "page": 3,
+      "tone": "positive",
+      "point": "International subsidiaries performed well with 21.8% growth",
+      "speaker": "Sandeep Batra",
+      "evidence": "international subsidiaries growing by 21.8%. Good growth in our businesses in Dubai, Bangladesh, Kenya, Thailand."
+    },
+    {
+      "page": 3,
+      "tone": "positive",
+      "point": "H1 FY27 performance was strong with 22% revenue growth",
+      "speaker": "Sandeep Batra",
+      "evidence": "our stand-alone revenues grew by 22%, UVG was 11%. Again, broad-based Consumer and Bazaar UVG for H1 was 11.6%"
+    },
+    {
+      "page": 4,
+      "tone": "neutral",
+      "point": "Pidilite is managing high raw material inflation and volatility in the market environment",
+      "speaker": "Abneesh Roy",
+      "evidence": "we are in an environment, which has got very high raw material inflation."
+    },
+    {
+      "page": 3,
+      "tone": "neutral",
+      "point": "VAM prices shot up to almost $2,000 due to West Asia conflict but have since cooled down",
+      "speaker": "Abneesh Roy",
+      "evidence": "VAM actually shot up to almost $2,000... As we entered Q2 of FY27, it sharply cooled down."
+    },
+    {
+      "page": 4,
+      "tone": "neutral",
+      "point": "Pidilite follows a principle of maintaining premium over market prices while prioritizing demand and growth",
+      "speaker": "Abneesh Roy",
+      "evidence": "you will have a premium, some amount of premium on to the market, and you will give primacy to demand and growth."
+    },
+    {
+      "page": 4,
+      "tone": "neutral",
+      "point": "Pidilite took one round of pricing on October 1 to address the volatility",
+      "speaker": "Abneesh Roy",
+      "evidence": "we have now said that we will now take pricing and we have taken one round of pricing on October 1."
+    },
+    {
+      "page": 6,
+      "tone": "confident",
+      "point": "The company is confident of Q3 and the full second half delivering EBITDA margin corridor of 20% to 24%, ideally in the slightly higher end.",
+      "speaker": "",
+      "evidence": "we remain very confident of Q3 and quite confident of the full second half that we should be able to deliver in our EBITDA margin corridor of 20% to 24%, ideally in the slightly higher end of the corridor."
+    },
+    {
+      "page": 6,
+      "tone": "neutral",
+      "point": "Management doesn't pass on raw material volatility to the market immediately, making in-month, in-quarter margin a tricky number.",
+      "speaker": "",
+      "evidence": "you don't pass on this kind of volatility to the market. And therefore, in-month, in-quarter margin becomes a little bit tricky number."
+    },
+    {
+      "page": 6,
+      "tone": "neutral",
+      "point": "The company has taken one round of price increase on Fevicol and Dr. Fixit on October 1 and may follow up with another round towards the end of this quarter or early next quarter.",
+      "speaker": "",
+      "evidence": "We have now taken one round of price on our 2 big brands, Fevicol and Dr. Fixit on October 1. We may follow up with another round of price increase towards the end of this quarter or early next quarter depending on how things are playing out."
+    },
+    {
+      "page": 7,
+      "tone": "confident",
+      "point": "Company is experiencing fundamental innovation across the portfolio",
+      "speaker": "Management representative",
+      "evidence": "progressively, at least this year, we have a lot of innovation, which is fundamental innovation."
+    },
+    {
+      "page": 8,
+      "tone": "neutral",
+      "point": "Domestic subsidiaries growth is broad-based with ICA (wood finish) performing well",
+      "speaker": "Management representative",
+      "evidence": "that growth, I would say, is again fairly broad-based. And if you look at the split of our domestic subsidiaries, there is the biggest, in the Consumer and Bazaar is ICA, which is into wood finish."
+    },
+    {
+      "page": 8,
+      "tone": "confident",
+      "point": "New products through joint ventures have gained good market traction",
+      "speaker": "Management representative",
+      "evidence": "most of the new products that have come through this joint venture route have gained very good market traction."
+    },
+    {
+      "page": 9,
+      "tone": "confident",
+      "point": "Pricing strategy to maintain margins in H2",
+      "speaker": "Anand Naresh Shah",
+      "evidence": "with this hike, and let's say, $1,200, $1,300 plus/minus VAM, you are confident of maintaining the margin band more towards the higher end of the corridor in H2."
+    },
+    {
+      "page": 9,
+      "tone": "neutral",
+      "point": "Sustained double-digit underlying volume growth for 6-8 quarters",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "we have sustained double-digit underlying volume growth for about 6 to 8 quarters."
+    },
+    {
+      "page": 9,
+      "tone": "neutral",
+      "point": "Construction chemicals showing robust growth",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "we can talk a little bit more about our construction chemical piece, where we are doing a lot of work where basically the growth tends to remain very robust."
+    },
+    {
+      "page": 6,
+      "tone": "neutral",
+      "point": "Roff and Dr. Fixit performing well",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "Roff is doing exceedingly well. Dr. Fixit continues to do well."
+    },
+    {
+      "page": 9,
+      "tone": "neutral",
+      "point": "Fevicol delivering better growth than past",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "Fevicol has delivered better growth than it has done in the past by about 50 to 100 bps."
+    },
+    {
+      "page": 9,
+      "tone": "neutral",
+      "point": "New brand campaigns driving growth",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "There was Kursi Pe Nazar in Q1. Middle of quarter 2, Roff's new campaign came in, and towards the end of quarter 2, Dr. Fixit's new copy has also gone in."
+    },
+    {
+      "page": 4,
+      "tone": "neutral",
+      "point": "Using AI to customize marketing messages",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "using AI to customize a lot of those messages. A lot of that work is happening, which is largely done by us."
+    },
+    {
+      "page": 5,
+      "tone": "neutral",
+      "point": "GDP indexation supporting growth",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "we have a GDP indexation, we continue to remain buoyant."
+    },
+    {
+      "page": 11,
+      "tone": "neutral",
+      "point": "The company has passed on the entire cost increase in absolute terms through pricing actions.",
+      "speaker": "Sonali Salgaonkar",
+      "evidence": "in absolute terms, the entire cost increase has got passed on."
+    },
+    {
+      "page": 11,
+      "tone": "confident",
+      "point": "The company is actively adopting AI across the organization with workshops and hackathons.",
+      "speaker": "Unnamed executive",
+      "evidence": "we are also adopting AI for our company, and we are very serious about it."
+    },
+    {
+      "page": 12,
+      "tone": "confident",
+      "point": "Using AI to improve material variances in manufacturing",
+      "speaker": "Kavinder Singh",
+      "evidence": "we are looking at using the power of AI to look at how we can improve the material variances, particularly in manufacturing."
+    },
+    {
+      "page": 12,
+      "tone": "neutral",
+      "point": "Focus on making people more effective and productive rather than reducing numbers",
+      "speaker": "Kavinder Singh",
+      "evidence": "the idea is not to reduce numbers, but actually see how we can make people more effective and productive."
+    },
+    {
+      "page": 13,
+      "tone": "neutral",
+      "point": "Urban growth has seen an uptick while rural growth has been holding steady",
+      "speaker": "Pratik Gothi",
+      "evidence": "urban growth has seen an uptick. Rural growth have been where they are up until now for us."
+    },
+    {
+      "page": 13,
+      "tone": "confident",
+      "point": "Construction chemicals portfolio showing robust growth across power brands",
+      "speaker": "Kavinder Singh",
+      "evidence": "we are seeing robust growth in these businesses. We are also beginning to see momentum in the floor coating business."
+    },
+    {
+      "page": 3,
+      "tone": "confident",
+      "point": "Transitioned from project size-based to segment-based approach for projects business",
+      "speaker": "Kavinder Singh",
+      "evidence": "We have transited from small and medium projects to large projects kind of classification to segment-based approach."
+    },
+    {
+      "page": 14,
+      "tone": "confident",
+      "point": "Discussion about pioneering categories with large TAM and growth potential",
+      "speaker": "Keyur Pandya",
+      "evidence": "we have quite a few of them. So let me give you a few examples."
+    },
+    {
+      "page": 14,
+      "tone": "neutral",
+      "point": "Mention of work with Grupopuma joint venture for external renders",
+      "speaker": "Keyur Pandya",
+      "evidence": "our work with Grupopuma, the joint venture, and Kavinder may have spoken earlier also on this."
+    },
+    {
+      "page": 16,
+      "tone": "confident",
+      "point": "Expresses desire to increase underlying volume growth from double digits to early teens over time",
+      "speaker": "Keyur Pandya",
+      "evidence": "we want to take this from classic double digit to early teens. I think that's the desire over a period of time."
+    },
+    {
+      "page": 16,
+      "tone": "neutral",
+      "point": "States commitment to profitable underlying volume growth, not chasing volume for volume's sake",
+      "speaker": "Keyur Pandya",
+      "evidence": "The growth has to be profitable volume growth."
+    },
+    {
+      "page": 17,
+      "tone": "cautious",
+      "point": "Notes that teams are working hard to overcome supply chain challenges in current macro environment",
+      "speaker": "Keyur Pandya",
+      "evidence": "So basically, Tejash, it's particularly supply chain, to make sure that material is available, to make sure that material is produced and then shipped."
+    },
+    {
+      "page": 17,
+      "tone": "neutral",
+      "point": "Confirms that demand in India has held up despite challenging macro conditions",
+      "speaker": "Keyur Pandya",
+      "evidence": "demand in India has held up, and that's good. And that's a good thing for us."
+    },
+    {
+      "page": 17,
+      "tone": "neutral",
+      "point": "Margin target is 20% to 24%, with focus on staying on higher end and inching up",
+      "speaker": "Tejash Shah",
+      "evidence": "margin base, we would like to keep at 20% to 24% because I am saying you cannot fundamentally reset this."
+    },
+    {
+      "page": 17,
+      "tone": "neutral",
+      "point": "Philosophy is to not compromise growth in India by pushing margins too high",
+      "speaker": "Tejash Shah",
+      "evidence": "trying to go really high on margin at times could compromise the growth opportunity in a country like India"
+    },
+    {
+      "page": 18,
+      "tone": "neutral",
+      "point": "No advantage to setting up VAM plant in India as it lacks natural advantage on ethylene or acetic acid",
+      "speaker": "Tejash Shah",
+      "evidence": "India does not have natural advantage on either ethylene or acetic acid. So therefore, if you are going to source ethylene and acetic acid and then convert that into VAM, I think you may or may not have that cost advantage which you are going for."
+    },
+    {
+      "page": 19,
+      "tone": "confident",
+      "point": "The exterior render business is building up slowly but surely with positive momentum.",
+      "speaker": "Kavinder Singh",
+      "evidence": "So the news is positive. We are building this category and even with Grupopuma, we have... the story is positive. It is building up slowly, but surely."
+    },
+    {
+      "page": 19,
+      "tone": "strategic",
+      "point": "Pidilite's strategy is to be an early mover in categories where they can bring in technology, creating a competitive advantage.",
+      "speaker": "Kavinder Singh",
+      "evidence": "wherever there's a technology that we can bring in, it helps us to be an early mover in the category. And that becomes, in some manner, a moat as we go forward."
+    }
+  ],
+  "revenue_profitability": [
+    {
+      "page": 3,
+      "point": "Q2 FY27 gross margins declined sequentially and year-on-year",
+      "evidence": "gross margins stand-alone declined sequentially as well as year-on-year"
+    },
+    {
+      "page": 3,
+      "point": "Q2 FY27 EBITDA was 20.4%",
+      "evidence": "our EBITDA was lower by 430 basis points and came in at the lower end of our range, at 20.4%"
+    }
+  ],
+  "strategic_initiatives": [
+    {
+      "page": 4,
+      "point": "Pidilite focuses on profitable growth with margins following demand and growth",
+      "evidence": "approach is always profitable growth and margins will follow."
+    },
+    {
+      "page": 7,
+      "point": "Focus on fundamental innovation across product portfolio",
+      "evidence": "progressively, at least this year, we have a lot of innovation, which is fundamental innovation."
+    },
+    {
+      "page": 8,
+      "point": "Expansion of new products through joint ventures",
+      "evidence": "most of the new products that have come through this joint venture route have gained very good market traction."
+    },
+    {
+      "page": 4,
+      "point": "Using AI to customize marketing messages",
+      "evidence": "using AI to customize a lot of those messages. A lot of that work is happening, which is largely done by us."
+    },
+    {
+      "page": 4,
+      "point": "The company is implementing AI across the organization with workshops, hackathons, and identified use cases.",
+      "evidence": "we are running AI hackathons... We have also identified quite a few use cases where we could deploy AI"
+    },
+    {
+      "page": 11,
+      "point": "AI implementation will focus on content creation, influencer management, and analytics in the first phase.",
+      "evidence": "how do you create copy or adapt copy quickly with AI is the work which we are doing? A little bit of AI-led analytics"
+    },
+    {
+      "page": 12,
+      "point": "AI initiatives to improve material variances in manufacturing and supply chain",
+      "evidence": "we are looking at using the power of AI to look at how we can improve the material variances, particularly in manufacturing."
+    },
+    {
+      "page": 3,
+      "point": "Transitioned from project size-based to segment-based approach for projects business",
+      "evidence": "We have transited from small and medium projects to large projects kind of classification to segment-based approach."
+    },
+    {
+      "page": 14,
+      "point": "Working on external renders with 6-7 pilots completed in North India",
+      "evidence": "We have already done 6 to 7 pilots in North India with good success, and we will see more of this as we go forward."
+    },
+    {
+      "page": 10,
+      "point": "Focusing on partnerships in electronics sub-segments",
+      "evidence": "we are looking at partnerships in those sub-segments."
+    },
+    {
+      "page": 14,
+      "point": "Developing footwear adhesives portfolio for growing manufacturing in India",
+      "evidence": "Our footwear adhesives portfolio and the partnership that we do, that itself is another promising one."
+    },
+    {
+      "page": 17,
+      "point": "Continuing to invest in field marketing, brand building, and innovation to generate demand",
+      "evidence": "we are continuously working on field marketing, brand building. We are making the right investments. We talked about a lot of those things, innovation."
+    },
+    {
+      "page": 19,
+      "point": "Pidilite is focusing on the projects business within the exterior render segment, targeting commercial buildings and hotels, with some focus on low-rise residential buildings.",
+      "evidence": "we have decided, and we will continue to focus on the projects business within that segment, which are more amenable for this kind of a product are basically commercial and hotels, and those kind of buildings. A little bit of residential is also fine, low-rise residential buildings."
+    },
+    {
+      "page": 19,
+      "point": "Pidilite is considering expanding production capacity for exterior renders beyond the current facility in Rajasthan.",
+      "evidence": "we are already trying to see whether we need to put up more plants of this particular render production if it can be done beyond the current facility that we have in Rajasthan."
+    }
+  ]
+}

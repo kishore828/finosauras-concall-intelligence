@@ -1,0 +1,1232 @@
+{
+  "schema_version": "1.1",
+  "company": "Tech Mahindra Limited",
+  "nse_symbol": "TECHM",
+  "bse_code": "532755",
+  "scrip_code": "532755",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-15",
+  "source": "OFFICIAL_IR",
+  "source_url": "https://insights.techmahindra.com/investors/tml-q2-fy-27-earnings-transcript.pdf",
+  "tldr": [
+    {
+      "point": "Delivered a strong quarter with revenues of US$1.693 billion, marking 6.8% YoY reported growth and 7.2% in constant currency.",
+      "evidence": "Revenues were US$1.693 billion, representing 6.8% year-on-year growth on a reported basis and 7.2% growth in constant currency.",
+      "page": 2
+    },
+    {
+      "point": "Achieved the 12th consecutive quarter of margin expansion, with operating margins at 14.8% and EBIT at US$250 million.",
+      "evidence": "EBIT for the quarter stood at US$250 million with an EBIT margin of 14.8%, up 40 basis points on a Q-o-Q basis and 260 basis points on a Y-o-Y basis.",
+      "page": 9
+    },
+    {
+      "point": "Board of Directors recommended a bonus share issue in a ratio of 1:1 for shareholders and celebrated the 40th anniversary.",
+      "evidence": "I'm also pleased to announce that our Board of Directors has recommended a bonus share issue in a ratio of 1:1 for our shareholders.",
+      "page": 2
+    },
+    {
+      "point": "Management remains on track to achieve its full-year FY27 EBIT margin target of 15%.",
+      "evidence": "terate that we remain on track to achieve our full-year FY27 EBIT margin target of 15%.",
+      "page": 11
+    }
+  ],
+  "key_developments": [
+    {
+      "point": "Tech Mahindra celebrated its 40th anniversary this quarter.",
+      "evidence": "I just wanted to begin by highlighting a significant milestone in Tech Mahindra's journey as we celebrate our 40th anniversary this quarter",
+      "page": 2
+    },
+    {
+      "point": "The Board of Directors recommended a bonus share issue in a ratio of 1:1 for shareholders.",
+      "evidence": "I'm also pleased to announce that our Board of Directors has recommended a bonus share issue in a ratio of 1:1 for our shareholders.",
+      "page": 2
+    },
+    {
+      "point": "Launched Zero-Gravity Telco Architecture as a North Star framework to enable telecom operators to transition to AI-native operations.",
+      "evidence": "In this quarter, we launched Zero-Gravity Telco Architecture, our North Star framework, enabling telecom operators to reduce enterprise gravity by addressing the architectural constraints",
+      "page": 2
+    },
+    {
+      "point": "Recognized as a global leader in the ISG Guidewire Services Ecosystem 2026 study for the first time.",
+      "evidence": "During the quarter, we were recognized as a global leader in the ISG Guidewire Services Ecosystem 2026 study for the first time",
+      "page": 3
+    },
+    {
+      "point": "Secured AI engagements across professional services, healthcare, insurance, communications, consumer health, and technology, including deals with a European professional services firm, a US healthcare technology leader, and an APAC communication and media provider.",
+      "evidence": "During the quarter, we secured AI engagements across professional services, healthcare, insurance, communications, consumer health, and technology.",
+      "page": 2
+    },
+    {
+      "point": "Launched an Agentic Process Transformation Center of Excellence with AWS, deploying its first solution 'Collections Guru' at Target Group.",
+      "evidence": "We launched an Agentic Process Transformation Center of Excellence whose first solution, Collections Guru, is already deployed at Target Group.",
+      "page": 4
+    },
+    {
+      "point": "Gained traction for the Zero-Gravity Telco Architecture with a Tier 1 UK operator progressing a trial, two European mobile network operators evaluating adoption, and a leading Asian operator deploying pilots.",
+      "evidence": "Secondly, our Zero-Gravity Telco Architecture is gaining traction. A Tier 1 UK operator is progressing a proof of value trial. Two European mobile network operators are evaluating adoption, and a leading Asian operator is deploying pilots.",
+      "page": 4
+    },
+    {
+      "point": "Launched the Consumer Agentic Experience Studio, which hosted over 20 customers and multiple partners in its first quarter, and deepened partnerships with Google, SAP, and Blue Yonder.",
+      "evidence": "Thirdly, we launched a Consumer Agentic Experience Studio, an immersive center showcasing end-to-end solutions across the consumer industry value chain. Since its launch, it has hosted more than 20 customers...",
+      "page": 3
+    },
+    {
+      "point": "Announced an expanded multiyear partnership with ServiceNow and an AI-driven Security Service Edge offering with Cisco.",
+      "evidence": "With ServiceNow, we have announced an expanded multiyear partnership to help enterprises move from AI pilots to production scale deployments. With Cisco, we announced an AI-driven Security Service Edge offering...",
+      "page": 4
+    },
+    {
+      "point": "Partnered with SpaceX.ai combining SpaceX's AI-native platform with Tech Mahindra's domain knowledge and engineering scale.",
+      "evidence": "With SpaceX.ai, our partnership combines industry expertise, engineering excellence, and AI innovation to help organizations transform software development...",
+      "page": 4
+    },
+    {
+      "point": "Partnered with IHub Quantum Technology Foundation to develop middleware for India's indigenous 20-qubit trapped-ion quantum computer, with completion expected by December 2026.",
+      "evidence": "In quantum technologies, we partnered with IHub Quantum Technology Foundation to develop middleware for India's indigenous 20-qubit trapped-ion quantum computer.",
+      "page": 5
+    },
+    {
+      "point": "Tech Mahindra was selected by a leading digital network business to deliver a transformative mainframe-as-a-service program supporting critical communications infrastructure in the UK.",
+      "evidence": "We were selected by a leading digital network business to deliver a transformative mainframe-as-a-service program supporting critical communications infrastructure.",
+      "page": 5
+    },
+    {
+      "point": "Secured a 5-year strategic managed services partnership with a leading Australian telecom operator spanning application management, development, testing, and AI engineering services.",
+      "evidence": "We were also selected by a leading Australian telecom operator as their strategic managed services partner for a 5-year engagement spanning application management, development, testing, and AI engineering services.",
+      "page": 5
+    },
+    {
+      "point": "Recognized at the Brandon Hall HCM Excellence Awards and the Stevie Awards for Great Employers during the quarter.",
+      "evidence": "We were recognized this quarter at the Brandon Hall HCM Excellence Awards and the Stevie Awards for Great Employers.",
+      "page": 5
+    },
+    {
+      "point": "Expanded partnership with a Tier 1 European telco operator to build a private cloud platform using platform engineering and AI-first operations.",
+      "evidence": "a Tier 1 telco operator in Europe expanded its partnership to build a private cloud platform using platform engineering and AI-first operations.",
+      "page": 6
+    },
+    {
+      "point": "Partnered with FICO in the banking domain for AI-powered decisioning.",
+      "evidence": "We partnered with FICO in banking domain for AI-powered decisioning.",
+      "page": 6
+    },
+    {
+      "point": "Partnered with Infinite Uptime in manufacturing to bring prescriptive intelligence into plant workflows.",
+      "evidence": "In manufacturing, we partnered with Infinite Uptime to bring prescriptive intelligence into plant workflows.",
+      "page": 6
+    },
+    {
+      "point": "Tech Mahindra launched AI Velocity Cells, a program to bring forward-deployed engineering capabilities closer to client demand, delivering 16 client-relevant capstones in seven weeks.",
+      "evidence": "AI Velocity Cells, a new program we started to bring these capabilities closer to the client demand, has already delivered 16 client-relevant capstones in seven weeks and operating at full allocation.",
+      "page": 8
+    },
+    {
+      "point": "The board declared an interim dividend of INR15 per share.",
+      "evidence": "The board has declared an interim dividend of INR15 per share, reaffirming our commitment to the laid-out capital allocation policy",
+      "page": 10
+    },
+    {
+      "point": "Established the Toronto Innovation Hub and launched the Engineering Experience Center.",
+      "evidence": "We established the Toronto Innovation Hub to bring together client co-creation and AI innovation. Additionally, we launched the Engineering Experience Center",
+      "page": 4
+    },
+    {
+      "point": "Launched Indus-Terra, a 30-billion-parameter model built with NVIDIA and AWS as part of the IndiaAI Mission.",
+      "evidence": "We launched Indus-Terra, a 30-billion-parameter model built with NVIDIA and AWS, a part of IndiaAI Mission.",
+      "page": 10
+    },
+    {
+      "point": "The board has recommended a 1:1 bonus share issue to mark the 40th anniversary milestone.",
+      "evidence": "As Mohit shared earlier, the board has recommended 1:1 bonus share issue, allowing us to mark the anniversary milestone with them",
+      "page": 2
+    },
+    {
+      "point": "Tech Mahindra participated in initiatives related to quantum, including a partnership with I-Hub Quantum Technology Foundation and a win at the UK National Quantum Computing Centre Hackathon for a telco network optimization use case.",
+      "evidence": "You highlighted multiple quantum-related initiatives for the quarter. You've got the partnership, I think, with I-Hub Quantum Technology Foundation, and then the win at the UK National Quantum Computing Centre, the Hackathon.",
+      "page": 17
+    },
+    {
+      "point": "The company developed a pricing mechanism to price human and agents working together (human in the loop and human on the loop), which is being adopted across industry segments like telco and financial services.",
+      "evidence": "we had spoken about how we had come out with a pricing mechanism which could price for both the human and agents working together",
+      "page": 19
+    },
+    {
+      "point": "Vector Squad-based pricing is seeing successes in F&A processes to drive outcomes different from typical FP or T&M contracts.",
+      "evidence": "We have seen some successes in F&A processes where the clients are looking at using our Vector Squad-based pricing",
+      "page": 19
+    }
+  ],
+  "management_commentary": [
+    {
+      "point": "Delivered a very strong quarter with broad-based growth across the business, supported by positive momentum across verticals and large deal ramp-ups.",
+      "evidence": "Turning to our quarterly performance, we delivered a very strong quarter with broad-based growth across the business. Revenues were US$1.693 billion, representing 6.8% year-on-year growth on a reported basis",
+      "page": 2,
+      "speaker": "Mr. Mohit Joshi",
+      "tone": "confident"
+    },
+    {
+      "point": "AI is reshaping the economics of technology services, with the market moving rapidly from AI experimentation to enterprise-scale adoption.",
+      "evidence": "AI is reshaping the economics of technology services. The market is rapidly moving from AI experimentation to enterprise-scale adoption.",
+      "page": 6,
+      "speaker": "Atul Soneja",
+      "tone": "confident"
+    },
+    {
+      "point": "With Helix, the AI journey is moving decisively from capability building to scaled execution across TechM.",
+      "evidence": "With Helix, our AI journey is moving decisively from capability building to scaled execution.",
+      "page": 6,
+      "speaker": "Atul Soneja",
+      "tone": "confident"
+    },
+    {
+      "point": "Delivered another strong quarter with broad-based growth, 12th consecutive quarter of margin expansion, and new deal wins exceeding $1 billion.",
+      "evidence": "Thanks, Atul. Good evening, everyone, and thank you all for joining. We delivered another strong quarter with broad-based growth across verticals and geographies, 12th consecutive quarter of margin expansion, and new deal wins exceeding $1 billion",
+      "page": 9,
+      "speaker": "Rohit Anand",
+      "tone": "confident"
+    },
+    {
+      "point": "Iterated that the company remains on track to achieve its full-year FY27 EBIT margin target of 15%.",
+      "evidence": "terate that we remain on track to achieve our full-year FY27 EBIT margin target of 15%.",
+      "page": 11,
+      "speaker": "Unattributed / Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Discussed strong growth across verticals like retail and BFSI, and across service lines like digital enterprise applications.",
+      "evidence": "the fastest-growing for us on a year-on-year basis was retail, which grew at about 9.5% Y-o-Y. But even the slowest that we had was BFSI, which grew at 5.4% CC Y-o-Y",
+      "page": 11,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "The employee head count increase in the quarter was partly due to an employee transfer resulting from the significant large deal with Orange in certain geographies.",
+      "evidence": "for this quarter, obviously, we had, as a result of the significant large deal with Orange, we had an employee transfer as well in certain geographies.",
+      "page": 12,
+      "speaker": "Mohit",
+      "tone": "neutral"
+    },
+    {
+      "point": "AI toolchains built for each service line will release head count across fixed-price projects to enable growth; gross margin opportunities have not been fully tapped out.",
+      "evidence": "We don't believe for a moment that the gross margin opportunities in the business have been fully tapped out",
+      "page": 12,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "Opportunity of rationalizing towards the right equilibrium still exists versus industry peers, and gross margin expansion opportunities will continue for the next three years.",
+      "evidence": "I think we do see opportunities on gross margin that will continue not just for the second half, but the next three years as well",
+      "page": 13,
+      "speaker": "Rohit Anand",
+      "tone": "confident"
+    },
+    {
+      "point": "It's too early to make commitments about the next three-year plan before completely meeting the current one, but progress has been significant and higher than average in the first half of the year.",
+      "evidence": "I think, Sudheer, it's too early for us to start making commitments about the next three-year plan before we have completely met this three-year plan.",
+      "page": 14,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "The emphasis of the company has moved towards growth in the past three quarters, and the focus remains firmly on growth because it provides operating leverage to expand margins, without buying revenue or doing damaging deals.",
+      "evidence": "But clearly, the emphasis of the company has moved towards growth in the past three quarters, as we had always said as part of our initial roadmap.",
+      "page": 14,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "Normal seasonality is expected for the second half of the year, with some manageable weaknesses in the European auto manufacturing business and no unreasonable furloughs in Q3 or Q4.",
+      "evidence": "No, we expect normal seasonality. We continue to see some weaknesses in our European auto manufacturing business, but those are all manageable within the existing portfolio that we have.",
+      "page": 14,
+      "speaker": "Mohit",
+      "tone": "neutral"
+    },
+    {
+      "point": "Tech Mahindra is building a differentiated AI toolchain for every service line to drive productivity in fixed-price and managed services contracts, expanding gross margins and fueling growth without needing more headcount.",
+      "evidence": "The first is we are building a differentiated AI toolchain for every single service line that we have in the company.",
+      "page": 5,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "The company has reached a stage within 20 basis points of the stated margin aspiration, and as it enters the third year of transformation, the focus will pivot on profitable growth, aiming to outgrow the peer group.",
+      "evidence": "Secondly, we have now reached a stage where we are within 20 basis points of the margin aspiration that we had stated.",
+      "page": 15,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "BFSI grew at about 5.4% CC in the current quarter, with expectations to return to upwards of 8% or higher in the next quarter.",
+      "evidence": "As far as the BFSI piece is concerned, we have grown at about 5.4% CC in the current quarter, but the past 2 quarters prior to this... we grew at upwards of 8%. And we fully expect to get back to that or higher levels of growth in the next quarter.",
+      "page": 15,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "Growth is intentionally being driven through largest customers (greater than USD 20 million accounts) to ensure it is not brittle.",
+      "evidence": "revenue from accounts where we get more than US$20 million in revenues... continue to outpace the rest of the company.",
+      "page": 16,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "Quantum is an exciting space with significant applications in network optimization and reducing energy consumption for telecom operators, though it will not be an important revenue line item for the next 12 months.",
+      "evidence": "While it will not be an important revenue line item for us over the next 12 months or so, beyond that, as the number of qubits per quantum computer keep increasing, we feel this will become a commercially viable technology.",
+      "page": 17,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "The Communications pipeline and visibility remain strong, supported by large wins like the mainframe modernization in the UK and a large consolidation opportunity with an Australian operator.",
+      "evidence": "Comms pipeline remains strong. Visibility in Comms remains strong. ... these will start scaling up in the next few quarters and so therefore should provide the necessary momentum for our business.",
+      "page": 18,
+      "speaker": "Mohit",
+      "tone": "confident"
+    },
+    {
+      "point": "Discussed margin progress on the T&M side and stated that while progress will continue, the impact will not be meaningful compared to best-in-class.",
+      "evidence": "when you look at the business on the T&M side, as I've mentioned before, we've done a lot of progress... the impact will not be meaningful.",
+      "page": 18,
+      "speaker": "Rohit Anand",
+      "tone": "neutral"
+    },
+    {
+      "point": "Stated that significant opportunity still remains in FP through efficiency, automation, and rationalization.",
+      "evidence": "as we go forward, I would say still, you know, we've got enough opportunity there as we continue to drive efficiency, automation, and rationalization",
+      "page": 18,
+      "speaker": "Rohit Anand",
+      "tone": "confident"
+    },
+    {
+      "point": "Mentioned that a 3% to 4% margin gap driven by pyramid rationalization was not exercised due to demand benefits, but offers future potential for margin expansion.",
+      "evidence": "when we started the journey, there was a gap of at least 3% to 4% on margin that could have been driven by pyramid rationalization",
+      "page": 18,
+      "speaker": "Rohit Anand",
+      "tone": "neutral"
+    },
+    {
+      "point": "Highlighted the adoption of new pricing models combining agent and human pricing, noting increased adoption from pilots.",
+      "evidence": "this requires maturity also in our client organizations... the adoption is increasing significantly from the pilot",
+      "page": 19,
+      "speaker": "Atul Soneja",
+      "tone": "confident"
+    },
+    {
+      "point": "Another strong quarter reinforces our belief that investments made over the last three years are delivering results across the business.",
+      "evidence": "another strong quarter really reinforces our belief that the investments that we have made over the last three years are delivering results across the business.",
+      "page": 20,
+      "speaker": "Management",
+      "tone": "confident"
+    }
+  ],
+  "financial_performance": [
+    {
+      "point": "Reported revenues of US$1.693 billion for Q2 FY27, representing 6.8% YoY growth on a reported basis and 7.2% growth in constant currency.",
+      "evidence": "Revenues were US$1.693 billion, representing 6.8% year-on-year growth on a reported basis and 7.2% growth in constant currency.",
+      "page": 2
+    },
+    {
+      "point": "Operating margins for the quarter stood at 14.8%.",
+      "evidence": "Operating margins for the quarter stood at 14.8%.",
+      "page": 2
+    },
+    {
+      "point": "Reported revenue was US$1,693 million, up 2% Q-o-Q and 6.8% Y-o-Y.",
+      "evidence": "Reported revenue stood at US$1,693 million, up 2% Q-o-Q and 6.8% Y-o-Y on a reported basis.",
+      "page": 9
+    },
+    {
+      "point": "EBIT for the quarter stood at US$250 million with an EBIT margin of 14.8%, up 40 bps Q-o-Q and 260 bps Y-o-Y.",
+      "evidence": "EBIT for the quarter stood at US$250 million with an EBIT margin of 14.8%, up 40 basis points on a Q-o-Q basis and 260 basis points on a Y-o-Y basis.",
+      "page": 9
+    },
+    {
+      "point": "Profit after tax was US$166 million, a 23.2% increase Y-o-Y.",
+      "evidence": "Profit after tax for the quarter was US$166 million, representing a 23.2% increase Y-o-Y.",
+      "page": 9
+    }
+  ],
+  "revenue_profitability": [
+    {
+      "point": "Q2 FY27 revenue reached US$1.693 billion with an operating margin of 14.8%.",
+      "evidence": "Revenues were US$1.693 billion, representing 6.8% year-on-year growth on a reported basis and 7.2% growth in constant currency. ... Operating margins for the quarter stood at 14.8%.",
+      "page": 2
+    },
+    {
+      "point": "Organic constant currency revenue grew 2.3% Q-o-Q and 7% Y-o-Y.",
+      "evidence": "Organic revenue grew 2.3% Q-o-Q and 7% Y-o-Y in constant currency.",
+      "page": 9
+    },
+    {
+      "point": "Revenue in INR terms was INR16,180 crores, up 3% Q-o-Q and up 15.6% Y-o-Y.",
+      "evidence": "Revenue in INR terms stood at INR16,180 crores, up 3% Q-o-Q and up 15.6% on a Y-o-Y basis.",
+      "page": 9
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Communications",
+      "notes": "Grew 9.5% year-on-year, supported by Orange large deal ramp-up and new strategic engagements.",
+      "evidence": "in Communications, revenues grew 9.5% year-on-year, supported by the ramp-up of the Orange large deal and new strategic engagements.",
+      "page": 2
+    },
+    {
+      "segment": "BFSI",
+      "notes": "Grew 4.6% year-on-year with focus on payments, wealth management, client platform modernization, and insurance capabilities.",
+      "evidence": "The BFSI business grew 4.6% year-on-year. We remain focused on deepening our presence in payments and wealth management, modernizing client platforms",
+      "page": 3
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Grew 7% year-on-year driven by aerospace traction, engineering demand, and AI-led efficiency and supply chain visibility.",
+      "evidence": "Manufacturing grew 7% year-on-year. Aerospace saw good traction, supported by engineering demand and industrial opportunities centered on AI-led efficiency",
+      "page": 2
+    },
+    {
+      "segment": "Hi-Tech",
+      "notes": "Grew 6.7% year-on-year, supported by new deal wins, AI-led product engineering, and platform modernization.",
+      "evidence": "Hi-Tech grew 6.7% year-on-year, supported by new deal wins. AI-led product engineering and platform modernization are driving demand.",
+      "page": 2
+    },
+    {
+      "segment": "Retail, Travel and Logistics",
+      "notes": "Grew 9.2% year-on-year, supported by new client wins and ramp-up of consolidation and transformation engagements in the Americas.",
+      "evidence": "Retail, Travel and Logistics grew 9.2% year-on-year, supported by new client wins and the ramp-up of consolidation and transformation engagements in the Americas.",
+      "page": 2
+    },
+    {
+      "segment": "Healthcare",
+      "notes": "Grew 6.2% year-on-year, focusing on providers and life sciences, vendor consolidation, and AI-led transformation.",
+      "evidence": "Healthcare grew 6.2% year-on-year. Our focus remains on expanding our presence across providers and life sciences, with vendor consolidation and AI-led transformation",
+      "page": 2
+    },
+    {
+      "segment": "Communications",
+      "notes": "Grew 6% Q-o-Q, supported by ramp-up of large deals and strategic new engagements.",
+      "evidence": "Communications business grew 6% Q-o-Q, supported by ramp-up of large deals and strategic new engagements.",
+      "page": 9
+    },
+    {
+      "segment": "Retail, Transport and Logistics",
+      "notes": "Grew 9.6% Q-o-Q, driven by scale-up of new deals and growth in existing accounts.",
+      "evidence": "Retail, Transport and Logistics grew 9.6%, driven by scale-up of new deals and growth in existing accounts.",
+      "page": 9
+    },
+    {
+      "segment": "Healthcare and Life Sciences",
+      "notes": "Grew 1.4% Q-o-Q.",
+      "evidence": "followed by Healthcare and Life Sciences at 1.4%.",
+      "page": 9
+    },
+    {
+      "segment": "BFSI",
+      "notes": "Grew 0.4% Q-o-Q and 1% Q-o-Q in constant currency.",
+      "evidence": "BFSI grew at 0.4% Q-o-Q and 1% Q-o-Q in constant currency.",
+      "page": 9
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Declined 3.9% sequentially due to a higher prior-quarter base from accelerated execution of a large European automotive program.",
+      "evidence": "Manufacturing revenue declined 3.9% sequentially against a higher prior-quarter base following the accelerated execution of a large European automotive program in the prior quarter",
+      "page": 9
+    },
+    {
+      "segment": "Retail",
+      "notes": "Fastest-growing vertical on a year-on-year basis, growing at about 9.5% Y-o-Y.",
+      "evidence": "the fastest-growing for us on a year-on-year basis was retail, which grew at about 9.5% Y-o-Y.",
+      "page": 11
+    },
+    {
+      "segment": "BFSI",
+      "notes": "Grew at 5.4% CC Y-o-Y.",
+      "evidence": "the slowest that we had was BFSI, which grew at 5.4% CC Y-o-Y, right?",
+      "page": 11
+    },
+    {
+      "segment": "Digital Enterprise Applications (ServiceNow, Salesforce, SAP, Oracle portfolio)",
+      "notes": "Grew at almost 13% year-on-year.",
+      "evidence": "This is the ServiceNow, Salesforce, SAP, Oracle portfolio of our business. And this business grew at almost 13% year-on-year",
+      "page": 11
+    },
+    {
+      "segment": "BPS",
+      "notes": "Had a healthy 6.5% year-on-year growth.",
+      "evidence": "our BPS business, still had a very healthy 6.5% year-on-year growth.",
+      "page": 11
+    },
+    {
+      "segment": "ADMS",
+      "notes": "Grew 7.6% year-on-year, though seeing productivity expectations on large contract renewals.",
+      "evidence": "ADMS, while it has grown very well this quarter, 7.6% year-on-year, that business is actually seeing the productivity expectations on large contract renewals.",
+      "page": 2
+    },
+    {
+      "segment": "European auto manufacturing",
+      "notes": "Experiencing some weaknesses, but manageable within the existing portfolio.",
+      "evidence": "We continue to see some weaknesses in our European auto manufacturing business, but those are all manageable within the existing portfolio that we have.",
+      "page": 14
+    },
+    {
+      "segment": "Comms",
+      "notes": "Had a very good quarter as the company ramped up on the Orange large deal.",
+      "evidence": "Comms has obviously had a very good quarter as we've ramped up on the Orange large deal",
+      "page": 15
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Has been a real standout over the past year or so, consistently growing very fast.",
+      "evidence": "the real standout over the past year or so has been our manufacturing business, right, which has consistently grown very fast",
+      "page": 15
+    },
+    {
+      "segment": "Retail, Travel and Transportation",
+      "notes": "Grown at 10% plus over the past 4 quarters or more.",
+      "evidence": "our Retail, Travel and Transportation business, which has grown at 10% plus over the past 4 quarters or more",
+      "page": 15
+    },
+    {
+      "segment": "BFSI",
+      "notes": "Grew at about 5.4% CC in the current quarter; prior 2 quarters grew at upwards of 8%.",
+      "evidence": "As far as the BFSI piece is concerned, we have grown at about 5.4% CC in the current quarter, but the past 2 quarters prior to this, right, we grew at upwards of 8%.",
+      "page": 15
+    },
+    {
+      "segment": "European auto",
+      "notes": "Experienced a Q-o-Q decline in Q2 following a Q1 ramp-up, with an additional impact of broadly 0.5% expected in Q3 before normalization.",
+      "evidence": "That reduction Q-o-Q majority has happened, but there's an impact again in Q3, which will be broadly 0.5%, and that will then normalize after that.",
+      "page": 20
+    }
+  ],
+  "guidance": [
+    {
+      "point": "The company expects to introduce AI revenue reporting as part of its H2 FY27 disclosures and continue it on an ongoing basis.",
+      "evidence": "We expect to introduce AI revenue reporting as part of our H2 FY27 disclosures and continue it on an ongoing basis",
+      "page": 9,
+      "area": "revenue",
+      "timeline": "H2 FY27"
+    },
+    {
+      "point": "Remain on track to achieve full-year FY27 EBIT margin target of 15%.",
+      "evidence": "terate that we remain on track to achieve our full-year FY27 EBIT margin target of 15%.",
+      "page": 11,
+      "area": "margin",
+      "timeline": "FY27"
+    }
+  ],
+  "management_outlook": [
+    {
+      "point": "Expects the next wave of cost transformation in telecom to be driven by technology-led transformation beyond AI benefits and labor arbitrage.",
+      "evidence": "We also believe the next wave of cost transformation will be driven more by technology-led transformation beyond merely AI benefits and labor arbitrage, which plays to Tech Mahindra's strengths",
+      "page": 2
+    },
+    {
+      "point": "AI is changing technology services economics, reducing effort-based revenue models in some automated areas while generating significant momentum in consulting, modernization, data, and analytics.",
+      "evidence": "In some areas, automation will reduce the effort required to deliver existing services and may put pressure on effort-based revenue models. But we are also seeing significant momentum in work related to consulting, modernization, data and analytics",
+      "page": 8
+    },
+    {
+      "point": "A sequential revenue headwind in Manufacturing associated with the large European automotive program is expected in Q3 as well, though to a much smaller extent.",
+      "evidence": "A sequential revenue headwind associated with the program is expected in Q3 as well, though to a much smaller extent.",
+      "page": 9
+    },
+    {
+      "point": "Free cash flow impact from the ramp-up of new rebadged deals will normalize next quarter.",
+      "evidence": "Although the cash flow this quarter was impacted by ramp-up of the new rebadged deals, which will normalize the next quarter.",
+      "page": 9
+    },
+    {
+      "point": "Reiterate stance to maintain 90% to 100% free cash flow to PAT on a full-year basis.",
+      "evidence": "We reiterate our stance to maintain 90% to 100% free cash flow to PAT on a full-year basis.",
+      "page": 10
+    },
+    {
+      "point": "Digital enterprise applications business will continue to be a strong driver for growth now and in the future, with opportunities also seen in engineering, BPS, and digital core services.",
+      "evidence": "From our perspective, we see digital enterprise applications business continuing to be a strong driver for our growth now and in the future. And we also see opportunities in engineering, in BPS, in our digital core services business, which has done well.",
+      "page": null
+    },
+    {
+      "point": "The company expects to release head count from fixed-price projects through specific AI toolchains to continue growth while expanding margins.",
+      "evidence": "we do expect, as a result of the specific AI toolchain, we're building for each and every single service line, to be able to release head count across our fixed-price projects and gives us an opportunity to continue to grow",
+      "page": 12
+    },
+    {
+      "point": "Model capabilities will behave like compute and storage capabilities with diminishing pricing power, and clients will use multiple models including open-source options.",
+      "evidence": "The model capability is like the compute and storage capability, which continues to diminish in terms of pricing power, and clients will always have the flexibility... and so they will use that option",
+      "page": 13
+    },
+    {
+      "point": "The company expects normal seasonality in the second half of the year with no unreasonable furloughs in Q3 or Q4.",
+      "evidence": "No, we expect normal seasonality. We continue to see some weaknesses in our European auto manufacturing business, but those are all manageable within the existing portfolio that we have. So we do not expect unreasonable seasonality or unreasonable furloughs in Q3 or Q4.",
+      "page": 14
+    },
+    {
+      "point": "The future is very much about growth, outgrowing the peer group, and setting Tech Mahindra's own standards for future growth.",
+      "evidence": "The focus of the company will very clearly be on outgrowing our peer group and, more than our peer group, really setting our own standards in terms of growth for TechM for the future. The future is very much about growth.",
+      "page": 14
+    },
+    {
+      "point": "Expects BFSI growth to return to upwards of 8% or higher levels in the next quarter.",
+      "evidence": "we fully expect to get back to that or higher levels of growth in the next quarter.",
+      "page": 15
+    },
+    {
+      "point": "Remains very confident about medium to long-term opportunities in BFSI.",
+      "evidence": "we remain very confident about our medium to long-term opportunities in BFSI.",
+      "page": 15
+    },
+    {
+      "point": "Quantum technology will become a commercially viable technology as the number of qubits per quantum computer increases beyond the next 12 months.",
+      "evidence": "beyond that, as the number of qubits per quantum computer keep increasing, we feel this will become a commercially viable technology.",
+      "page": 17
+    },
+    {
+      "point": "Large deals in the Comms vertical such as the UK mainframe modernization and Australian operator consolidation will scale up in the next few quarters, providing momentum.",
+      "evidence": "these will start scaling up in the next few quarters and so therefore should provide the necessary momentum for our business.",
+      "page": 18
+    },
+    {
+      "point": "How margin opportunities are balanced against reinvesting in growth will be shared in the long-term plan.",
+      "evidence": "how we balance that to reinvest in growth, something we'll share as we discuss the long-term plan with you.",
+      "page": 11
+    },
+    {
+      "point": "We remain confident about sustaining business momentum going into the December quarter as we move into the second half of FY27.",
+      "evidence": "As we move into the second half of FY27, we remain confident about sustaining business momentum going into the December quarter.",
+      "page": 20
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Mark-to-market movement",
+      "value": "US$13.83 million",
+      "change_yoy": "N/A",
+      "period": "Q2 FY27",
+      "context": "Under hedge accounting guidelines ($8.7 million in P&L, $5 million in reserves)",
+      "evidence": "Under hedge accounting guideline, the mark-to-market movement was US$13.83 million, of which $8.7 million was recorded in the P&L and $5 million reflected in reserves.",
+      "page": 10
+    },
+    {
+      "metric": "EBIT Margin",
+      "value": "14.8%",
+      "change_yoy": "260 bps",
+      "period": "Q2 FY27",
+      "context": "Consolidated EBIT margin",
+      "evidence": "EBIT for the quarter stood at US$250 million with an EBIT margin of 14.8%, up 40 basis points on a Q-o-Q basis and 260 basis points on a Y-o-Y basis.",
+      "page": 9
+    },
+    {
+      "metric": "IT associates upskilled on AI productivity tools",
+      "value": "more than 24,000",
+      "change_yoy": null,
+      "period": "reported up to current period",
+      "context": "Talent upskilling",
+      "evidence": "More than 24,000 IT associates have been upskilled on AI productivity tools",
+      "page": 8
+    },
+    {
+      "metric": "Prioritized industry and horizontal AI use cases completed",
+      "value": "25",
+      "change_yoy": null,
+      "period": "During the quarter",
+      "context": "Completed prioritized use cases",
+      "evidence": "During the quarter, we completed 25 prioritized industry and horizontal AI use cases",
+      "page": 7
+    },
+    {
+      "metric": "Associates skilled on agent platforms",
+      "value": "over 4,500",
+      "change_yoy": null,
+      "period": "reported up to current period",
+      "context": "Talent upskilling",
+      "evidence": "over 4,500 have been skilled on agent platforms",
+      "page": 8
+    },
+    {
+      "metric": "Associates holding an AI certification",
+      "value": "approximately 48,000",
+      "change_yoy": null,
+      "period": "reported up to current period",
+      "context": "Talent upskilling",
+      "evidence": "and approximately 48,000 hold an AI certification.",
+      "page": 8
+    },
+    {
+      "metric": "Profit After Tax (USD)",
+      "value": "US$166 million",
+      "change_yoy": "23.2%",
+      "period": "Q2 FY27",
+      "context": "USD terms",
+      "evidence": "Profit after tax for the quarter was US$166 million, representing a 23.2% increase Y-o-Y.",
+      "page": 10
+    },
+    {
+      "metric": "Organic Constant Currency Revenue Growth",
+      "value": "N/A",
+      "change_yoy": "7%",
+      "period": "Q2 FY27",
+      "context": "Organic CC basis YoY",
+      "evidence": "Organic revenue grew 2.3% Q-o-Q and 7% Y-o-Y in constant currency.",
+      "page": 9
+    },
+    {
+      "metric": "Revenue (INR)",
+      "value": "INR16,180 crores",
+      "change_yoy": "15.6%",
+      "period": "Q2 FY27",
+      "context": "INR terms",
+      "evidence": "Revenue in INR terms stood at INR16,180 crores, up 3% Q-o-Q and up 15.6% on a Y-o-Y basis.",
+      "page": 9
+    },
+    {
+      "metric": "EBIT",
+      "value": "US$250 million",
+      "change_yoy": "N/A",
+      "period": "Q2 FY27",
+      "context": "Consolidated EBIT",
+      "evidence": "EBIT for the quarter stood at US$250 million with an EBIT margin of 14.8%",
+      "page": 9
+    },
+    {
+      "metric": "Operating Profit (INR)",
+      "value": "INR2,387 crores",
+      "change_yoy": "40.5%",
+      "period": "Q2 FY27",
+      "context": "Rupee terms",
+      "evidence": "In rupee terms, operating profit stood at INR2,387 crores, up 40.5% Y-o-Y",
+      "page": 9
+    },
+    {
+      "metric": "Effective Tax Rate",
+      "value": "29.9%",
+      "change_yoy": "N/A",
+      "period": "Q2 FY27",
+      "context": "Includes one-time tax adjustment (26.6% excluding one-time)",
+      "evidence": "Effective tax rate for the quarter came in at 29.9% due to a one-time tax adjustment related to prior periods tax matters. Excluding this one-time item, our tax rate was 26.6%.",
+      "page": 10
+    },
+    {
+      "metric": "Profit After Tax (INR)",
+      "value": "INR1,586 crores",
+      "change_yoy": "N/A",
+      "period": "Q2 FY27",
+      "context": "INR terms",
+      "evidence": "In INR terms, profit after tax stood at INR1,586 crores with a PAT margin of 9.8% and expansion of 130 basis points on a Y-o-Y basis.",
+      "page": 10
+    },
+    {
+      "metric": "PAT Margin",
+      "value": "9.8%",
+      "change_yoy": "130 bps",
+      "period": "Q2 FY27",
+      "context": "PAT margin expansion YoY",
+      "evidence": "profit after tax stood at INR1,586 crores with a PAT margin of 9.8% and expansion of 130 basis points on a Y-o-Y basis.",
+      "page": 10
+    },
+    {
+      "metric": "DSO",
+      "value": "88 days",
+      "change_yoy": "-6 days",
+      "period": "Q2 FY27",
+      "context": "Days Sales Outstanding",
+      "evidence": "DSO stands at 88 days, up four days Q-o-Q, but down six days on a Y-o-Y basis.",
+      "page": 10
+    },
+    {
+      "metric": "Hedge Book",
+      "value": "$0.4 billion",
+      "change_yoy": "N/A",
+      "period": "As of September end",
+      "context": "Hedge book size",
+      "evidence": "Our hedge book as of September end stands at $0.4 billion.",
+      "page": 10
+    },
+    {
+      "metric": "Return on Capital Employed (ROCE)",
+      "value": "31.2%",
+      "change_yoy": "680 bps",
+      "period": "Q2 FY27",
+      "context": "Quarterly ROCE",
+      "evidence": "Our return to capital employed stood at 31.2% for the quarter, reflecting a sequential improvement of 290 basis points. On a Y-o-Y basis, the ROCE improved by 680 basis points.",
+      "page": 10
+    },
+    {
+      "metric": "Interim Dividend",
+      "value": "INR15 per share",
+      "change_yoy": "N/A",
+      "period": "Q2 FY27",
+      "context": "Declared by board",
+      "evidence": "The board has declared an interim dividend of INR15 per share",
+      "page": 10
+    },
+    {
+      "metric": "Retail vertical revenue growth",
+      "value": "9.5%",
+      "change_yoy": "9.5% Y-o-Y",
+      "period": "This quarter",
+      "context": "Vertical growth rate",
+      "evidence": "the fastest-growing for us on a year-on-year basis was retail, which grew at about 9.5% Y-o-Y.",
+      "page": 11
+    },
+    {
+      "metric": "BFSI growth rate",
+      "value": "5.4% CC",
+      "change_yoy": null,
+      "period": "current quarter",
+      "context": "Constant currency growth in BFSI vertical",
+      "evidence": "We have grown at about 5.4% CC in the current quarter",
+      "page": 15
+    },
+    {
+      "metric": "Digital enterprise applications revenue growth",
+      "value": "almost 13%",
+      "change_yoy": "almost 13% year-on-year",
+      "period": "This quarter",
+      "context": "Service line growth for ServiceNow, Salesforce, SAP, Oracle portfolio",
+      "evidence": "And this business grew at almost 13% year-on-year, right?",
+      "page": 11
+    },
+    {
+      "metric": "BPS business revenue growth",
+      "value": "6.5%",
+      "change_yoy": "6.5% year-on-year",
+      "period": "This quarter",
+      "context": "Service line growth",
+      "evidence": "our BPS business, still had a very healthy 6.5% year-on-year growth.",
+      "page": 11
+    },
+    {
+      "metric": "ADMS revenue growth",
+      "value": "7.6%",
+      "change_yoy": "7.6% year-on-year",
+      "period": "This quarter",
+      "context": "Service line growth",
+      "evidence": "ADMS, while it has grown very well this quarter, 7.6% year-on-year",
+      "page": 12
+    },
+    {
+      "metric": "Year-on-year growth",
+      "value": "7.2%-odd",
+      "change_yoy": null,
+      "period": "First half of the year",
+      "context": "Mentioned by analyst regarding growth rate compared to larger peers.",
+      "evidence": "Your three-year plan envisaged outperformance versus larger peers on growth. Now with 7.2%-odd year-on-year growth, you are already significantly ahead of the large-cap peers.",
+      "page": 14
+    },
+    {
+      "metric": "Margin aspiration gap",
+      "value": "20 basis points",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "Distance from the margin aspiration stated by management.",
+      "evidence": "Secondly, we have now reached a stage where we are within 20 basis points of the margin aspiration that we had stated.",
+      "page": 15
+    },
+    {
+      "metric": "Prior BFSI growth rate",
+      "value": "upwards of 8%",
+      "change_yoy": null,
+      "period": "2 quarters prior to current quarter",
+      "context": "Growth rate in BFSI vertical",
+      "evidence": "the past 2 quarters prior to this, right, we grew at upwards of 8%.",
+      "page": 15
+    },
+    {
+      "metric": "Retail, Travel and Transportation growth rate",
+      "value": "10% plus",
+      "change_yoy": null,
+      "period": "past 4 quarters or more",
+      "context": "Growth rate for Retail, Travel and Transportation business",
+      "evidence": "our Retail, Travel and Transportation business, which has grown at 10% plus over the past 4 quarters or more",
+      "page": 15
+    },
+    {
+      "metric": "Accounts > USD 20 million revenue growth (QoQ)",
+      "value": "3.1%",
+      "change_yoy": null,
+      "period": "most recent quarter",
+      "context": "Quarter-on-quarter growth from largest clients with more than US$20 million in revenues",
+      "evidence": "For the most recent quarter, it was 3.1% quarter-on-quarter growth from our largest clients",
+      "page": 16
+    },
+    {
+      "metric": "Accounts > USD 20 million revenue growth (YoY)",
+      "value": "11.7%",
+      "change_yoy": "11.7%",
+      "period": "most recent quarter / year-on-year",
+      "context": "Year-on-year growth from largest clients with more than US$20 million in revenues",
+      "evidence": "and a shockingly high 11.7% on a year-on-year basis.",
+      "page": 16
+    },
+    {
+      "metric": "Revenue impact from European auto ramp-up/decline",
+      "value": "0.5%",
+      "change_yoy": "",
+      "period": "Q3",
+      "context": "Expected Q-o-Q impact in Q3 following Q1 ramp-up and Q2 decline",
+      "evidence": "there's an impact again in Q3, which will be broadly 0.5%, and that will then normalize after that.",
+      "page": 20
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "How are new platforms like TechM Orion helping gain share, and where is the momentum and strong offering to continue strong growth?",
+      "answer": "Management noted strong performance across verticals (retail at 9.5% YoY, BFSI at 5.4% CC YoY) and service lines (digital enterprise applications at ~13% YoY, BPS at 6.5% YoY, ADMS at 7.6% YoY). Focus remains on differentiated AI toolchains for each service line and industry transformation roadmaps.",
+      "asked_by": "Kumar Rakesh",
+      "asked_by_role": "Analyst, BNP Paribas",
+      "topic": "Service capabilities, growth drivers, vertical and service line performance",
+      "evidence": "Mohit, my first question was more about your service capabilities... Look, I think as is evidenced by our numbers this quarter, we had pretty strong performance across",
+      "page": 11
+    },
+    {
+      "question": "Is the gross margin expansion potential near its peak given that head count has started increasing, or is there more expansion potential?",
+      "answer": "Management stated that the single quarter increase included employee transfers from the Orange deal, and utilization/gross margin expansion has not tapped out due to AI toolchains releasing head count and structural advantages.",
+      "asked_by": "Kumar Rakesh",
+      "asked_by_role": "Analyst",
+      "topic": "Margins and Head Count",
+      "evidence": "So earlier we have spoken about that our margin expansion journey would be more driven by gross margin. Now after several quarters of head-count reduction, in this quarter, we have now started seeing an increase in head count",
+      "page": 12
+    },
+    {
+      "question": "Are AI coding tools seeing stagnation in ARR, and is the peak of deflation impact on the services business behind us?",
+      "answer": "Management noted that the deflation debate is warped because the opportunity is to take a wider scope of responsibility and help clients with business complexity. Model capabilities are seeing diminishing pricing power like cloud compute/storage with multi-model and open-source adoption.",
+      "asked_by": "Sudheer Guntupalli",
+      "asked_by_role": "Analyst, Kotak Mahindra AMC",
+      "topic": "AI Deflation and Client Conversations",
+      "evidence": "Do you think that the peak of the deflation impact on services business is already behind if we were to take this ARR trajectory as some proxy for AI deflation?",
+      "page": 13
+    },
+    {
+      "question": "How do you think about growth now, do you foresee growth potentially touching double digits sometime next year, and what growth benchmark are you gunning for?",
+      "answer": "Management stated it is too early to commit to the next three-year plan before fully meeting the current one, but emphasized that the focus is heavily on growth to create operating leverage, while avoiding buying revenue or damaging deals.",
+      "asked_by": "Sudheer Guntupalli",
+      "asked_by_role": "Analyst",
+      "topic": "Growth outlook and milestones",
+      "evidence": "I think, Sudheer, it's too early for us to start making commitments about the next three-year plan before we have completely met this three-year plan.",
+      "page": 14
+    },
+    {
+      "question": "Do you expect normal seasonality in the second half of the year, or is there any peculiar change?",
+      "answer": "Management expects normal seasonality, noting some manageable weaknesses in the European auto manufacturing business and no unreasonable furloughs in Q3 or Q4.",
+      "asked_by": "Sudheer Guntupalli",
+      "asked_by_role": "Analyst",
+      "topic": "H2 Seasonality",
+      "evidence": "No, we expect normal seasonality. We continue to see some weaknesses in our European auto manufacturing business, but those are all manageable within the existing portfolio that we have.",
+      "page": 14
+    },
+    {
+      "question": "How does the company think about the trade-off between margins and growth, and should we expect priorities to lean towards leveraging AI for gross margins versus moving towards near double-digit growth?",
+      "answer": "Management explained that differentiated AI toolchains will improve productivity in fixed-price and managed services, expanding gross margins and releasing headcount for growth, and that the upcoming focus pivots firmly onto profitable growth.",
+      "asked_by": "Abhishek Pathak",
+      "asked_by_role": "Analyst, Motilal Oswal Financial Services Limited",
+      "topic": "Margin vs. Growth trade-off and AI leverage",
+      "evidence": "The first is we are building a differentiated AI toolchain for every single service line that we have in the company. As we build that differentiated AI toolchain, it will therefore enable us to get higher productivity...",
+      "page": 14
+    },
+    {
+      "question": "Does Comms lead growth or will BFSI chip in, and what interventions are needed in BFSI to gain market share?",
+      "answer": "Comms had a good quarter due to the Orange deal ramp-up, but Manufacturing and Retail/Travel/Transportation have also grown consistently. BFSI grew 5.4% CC this quarter after 8%+ in the prior two quarters and is expected to bounce back. Leadership changes and intensive focus have been applied to BFSI.",
+      "asked_by": "Abhishek Pathak",
+      "asked_by_role": "Analyst",
+      "topic": "Vertical Mix and BFSI Growth Strategy",
+      "evidence": "Thanks, Mohit. And just very quickly, just double-clicking on the vertical mix a bit, looks like Comms has stabilized quite nicely...",
+      "page": 15
+    },
+    {
+      "question": "Is growth primarily coming from deeper wallet share within existing strategic accounts or from clients improving overall spending volume?",
+      "answer": "Growth is coming from largest customers (accounts with more than USD 20 million), which continue to outpace the rest of the company, showing multi-product sales and market share gains with significant headroom.",
+      "asked_by": "Rod B",
+      "asked_by_role": "Analyst, DeepDive Equity Research",
+      "topic": "Growth Drivers and Client Wallet Share",
+      "evidence": "First question on growth drivers. I particularly want to ask whether your growth is primarily coming from deeper wallet share...",
+      "page": 16
+    },
+    {
+      "question": "Could you share to what extent you're seeing a business upside opportunity in quantum over the next 3 to 5 years?",
+      "answer": "Quantum is noted as an exciting space, useful for network optimization and reducing energy consumption in telecom (e.g., BT's network in the UK). While not a major revenue line in the next 12 months, it will become commercially viable as qubits increase.",
+      "asked_by": "Rod B",
+      "asked_by_role": "Analyst",
+      "topic": "Quantum computing opportunities and timeline",
+      "evidence": "could you share to what extent you're seeing a business upside opportunity in quantum over the next 3 to 5 years?",
+      "page": 17
+    },
+    {
+      "question": "What is the outlook on the communication vertical based on the pipeline and demand drivers? Also asked Rohit about margin drivers (fixed-price projects, employee pyramid) and Atul about outcome-based AI models.",
+      "answer": "Comms pipeline and visibility remain strong despite client concentration volatility. Large deals like UK mainframe modernization and Australian operator consolidation will scale up in upcoming quarters.",
+      "asked_by": "Gaurav Rateria",
+      "asked_by_role": "Analyst, Morgan Stanley",
+      "topic": "Communications vertical outlook, margins, and AI models",
+      "evidence": "First one for Mohit, for any outlook on communication vertical based on the kind of pipeline and demand drivers that you're seeing.",
+      "page": 18
+    },
+    {
+      "question": "Question regarding margins, T&M progress, FP opportunities, and pyramid rationalization.",
+      "answer": "Rohit Anand explained progress on T&M, remaining opportunities in FP, the unexercised pyramid rationalization margin lever of 3% to 4%, and balancing margin with reinvestments in growth.",
+      "asked_by": "Gaurav",
+      "asked_by_role": "Analyst",
+      "topic": "Margins and Pricing",
+      "evidence": "Yes. So, Gaurav, on margins, I would say when you look at the business on the T&M side... So as we go forward, definitely there's a movement that we can still drive",
+      "page": 18
+    },
+    {
+      "question": "Question regarding how the company is looking at pricing perspective.",
+      "answer": "Atul Soneja explained the pricing mechanism for human and agents working together (human in the loop/on the loop), adoption of Vector Squad-based pricing in F&A, and token economics.",
+      "asked_by": "Gaurav",
+      "asked_by_role": "Analyst",
+      "topic": "Pricing Models",
+      "evidence": "Yes. And again, very quickly on how are we looking at it from a pricing perspective.",
+      "page": 19
+    },
+    {
+      "question": "With some slowdown in AI-led capex by enterprise clients, do you believe budgets can shift towards system integration and services, and is that pipeline converting into deal wins?",
+      "answer": "Client spend on AI capex was never a very significant factor in budgets as it represents a small fraction of IT budgets. However, decreases in hardware and memory costs could leave clients with more to spend on technology and services overall.",
+      "asked_by": "Sandeep Shah",
+      "asked_by_role": "Analyst",
+      "topic": "AI capex slowdown and enterprise IT budgets",
+      "evidence": "with some slowdown in the AI-led capex by the enterprise client, do you believe the budgets of the enterprise client can now shift towards system integration and services?",
+      "page": 19
+    },
+    {
+      "question": "Can you give clarity on the reversal of one-time project of 60, 70 bps that may reverse in 3Q?",
+      "answer": "It is not a reversal, but a ramp-up that happened in Q1 leading to a Q-o-Q decline over Q2 and Q3, with an additional broadly 0.5% impact in Q3 before normalization.",
+      "asked_by": "Sandeep Shah",
+      "asked_by_role": "Analyst",
+      "topic": "European auto revenue impact",
+      "evidence": "the reversal of one-time project of 60, 70 bps has not reversed in 2Q. It may reverse in 3Q. Can you give some clarity on this?",
+      "page": 20
+    }
+  ],
+  "risks": [
+    {
+      "point": "Automation may reduce the effort required to deliver existing services and could put pressure on effort-based revenue models.",
+      "evidence": "In some areas, automation will reduce the effort required to deliver existing services and may put pressure on effort-based revenue models.",
+      "page": 8
+    },
+    {
+      "point": "Wage hikes partially offset margin improvements.",
+      "evidence": "The margin improvement was driven by strong volume growth and Project Fortius savings, partially offset by the wage hikes.",
+      "page": 9
+    },
+    {
+      "point": "Sequential revenue headwind in Manufacturing expected in Q3 due to automotive program normalization.",
+      "evidence": "A sequential revenue headwind associated with the program is expected in Q3 as well, though to a much smaller extent.",
+      "page": 9
+    },
+    {
+      "point": "ADMS business is seeing productivity expectations on large contract renewals which may make growth a little bit muted.",
+      "evidence": "ADMS, while it has grown very well this quarter, 7.6% year-on-year, that business is actually seeing the productivity expectations on large contract renewals. So maybe that will be a little bit muted.",
+      "page": 12
+    },
+    {
+      "point": "Weaknesses in the European auto manufacturing business.",
+      "evidence": "We continue to see some weaknesses in our European auto manufacturing business, but those are all manageable within the existing portfolio that we have.",
+      "page": 14
+    },
+    {
+      "point": "BFSI growth has been a slower burn than initially expected by management.",
+      "evidence": "It has been slower burn candidly than I had expected when I started",
+      "page": 16
+    },
+    {
+      "point": "Significant client concentration in the communications business creates a degree of volatility.",
+      "evidence": "Obviously, there is a significant amount of client concentration that we have in this business, and so therefore, there is a degree of volatility that comes there.",
+      "page": 18
+    },
+    {
+      "point": "Competitive pressures within the industry remain very high, contributing to price compression.",
+      "evidence": "the competitive pressures within the industry are still very high. So that's the sort of a trade-off, right? I do feel that a lot of the cost compression, or the price compression that we've seen in the industry, has been because of competitive intensity",
+      "page": 11
+    }
+  ],
+  "strategic_initiatives": [
+    {
+      "point": "Delivering business outcome-oriented solutions leveraging above-industry-tenured staff and talent investments.",
+      "evidence": "We are now winning share based on our talent investment and their focus. We have above-industry-tenured staff focused on delivering business outcome-oriented solutions",
+      "page": 2
+    },
+    {
+      "point": "Strengthening TechM Helix AI initiative platforms, partnerships, and industry capabilities to move clients from pilots to large-scale implementation.",
+      "evidence": "under TechM Helix, our AI initiative, this quarter, we strengthened the platforms, partnerships, and industry capabilities that underpin all of our AI offerings.",
+      "page": 3
+    },
+    {
+      "point": "Investing in technologies with a longer horizon through Makers Lab, marking its 12th anniversary.",
+      "evidence": "Finally, we continue to invest in technologies with a longer horizon. Makers Lab, which marked its 12th anniversary this quarter, remains an important part of this effort.",
+      "page": 4
+    },
+    {
+      "point": "Delivering core insurance applications, vulnerability management, environment services, release engineering, and run operations to strengthen platform modernization, operational efficiency, security, and observability.",
+      "evidence": "engagement, spanning core insurance applications, vulnerability management, environment services, release engineering, and run operations. The engagement will strengthen platform modernization, improve operational efficiency, strengthen security, and enhance observability.",
+      "page": 3
+    },
+    {
+      "point": "Building an AI growth engine under Helix comprising an AI tool chain for every service line and AI transformation for every vertical.",
+      "evidence": "Our strategy is to build an AI growth engine under Helix, which has two complementary dimensions, AI tool chain for every service line... And second is around AI transformation for every vertical",
+      "page": 6
+    },
+    {
+      "point": "Utilizing TechM Orion and Orion Marketplace, which leverages TechM's AI IP and reusable agent capabilities for service lines.",
+      "evidence": "TechM Orion and the Orion Marketplace, which leverages TechM's AI IP and reusable agent capabilities, enabling service lines to accelerate AI adoption from a common platform",
+      "page": 6
+    },
+    {
+      "point": "Established a zero-gravity architecture for Telco to help telcos overcome legacy complexity and move towards autonomous operations.",
+      "evidence": "For Telecom, we established a zero-gravity architecture which enables a diagnostic framework to help telcos overcome legacy complexity and move towards autonomous operations.",
+      "page": 6
+    },
+    {
+      "point": "Embedding Responsible AI throughout the solution lifecycle with red teaming, trusted data, traceability, security, and IP provenance alongside a dedicated responsible AI practice.",
+      "evidence": "Responsible AI is embedded throughout the solution lifecycle, with red teaming, trusted data, traceability, security, and IP provenance built into how we design, deploy, and operate AI solutions. We have also established a dedicated responsible AI practice",
+      "page": 7
+    },
+    {
+      "point": "Moving from co-sell to co-create through partnerships with Google Cloud, AWS, Microsoft, SAP, ServiceNow, Salesforce, NVIDIA, Dell, Intel, and Qualcomm to build differentiated industry solutions.",
+      "evidence": "We are also moving decisively from co-sell to co-create, which is around combining Tech Mahindra's domain depth... with inherent strengths of our partners",
+      "page": 5
+    },
+    {
+      "point": "Project Helix serves as the transformation engine bringing together AI toolchains across every service line and industry vertical.",
+      "evidence": "Project Helix is the engine of this transformation, bringing together AI toolchains across every service line and AI-led transformation across every industry vertical.",
+      "page": 4
+    },
+    {
+      "point": "Strengthening TechM Helix through strategic investments in industry solutions, engineering capabilities, and people, including Zero-Gravity telco architecture and Consumer Agentic Experience Studio.",
+      "evidence": "We continue to strengthen TechM Helix through strategic investments in industry solutions, engineering capabilities, and our people. Zero-Gravity telco architecture and Consumer Agentic Experience Studio are part of this effort",
+      "page": 3
+    },
+    {
+      "point": "Deploying an AI-driven, skill-led workforce model linking career progression to capability, domain proficiency, and AI fluency.",
+      "evidence": "We introduced an AI-driven, skill-led model linking career progression to capability, domain proficiency, and AI fluency.",
+      "page": 10
+    },
+    {
+      "point": "Shifted the focus of the BORN business from mid-market more to largest enterprise clients.",
+      "evidence": "for our BORN business, we shifted the focus of that business from mid-market more to our largest enterprise clients. So that transition is still very much in place.",
+      "page": 12
+    },
+    {
+      "point": "Developing a differentiated AI toolchain for each and every single service line.",
+      "evidence": "The trick is to have a differentiated AI toolchain for each and every single service line, and that is what we're very focused on doing.",
+      "page": 12
+    },
+    {
+      "point": "Creating industry transformation roadmaps combined with AI toolchains to lead to above-industry-average growth rates.",
+      "evidence": "On the vertical side, we're focused on making sure that we have the industry transformation roadmaps. I think a combination of both of them, the AI toolchain and the industry roadmaps, will lead to above-industry-average growth rate",
+      "page": 12
+    },
+    {
+      "point": "Building specific AI toolchains for each and every single service line to release head count across fixed-price projects and enable growth.",
+      "evidence": "as a result of the specific AI toolchain, we're building for each and every single service line, to be able to release head count across our fixed-price projects",
+      "page": 12
+    },
+    {
+      "point": "Building a differentiated AI toolchain for every service line to drive higher productivity in fixed-price and managed services contracts.",
+      "evidence": "The first is we are building a differentiated AI toolchain for every single service line that we have in the company. As we build that differentiated AI toolchain, it will therefore enable us to get higher productivity...",
+      "page": 6
+    },
+    {
+      "point": "Making team changes and bringing in additional leadership focused on the BFSI vertical.",
+      "evidence": "We have made a few small changes to the team. We have brought in additional leadership, and we remain very confident about our medium to long-term opportunities in BFSI.",
+      "page": 16
+    },
+    {
+      "point": "Turbocharge program focused on revenue from accounts generating more than US$20 million in revenues.",
+      "evidence": "as a result of our turbocharge program, we have always been focused on revenue from accounts where we get more than US$20 million in revenues",
+      "page": 16
+    },
+    {
+      "point": "Building quantum capabilities ahead of peers, including research and customer research in post-quantum cryptography and code modernization for AI and quantum.",
+      "evidence": "And so by building this quantum capability ahead of all of our peers ... our teams continue to make significant progress over here.",
+      "page": 17
+    },
+    {
+      "point": "Driving efficiency, automation, and rationalization in FP program delivery.",
+      "evidence": "continue to drive efficiency, automation, and rationalization in terms of how we deliver those programs.",
+      "page": 18
+    }
+  ],
+  "management_sentiment": {
+    "overall": "positive",
+    "confidence": 0.9,
+    "tone_score": null,
+    "rationale": "Management expressed high confidence driven by broad-based revenue growth, twelve consecutive quarters of margin expansion, strong deal wins exceeding $1 billion, and sustained progress on strategic AI initiatives."
+  },
+  "missing_fields": [],
+  "grounding": {
+    "points_checked": 173,
+    "points_dropped": 0,
+    "numeric_checks_failed": 0,
+    "forward_look_checks_failed": 0,
+    "verdict": "pass",
+    "notes": [
+      "page corrected to 2 for a tldr item",
+      "page corrected to 2 for a tldr item",
+      "page corrected to 11 for a tldr item",
+      "page corrected to 2 for a key_developments item",
+      "page corrected to 2 for a key_developments item",
+      "page corrected to 2 for a key_developments item",
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 5 for a key_developments item",
+      "page corrected to 5 for a key_developments item",
+      "page corrected to 5 for a key_developments item",
+      "page corrected to 5 for a key_developments item",
+      "page corrected to 8 for a key_developments item",
+      "page corrected to 10 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 10 for a key_developments item",
+      "page corrected to 2 for a key_developments item",
+      "page corrected to 2 for a management_commentary item",
+      "page corrected to 11 for a management_commentary item",
+      "page corrected to 5 for a management_commentary item",
+      "page corrected to 15 for a management_commentary item",
+      "page corrected to 2 for a financial_performance item",
+      "page corrected to 2 for a financial_performance item",
+      "page corrected to 2 for a revenue_profitability item",
+      "page corrected to 2 for a segment_performance item",
+      "page corrected to 3 for a segment_performance item",
+      "page corrected to 2 for a segment_performance item",
+      "page corrected to 2 for a segment_performance item",
+      "page corrected to 2 for a segment_performance item",
+      "page corrected to 2 for a segment_performance item",
+      "page corrected to 2 for a segment_performance item",
+      "page corrected to 9 for a guidance item",
+      "page corrected to 11 for a guidance item",
+      "page corrected to 2 for a management_outlook item",
+      "page corrected to 8 for a management_outlook item",
+      "page corrected to 10 for a management_outlook item",
+      "page corrected to 11 for a management_outlook item",
+      "page corrected to 10 for a key_metrics item",
+      "page corrected to 8 for a key_metrics item",
+      "page corrected to 7 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 8 for metric Associates skilled on agent platforms",
+      "page corrected to 8 for a key_metrics item",
+      "page corrected to 10 for metric Profit After Tax (USD)",
+      "page corrected to 10 for a key_metrics item",
+      "page corrected to 10 for metric Profit After Tax (INR)"
+    ]
+  },
+  "processing": {
+    "provider": "openai_compatible",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "2026-11-v1.2",
+    "chunks": 14,
+    "duration_s": 51.45,
+    "warnings": [
+      "digest for key_developments capped from 25 to 12 items for TL;DR",
+      "digest for management_commentary capped from 23 to 12 items for TL;DR",
+      "digest for segment_performance capped from 22 to 12 items for TL;DR",
+      "digest for management_outlook capped from 16 to 10 items for TL;DR",
+      "digest for key_metrics capped from 31 to 20 items for TL;DR",
+      "digest for notable_qa capped from 14 to 10 items for TL;DR",
+      "digest for strategic_initiatives capped from 21 to 10 items for TL;DR",
+      "digest compacted cleanly to 25460 chars for final stage",
+      "dropped 1 malformed or null-required LLM item(s)"
+    ]
+  }
+}

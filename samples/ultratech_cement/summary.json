@@ -1,0 +1,1235 @@
+{
+  "schema_version": "1.1",
+  "company": "UltraTech Cement Limited",
+  "nse_symbol": "ULTRACEMCO",
+  "bse_code": "532538",
+  "scrip_code": "532538",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-19",
+  "source": "OFFICIAL_IR",
+  "source_url": "https://www.ultratechcement.com/content/dam/ultratechcementwebsite/pdf/financials/earnings-call/q2fy27-earnings-call-transcript.pdf",
+  "tldr": [
+    {
+      "point": "UltraTech reported a 21% increase in net profit for Q2 FY27 driven by efficiency gains, volume growth of 13.8%, and improved capacity utilization of 71%.",
+      "evidence": "improvement in efficiency and a 21% increase in net profit.",
+      "page": 2
+    },
+    {
+      "point": "Cement prices rose substantially in October with expectations of further price improvements in the coming months, helping absorb elevated fuel and operating costs.",
+      "evidence": "Prices for your benefit have risen substantially in the month of October and continue to stay high. My sense is that there is more price improvement that will happen in the near future",
+      "page": 2
+    },
+    {
+      "point": "The newly launched Wires and Cables business under the brand Ultravolt is scaling up faster than planned, with INR1,100 crores spent out of INR1,800 crores sanctioned.",
+      "evidence": "So we are scaling up our business, and we will want to grow this business at a much faster pace than we had planned.",
+      "page": 6
+    },
+    {
+      "point": "Management maintains full-year FY27 capex guidance at plus-minus INR10,000 crores and expects net debt to EBITDA to fall below 1x by March.",
+      "evidence": "I will still stick to INR10,000, but it will be better to look at a full year number after the Q3 results. Plus minus INR10,000 crores.",
+      "page": 7
+    },
+    {
+      "point": "Key risks include cost pressures from West Asian conflicts pushing up pet coke prices, diesel inflation, and tight domestic coal availability.",
+      "evidence": "West Asia conflict that flared up again and pushed fuel costs higher.",
+      "page": 2
+    }
+  ],
+  "key_developments": [
+    {
+      "point": "Cement prices rose substantially in October and are expected to see more price improvement in the next couple of months.",
+      "evidence": "Prices for your benefit have risen substantially in the month of October and continue to stay high. My sense is that there is more price improvement that will happen in the near future",
+      "page": 2
+    },
+    {
+      "point": "Commissioned a greenfield cement capacity in the Southern markets during the quarter.",
+      "evidence": "This quarter, we have commissioned a greenfield cement capacity in the Southern markets.",
+      "page": 2
+    },
+    {
+      "point": "Commissioned 4.6 million tons of capacity in September, taking domestic cement capacity to 204.7 million tons, including 3.6 million tons greenfield capacity at Petnikota in Andhra and 1 million ton debottlenecking at 3 units.",
+      "evidence": "Our growth plans is the next topic, which I want to touch upon. We commissioned 4.6 million tons of capacity in the month of September, taking our domestic cement capacity to 204.7 million tons, which includes the 3.6 million tons greenfield capacity at Petnikota in Andhra and 1 million ton of debottlenecking at 3 other units.",
+      "page": 3
+    },
+    {
+      "point": "Added 116 megawatts of renewable power and 10 megawatt of waste heat recovery, bringing 47% of power needs from non-fossil fuel sources and reaching a milestone of 2 gigawatts of green power for captive consumption.",
+      "evidence": "During the quarter, we also added 116 megawatts of renewable power, 10 megawatt of waste heat recovery. So our green power index keeps on rising, 47% of our power needs were met from non-fossil fuel sources. We have also achieved a unique status of having 2 gigawatts of green power for captive consumption as a manufacturing sector.",
+      "page": 4
+    },
+    {
+      "point": "Launched Wires and Cables business under the brand Ultravolt on 3rd September, with planned investment of INR1,800 crores, of which INR1,100 crores has been spent.",
+      "evidence": "On 3rd September this year, we launched our Wires and Cables business under the brand Ultravolt. We already have a huge channel partner force in place. The investment of INR1,800 crores, which has been planned, we have spent around INR1,100 crores till date",
+      "page": 5
+    },
+    {
+      "point": "Ultravolt wires and cables business is scaling up faster than planned, with pricing positioned at market parity and differentiation driven by unique products like Class 5 insulation material and e-beam technology.",
+      "evidence": "So we are scaling up our business, and we will want to grow this business at a much faster pace than we had planned.",
+      "page": 6
+    },
+    {
+      "point": "The company is expanding its electrical accessories range by immediately developing PVC conduits required for wires, while ruling out entry into fans, tube lights, decorative items, or bulbs.",
+      "evidence": "PVC conduit is an immediate thing that we are developing, which is required for our wires.",
+      "page": 7
+    },
+    {
+      "point": "Raised NCDs of about INR5,000 crores at 7.25% for 2 months during the quarter.",
+      "evidence": "I had raised NCDs of about INR5,000 crores at 7.25%, which were there for 2 months.",
+      "page": 7
+    },
+    {
+      "point": "India Cements is clocking INR500 per ton in books and will undergo major shutdowns for kilns, upgradation, WHRS coolers, and preheater height increases to achieve cost improvements towards a 4-digit mark, aiming for a fabulous quarter by January-March 2028.",
+      "evidence": "India Cements, my colleague just pointed out, India Cements, where we clocked INR500 per ton in their books will get a lot of cost improvement advantage now to take us to a 4-digit mark",
+      "page": 13
+    },
+    {
+      "point": "The company has already reached about 6,500 store network and aims to reach about 10,000 stores in the next 3 years (28-29).",
+      "evidence": "Yes. So we have already reached about 6,500 store network. We will not stop before 10,000 stores, which should happen in the next 3 years which is 28-29",
+      "page": 15
+    },
+    {
+      "point": "Refurbishment or retrofit of India Cements plants is being undertaken, which is expected to bring a big delta in profitability.",
+      "evidence": "I think I'm waiting for the India Cements plants refurbishment or retrofit that we are undertaking now, you will see a big delta improve our profitability after that.",
+      "page": 15
+    }
+  ],
+  "management_commentary": [
+    {
+      "point": "Discussed Q2 price trends, noting stable pan-India trade prices, a soft August, and a strong upward exit in September with trade prices exiting at least about 3% above the Q1 average.",
+      "evidence": null,
+      "page": null,
+      "speaker": "Mr. Atul Daga",
+      "tone": "confident"
+    },
+    {
+      "point": "Highlighted that UltraTech achieved an improvement in operating performance, higher capacity utilization, stable realizations, efficiency gains, and a 21% increase in net profit despite cost increases.",
+      "evidence": null,
+      "page": null,
+      "speaker": "Mr. Atul Daga",
+      "tone": "confident"
+    },
+    {
+      "point": "Confident in the new Ultravolt wires and cables business, noting strong initial retail reach exceeding 80,000 points and over 1,500 UltraTech UBS channel partners signing up.",
+      "evidence": "This is the first month of launch or first month of operation... Please have patience, we will deliver an electrifying performance... Our retail reach has already crossed about 80,000 points and growing very rapidly.",
+      "page": 5,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Cement demand is resilient, prices have held through monsoons and are turning up at exit, while cost remains a challenge amidst West Asia situation.",
+      "evidence": "Cement demand is resilient, and we shall keep growing very strong. Prices have held through the monsoons are turning up at the exit and seem to be holding. Cost remains a challenge whilst West Asia situation unfold on an everyday basis.",
+      "page": 4,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "The response for Ultravolt is phenomenal, prompting faster scaling than originally planned.",
+      "evidence": "Firstly, the feedback, the response that we have got is phenomenal. So we are scaling up our business...",
+      "page": 6,
+      "speaker": "Unidentified Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Clarified that Tamil Nadu levy of INR160 per ton for India Cements is already accounted for and no relief or additional cost will be incurred from the effective date onwards.",
+      "evidence": "Whatever has been paid, it has been paid, no relief would be there.",
+      "page": 6,
+      "speaker": "K.C. Jhanwar",
+      "tone": "neutral"
+    },
+    {
+      "point": "Reiterated full-year capex guidance of plus-minus INR10,000 crores, noting it is better to look at a full-year number after Q3 results.",
+      "evidence": "I will still stick to INR10,000, but it will be better to look at a full year number after the Q3 results. Plus minus INR10,000 crores.",
+      "page": 7,
+      "speaker": "Unidentified Management",
+      "tone": "neutral"
+    },
+    {
+      "point": "Raising NCDs of INR5,000 crores at 7.25% was described as a fantastic decision in hindsight.",
+      "evidence": "I think in hindsight, it was a fantastic decision because now nobody will get the money at 7.25%.",
+      "page": 7,
+      "speaker": "Unidentified Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Ramp-up for cables and wires is accelerating, with INR1,100 crores spent and committed, aiming to double production and reach number two in installed capacity without additional investment beyond INR1,800 crores.",
+      "evidence": "Ramp-up is what I was referring to because we have still spent and committed is INR1,100 crores...",
+      "page": 9,
+      "speaker": "Unidentified Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Detailed plans for incremental capacity expansion in the North will be presented before the end of the financial year.",
+      "evidence": "We will come with our detailed plans before the end of this financial year.",
+      "page": 10,
+      "speaker": "Unidentified Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Demand is the strongest support for the cement industry with strong momentum expected till March '29 driven by data centres, private capex, semiconductor industry, urban housing, and government announcements.",
+      "evidence": "demand is what is the strongest support for the cement industry at the moment and for period ending till March '29 we should see very strong momentum in cement consumption.",
+      "page": 11,
+      "speaker": "Unidentified Management Speaker",
+      "tone": "confident"
+    },
+    {
+      "point": "Retail demand is not going anywhere, and trade ratios remain between 65% and 67%.",
+      "evidence": "retail demand is not going anywhere",
+      "page": 11,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Now prices are leading the way. So, this is a sweet spot to be in, price improvements, volume growth, cost optimization.",
+      "evidence": "Now prices are leading the way. So, this is a sweet spot to be in, price improvements, volume growth, cost optimization",
+      "page": 12,
+      "speaker": "Atul sir",
+      "tone": "confident"
+    },
+    {
+      "point": "Business as usual is expected to deliver the INR1,400 EBITDA per ton exit March '28 vision; if cost pressures come in, they will be covered by price increases.",
+      "evidence": "Business as usual is what my expectation is to deliver that INR1,400. If the cost pressures come in, they will get covered by price increases. So yes, we will deliver our commitment.",
+      "page": 13,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Southern markets are in a very happy place with capacities fully sold out, strong demand driven by data centers, auto, housing, and metro construction, robust volume growth, improving prices, and optimized costs.",
+      "evidence": "Our capacities are fully sold out in South... yes, it's a very happy place to be in.",
+      "page": 14,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Highlighting UltraTech's consistent performance, growing at a pace higher than the industry and delivering higher profitability.",
+      "evidence": "compare it with the rest of the industry put together on one side and UltraTech on the other side, we have consistently grown at a pace higher than the industry",
+      "page": 3,
+      "speaker": "Mr. Atul Daga",
+      "tone": "confident"
+    },
+    {
+      "point": "Announcing a forthcoming organic growth plan that will take capacity beyond 240 million tons.",
+      "evidence": "I am waiting to announce our next phase of growth, which will take us beyond your imagination, beyond our 240 million tons of capacity, the organic growth plan.",
+      "page": 4,
+      "speaker": "Mr. Atul Daga",
+      "tone": "confident"
+    }
+  ],
+  "financial_performance": [
+    {
+      "point": "Interest costs jumped roughly 22% quarter-on-quarter due to raising NCDs of INR5,000 crores at 7.25% for 2 months.",
+      "evidence": "interest costs jumped quite a bit in the quarter, up 22% or so Q-o-Q. Could you just understand why that happened? Yes. I had raised NCDs of about INR5,000 crores at 7.25%",
+      "page": 7
+    }
+  ],
+  "revenue_profitability": [
+    {
+      "point": "UltraTech achieved a 21% increase in net profit for the quarter.",
+      "evidence": "improvement in efficiency and a 21% increase in net profit.",
+      "page": 2
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Wires and Cables (Ultravolt)",
+      "notes": "Business is scaling up faster than planned with unique products like Class 5 insulation and e-beam technology commanding a premium. Pricing is at market parity (e.g., Greencore entry-level Class 5 HR FR wires). Expenses for the business are routine and not material.",
+      "evidence": "So we are scaling up our business, and we will want to grow this business at a much faster pace than we had planned.",
+      "page": 6
+    },
+    {
+      "segment": "Cables and Wires",
+      "notes": "To be reported in standalone financials as a division from next quarter. Targeted revenue of INR10,000 crores based on past copper prices has shifted to INR16,000 crores to INR18,000 crores depending on current copper prices. Spent and committed INR1,100 crores out of INR1,800 crores.",
+      "evidence": "Cable and Wire will be reported in stand-alone financials from next quarter. It's not a subsidiary or something? It is a division. So, it's part of my financials.",
+      "page": 9
+    },
+    {
+      "segment": "South Region",
+      "notes": "Capacities fully sold out; volume growth between 15% and 20% on a capacity of about 50 million tons; strong pricing, cost reduction, and profitability heading towards all-India averages.",
+      "evidence": "Our capacities are fully sold out in South... We grew between 15% and 20% volume terms on our capacity which is about 50 million tons in South already and growing.",
+      "page": 14
+    },
+    {
+      "segment": "Ultravolt / Wires and Cables",
+      "notes": "Current capacity spends will be enough to take up to INR17,000 crores to INR18,000 crores of revenue. The business is 25 days old with substantial presence gained in the first month.",
+      "evidence": "your current capacity spends that you're doing will be enough to take up to INR17,000 crores, INR18,000 crores of revenue. [...] This is just 25 days old business for us.",
+      "page": 15
+    }
+  ],
+  "guidance": [
+    {
+      "point": "On track to reach 240 million tons of capacity as planned without any surprises.",
+      "evidence": "We are on track to reach 240 million tons of capacity as planned without any surprises.",
+      "page": 4,
+      "area": "capex",
+      "timeline": "FY27"
+    },
+    {
+      "point": "Full year capex guidance stands at plus-minus INR10,000 crores.",
+      "evidence": "I will still stick to INR10,000, but it will be better to look at a full year number after the Q3 results. Plus minus INR10,000 crores.",
+      "page": 7,
+      "area": "capex",
+      "timeline": "FY27"
+    },
+    {
+      "point": "Kcal cost of fuel is expected to remain around INR2.2 for the third and fourth quarters, assuming stable fuel prices.",
+      "evidence": "INR2.1 might have gone to INR2.2. ... Okay. And you're suggesting that 3Q, 4Q should be similar, around INR2.2.",
+      "page": 8,
+      "area": "margin",
+      "timeline": "3Q, 4Q"
+    },
+    {
+      "point": "Matured performance for the cables and wires business is expected for fiscal '28.",
+      "evidence": "we should see matured performance for fiscal '28.",
+      "page": 9,
+      "area": "revenue",
+      "timeline": "fiscal '28"
+    },
+    {
+      "point": "Deliver INR1,400 EBITDA per ton exit by March '28.",
+      "evidence": "We had a INR1,400 EBITDA per ton exit March '28 vision or guidance... Business as usual is what my expectation is to deliver that INR1,400.",
+      "page": 13,
+      "area": "margin",
+      "timeline": "March 2028"
+    },
+    {
+      "point": "Expecting very good volume growth for cement till March 2029 (next 2.5 - 3 years).",
+      "evidence": "The next 2.5 - 3 years till March '29, we should be seeing a very good volume growth for cement.",
+      "page": 15,
+      "area": "volume growth",
+      "timeline": "Next 2.5 - 3 years till March '29"
+    }
+  ],
+  "management_outlook": [
+    {
+      "point": "Expects full benefit of recent price increases to reflect in Q3 earnings rather than immediately due to festive weeks slowing down absorption.",
+      "evidence": "so we expect the full benefit of these price increases to reflect in the Q3 earnings rather than immediately.",
+      "page": 3
+    },
+    {
+      "point": "Anticipates further price improvements in the near future over the next couple of months.",
+      "evidence": "My sense is that there is more price improvement that will happen in the near future, in the next couple of months, that is to say.",
+      "page": 2
+    },
+    {
+      "point": "Expect industry to grow very strong and UltraTech to grow stronger, supported by capacity addition and market reach, with activity picking up mid-November after Chhath Puja and festive season.",
+      "evidence": "Looking ahead, most estimates put industry should grow very strong. We expect to grow stronger, supported by our capacity addition and market reach. Activity typically picks up mid-November or as you are all aware, after what is called Chhath Puja",
+      "page": 3
+    },
+    {
+      "point": "Rural demand might soften in some areas due to weak monsoons, while urban housing, infrastructure, and private sector capex will continue to grow very strongly.",
+      "evidence": "We expect rural demand might soften in some areas, while urban housing, infrastructure, private sector capex will continue to grow very strongly.",
+      "page": 4
+    },
+    {
+      "point": "Entering the strongest season of the year with better price run rate, more capacity, and cost structure improving with scale.",
+      "evidence": "We are entering now the strongest season of the year with a better price run rate, more capacity and cost structure that improves with scale.",
+      "page": 2
+    },
+    {
+      "point": "Intention is to absorb costs through price increases implemented in September, October, and thereafter, implying higher year-on-year EBITDA per ton for the next 2 quarters.",
+      "evidence": "With these price increases, do you expect to absorb cost implying your EBITDA per ton on a year-on-year basis remain higher on the next 2 quarters as well? That's the intention.",
+      "page": 8
+    },
+    {
+      "point": "Net debt to EBITDA, which increased to 1.26x at the end of September '26 (from 0.94x at March end), is expected to reduce to below 1x by the end of March.",
+      "evidence": "We are at 1.26x net debt EBITDA at the end of September '26. But by the end of March, I will be below 1x net debt to EBITDA.",
+      "page": 8
+    },
+    {
+      "point": "Operating leverage advantage will kick in with a decent reversal on fixed costs in the next quarter.",
+      "evidence": "the operating leverage advantage will kick in.",
+      "page": 9
+    },
+    {
+      "point": "North region is an area of focus for incremental capacity expansion due to consistently high capacity utilization.",
+      "evidence": "in North, given we are consistently operating at fairly high capacity utilization, is that an area of focus for us from an incremental expansion point of view? Yes, please.",
+      "page": 10
+    },
+    {
+      "point": "Cement demand will remain strong driven by urban housing, data centres, semiconductor industry, private capex, and government metro extensions.",
+      "evidence": "demand, all in all, will remain strong.",
+      "page": 11
+    },
+    {
+      "point": "Rural demand will hold up as nearly 40% of rural markets are no longer dependent on the agri sector, alongside strong monsoons over the last 4 years.",
+      "evidence": "almost 40% of rural markets are no longer dependent on agri sector. Plus, last 4-year monsoons have been very strong.",
+      "page": 11
+    },
+    {
+      "point": "Industry is expected to see a first half growth of 8% or thereabout, and cement demand should do very well November onwards.",
+      "evidence": "industry will have a first half growth of 8% or thereabout... Cement industry goes through the roof November onwards. So, the industry should do very well.",
+      "page": 11
+    },
+    {
+      "point": "Cement industry takes its time to first absorb its existing capacity in the market before price increases are taken, and now prices are leading the way.",
+      "evidence": "cement industry takes its time to first absorb its existing capacity in the market before price increases are taken. Now I think we are sold out. So, we have to take pricing.",
+      "page": 12
+    },
+    {
+      "point": "January-March 2028 quarter is expected to be a fabulous quarter for India Cements following planned shutdown and upgradation activities.",
+      "evidence": "as promised and committed into the fiscal '28 January-March '28 quarter to be a fabulous quarter for India Cements.",
+      "page": 13
+    },
+    {
+      "point": "Price increases and profitability improvements across regions are expected to be a gradual ramp-up linked to demand.",
+      "evidence": "It will be a gradual ramp-up. [...] Always is linked to demand. If we are running on a fully sold out basis, then naturally, it leads to improvement in profitability.",
+      "page": 15
+    },
+    {
+      "point": "India or cement is in a very sweet spot today, driven by good volume growth and demand in the economy.",
+      "evidence": "India is in a very sweet spot or cement is in a very sweet spot in India today. That is the biggest driver.",
+      "page": 4
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Net profit growth",
+      "value": "21%",
+      "change_yoy": "21%",
+      "period": "Q2 FY27",
+      "context": "Company net profit increase",
+      "evidence": "efficiency and a 21% increase in net profit.",
+      "page": 2
+    },
+    {
+      "metric": "Cost of fuel impact",
+      "value": "INR51.5 per bag",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "Up from INR45 a bag (INR6 per bag impact)",
+      "evidence": "the cost of fuel has gone up from INR45 a bag to INR51.5 a bag, INR6 per bag is an impact of fuel increases.",
+      "page": 6
+    },
+    {
+      "metric": "Kcal cost of fuel",
+      "value": "INR2.2 per kcal",
+      "change_yoy": null,
+      "period": "Current / 3Q, 4Q",
+      "context": "Energy cost",
+      "evidence": "INR2.1 might have gone to INR2.2. ... And you're suggesting that 3Q, 4Q should be similar, around INR2.2.",
+      "page": 8
+    },
+    {
+      "metric": "Other fixed costs per ton",
+      "value": "6% lower",
+      "change_yoy": "6% lower YoY",
+      "period": "Q2 FY27",
+      "context": "Compared to last year, after absorbing new capacity",
+      "evidence": "Other fixed costs per ton were 6% lower for us than the last year",
+      "page": 3
+    },
+    {
+      "metric": "Absolute fixed costs growth",
+      "value": "4%",
+      "change_yoy": "4%",
+      "period": "Q2 FY27",
+      "context": "Absolute fixed costs grew below volume growth",
+      "evidence": "even after absorbing new capacity because absolute fixed costs grew only 4%, well below the volume growth of 13.8%.",
+      "page": 2
+    },
+    {
+      "metric": "Volume growth",
+      "value": "13.8%",
+      "change_yoy": "13.8%",
+      "period": "Q2 FY27",
+      "context": "UltraTech volume growth comfortably ahead of industry demand growth of 10%",
+      "evidence": "Our growth of 13.8% this quarter is comfortably ahead",
+      "page": 3
+    },
+    {
+      "metric": "Capacity utilization",
+      "value": "71%",
+      "change_yoy": "Better than 66% last year",
+      "period": "Quarterly",
+      "context": "On a higher base",
+      "evidence": "Our capacity utilization was 71%, better than 66% last year on a higher base.",
+      "page": 3
+    },
+    {
+      "metric": "Project pipeline announcements",
+      "value": "INR 13.4 lakh crores",
+      "change_yoy": null,
+      "period": "By early September",
+      "context": "100 announcements including various regional infrastructure and industrial projects",
+      "evidence": "I believe there were 100 announcements worth about INR13.4 lakh crores by early September",
+      "page": 3
+    },
+    {
+      "metric": "Pet coke consumption mix",
+      "value": "25%",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "Reduced dependence on pet coke",
+      "evidence": "Today, we are down to about 25% of pet coke consumption in our overall mix.",
+      "page": 4
+    },
+    {
+      "metric": "Southern capacity",
+      "value": "50 million tons",
+      "change_yoy": null,
+      "period": "current",
+      "context": "Total capacity in the Southern region",
+      "evidence": "capacity which is about 50 million tons in South already and growing.",
+      "page": 14
+    },
+    {
+      "metric": "Waste heat recovery addition",
+      "value": "10 megawatt",
+      "change_yoy": null,
+      "period": "During the quarter",
+      "context": "Power capacity addition",
+      "evidence": "10 megawatt of waste heat recovery",
+      "page": 4
+    },
+    {
+      "metric": "Power from non-fossil fuel sources",
+      "value": "47%",
+      "change_yoy": null,
+      "period": "During the quarter",
+      "context": "Green power index",
+      "evidence": "47% of our power needs were met from non-fossil fuel sources",
+      "page": 4
+    },
+    {
+      "metric": "Green power for captive consumption",
+      "value": "2 gigawatts",
+      "change_yoy": null,
+      "period": "Current status",
+      "context": "Manufacturing sector milestone",
+      "evidence": "having 2 gigawatts of green power for captive consumption as a manufacturing sector",
+      "page": 5
+    },
+    {
+      "metric": "Thermal substitution rate",
+      "value": "7.2%",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "AFR systems commissioned at 2 plants",
+      "evidence": "We have commissioned AFR systems at 2 plants, taking our thermal substitution rate to about 7.2%.",
+      "page": 5
+    },
+    {
+      "metric": "Wires and Cables division capex spent to date",
+      "value": "INR1,100 crores",
+      "change_yoy": null,
+      "period": "To date",
+      "context": "Includes commitments made; total planned capex is INR1,800 crores.",
+      "evidence": "we have spent INR1,100 crores to date. INR1,100 crores include commitments made.",
+      "page": 10
+    },
+    {
+      "metric": "Ultravolt retail reach",
+      "value": "80,000 points",
+      "change_yoy": null,
+      "period": "First month of operation",
+      "context": "Wires and cables retail reach",
+      "evidence": "Our retail reach has already crossed about 80,000 points and growing very rapidly.",
+      "page": 5
+    },
+    {
+      "metric": "First half capex",
+      "value": "INR5,882 crores",
+      "change_yoy": "",
+      "period": "H1 FY27",
+      "context": "Strong first half capex outlay",
+      "evidence": "the first half seems to have been pretty strong at INR6,000-odd crores of capex, INR5,882 crores as I see.",
+      "page": 7
+    },
+    {
+      "metric": "Full year capex guidance",
+      "value": "Plus minus INR10,000 crores",
+      "change_yoy": "",
+      "period": "FY27",
+      "context": "Annual capital expenditure guidance",
+      "evidence": "I will still stick to INR10,000, but it will be better to look at a full year number after the Q3 results. Plus minus INR10,000 crores.",
+      "page": 7
+    },
+    {
+      "metric": "Net debt to EBITDA",
+      "value": "1.26x",
+      "change_yoy": "",
+      "period": "End of September '26",
+      "context": "Compared to 0.94x at March end",
+      "evidence": "March end, we were at 0.94x net debt EBITDA. We are at 1.26x net debt EBITDA at the end of September '26.",
+      "page": 8
+    },
+    {
+      "metric": "Net debt to EBITDA",
+      "value": "0.94x",
+      "change_yoy": "",
+      "period": "March end",
+      "context": "Previous fiscal year-end leverage",
+      "evidence": "March end, we were at 0.94x net debt EBITDA.",
+      "page": 8
+    },
+    {
+      "metric": "Tamil Nadu levy for India Cements",
+      "value": "INR160 per ton",
+      "change_yoy": "",
+      "period": "Q2 FY27",
+      "context": "Already accounted for in the quarter",
+      "evidence": "Just first question on India Cements. So that INR160 per ton of Tamil Nadu levy, is this accounted for in this quarter or not? It's already accounted for.",
+      "page": 6
+    },
+    {
+      "metric": "Spot realization increase over 2Q average",
+      "value": "5%",
+      "change_yoy": null,
+      "period": "September and October vis-a-vis second quarter average",
+      "context": "Pricing quantum increase",
+      "evidence": "Q2 average, say, about 5% is what we have seen an increase. Spot realization today are 5% higher than 2Q.",
+      "page": 8
+    },
+    {
+      "metric": "Fuel cost per ton (USD)",
+      "value": "$140 to $150 per ton",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "Translated dollar cost per ton for fuel",
+      "evidence": "it should be anywhere between $140 to $150 per ton.",
+      "page": 8
+    },
+    {
+      "metric": "Cables and Wires copper consumption capacity",
+      "value": "78,000 tons",
+      "change_yoy": null,
+      "period": "Annualized basis",
+      "context": "Installed capacity",
+      "evidence": "with that capacity of 78,000 tons of copper consumption on an annualized basis, we are already number two in our space.",
+      "page": 9
+    },
+    {
+      "metric": "Ultravolt revenue capacity",
+      "value": "INR17,000 crores to INR18,000 crores",
+      "change_yoy": null,
+      "period": "Current capacity spends",
+      "context": "Revenue potential from current capacity spends in Ultravolt",
+      "evidence": "your current capacity spends that you're doing will be enough to take up to INR17,000 crores, INR18,000 crores of revenue.",
+      "page": 15
+    },
+    {
+      "metric": "UHG Holdings shareholding",
+      "value": "41% UltraTech, 9% Grasim, 50% Hindalco",
+      "change_yoy": null,
+      "period": null,
+      "context": "Corporate guarantee given by UltraTech for UHG Holdings.",
+      "evidence": "UltraTech is 41% holding, 9% is held by Grasim, 50% is held by Hindalco.",
+      "page": 10
+    },
+    {
+      "metric": "Real estate players' land buying accumulation",
+      "value": "1.5x",
+      "change_yoy": null,
+      "period": "FY25 over FY24",
+      "context": "Land buying accumulated by real estate players.",
+      "evidence": "the land buying, which all these real estate players have accumulated in '25 over '24 was almost 1.5x.",
+      "page": 11
+    },
+    {
+      "metric": "Industry first quarter cement growth",
+      "value": "6.5%",
+      "change_yoy": null,
+      "period": "First quarter",
+      "context": "Cement industry growth rate.",
+      "evidence": "First quarter was 6.5%, this quarter could be 9%. So, you're already at 7.5%, 8% for supposedly a weaker period",
+      "page": 11
+    },
+    {
+      "metric": "Industry first half cement growth estimate",
+      "value": "8% or thereabout",
+      "change_yoy": null,
+      "period": "First half",
+      "context": "Estimated cement industry growth.",
+      "evidence": "industry will have a first half growth of 8% or thereabout.",
+      "page": 11
+    },
+    {
+      "metric": "Trade ratio",
+      "value": "65.7% or 66% or 65.1% (between 65% and 67%)",
+      "change_yoy": "consistent",
+      "period": "reported period",
+      "context": "UltraTech trade ratios reflecting retail demand",
+      "evidence": "So, whether it is 65.7% or 66% or 65.1%. So, it's between 65% and 67% our trade ratios",
+      "page": 12
+    },
+    {
+      "metric": "Fuel cost",
+      "value": "INR2.1 probably going to INR2.2 per kcal",
+      "change_yoy": null,
+      "period": "second half of the fiscal",
+      "context": "Fuel cost per kcal",
+      "evidence": "Sir, you indicated INR2.1 probably going to INR2.2 per kcal.",
+      "page": 13
+    },
+    {
+      "metric": "Premium cement share",
+      "value": "37%",
+      "change_yoy": null,
+      "period": "current quarter",
+      "context": "Percentage of premium cement in total sales",
+      "evidence": "37% is my premium cement and blended cement would be 67.3%.",
+      "page": 14
+    },
+    {
+      "metric": "Blended cement share",
+      "value": "67.3%",
+      "change_yoy": null,
+      "period": "current quarter",
+      "context": "Percentage of blended cement in total sales",
+      "evidence": "37% is my premium cement and blended cement would be 67.3%.",
+      "page": 14
+    },
+    {
+      "metric": "Ultravolt distribution reach",
+      "value": "15,000 pin codes",
+      "change_yoy": null,
+      "period": "current",
+      "context": "Pin code presence and availability for Ultravolt",
+      "evidence": "If I remember it right, 15,000 pin codes. And yes, material has to be available at all those pin codes.",
+      "page": 14
+    },
+    {
+      "metric": "Export and others revenue Q1",
+      "value": "INR1.5 billion",
+      "change_yoy": null,
+      "period": "Q1",
+      "context": "Previous quarter revenue baseline",
+      "evidence": "increased to INR3.2 billion from INR1.5 billion in 1Q.",
+      "page": 14
+    },
+    {
+      "metric": "South capacity volume growth",
+      "value": "15% to 20%",
+      "change_yoy": null,
+      "period": "current",
+      "context": "Volume growth on Southern capacity of about 50 million tons",
+      "evidence": "We grew between 15% and 20% volume terms on our capacity which is about 50 million tons in South already",
+      "page": 14
+    },
+    {
+      "metric": "UBS network trade sales share",
+      "value": "more than 25%",
+      "change_yoy": null,
+      "period": "current",
+      "context": "Percentage of trade sales going through UBS network",
+      "evidence": "It's a phenomenal number, more than 25% of trade sales is through UBS network.",
+      "page": 15
+    },
+    {
+      "metric": "Store network",
+      "value": "6,500 stores",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "Store network reach",
+      "evidence": "we have already reached about 6,500 store network.",
+      "page": 15
+    },
+    {
+      "metric": "Target store network",
+      "value": "10,000 stores",
+      "change_yoy": null,
+      "period": "Next 3 years (28-29)",
+      "context": "Target store network reach",
+      "evidence": "which should happen in the next 3 years which is 28-29, we should be reaching about 10,000 stores.",
+      "page": 15
+    },
+    {
+      "metric": "ROCE (company level previous year)",
+      "value": "13%",
+      "change_yoy": null,
+      "period": "Last year",
+      "context": "Capital allocation ROCE mentioned by analyst",
+      "evidence": "I think we currently do 13% ROCE last year",
+      "page": 15
+    },
+    {
+      "metric": "ROCE (Wires and Cables segment)",
+      "value": "22% - 23%",
+      "change_yoy": null,
+      "period": "Current",
+      "context": "Wires and Cables ROCE mentioned by analyst",
+      "evidence": "whereas the Wires and Cables is about 22% - 23%.",
+      "page": 15
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "If we were to take spot costs across all front, fuel, industrial diesel, etcetera, what kind of variable cost inflation can we see in the second half from the current levels?",
+      "answer": "Costs are already elevated, and inventory is in the pipeline, so third quarter may not have a big impact, with marginal impact expected in the fourth quarter.",
+      "asked_by": "Indrajit Agarwal",
+      "asked_by_role": "Analyst, CLSA",
+      "topic": "Variable cost inflation and fuel costs",
+      "evidence": "Costs, as I mentioned, Indrajit are already elevated... Third quarter may not have a big impact actually. Maybe definitely some marginal... Marginal impact in the fourth quarter.",
+      "page": null
+    },
+    {
+      "question": "Any change in strategy for Ultravolt to enter cables or broad consumer electrical segments, and how is current wire pricing compared to existing players?",
+      "answer": "Business is scaling up faster than planned. Positioning is at market parity with differentiation driven by unique products like Class 5 insulation and e-beam technology.",
+      "asked_by": "Indrajit Agarwal",
+      "asked_by_role": "Analyst",
+      "topic": "Ultravolt wires and cables strategy and pricing",
+      "evidence": "Second question on Ultravolt. Any change in strategy over there to enter into cables or broad consumer electrical segment? And how are we pricing the current wires versus the existing players?",
+      "page": 6
+    },
+    {
+      "question": "Is the INR160 per ton Tamil Nadu levy for India Cements accounted for in Q2?",
+      "answer": "It is already accounted for in the quarter, and no additional cost or future relief is expected from the effective date onwards.",
+      "asked_by": "Amit Murarka",
+      "asked_by_role": "Analyst, Axis Capital",
+      "topic": "India Cements Tamil Nadu levy",
+      "evidence": "Just first question on India Cements. So that INR160 per ton of Tamil Nadu levy, is this accounted for in this quarter or not? It's already accounted for.",
+      "page": 6
+    },
+    {
+      "question": "Does the expansion into electrical accessories include fans, appliances, or other items like decorative and bulbs?",
+      "answer": "Only PVC conduits immediate development is included for wires. Fans, tube lights, decorative bulbs, and other such electrical appliances are not being done.",
+      "asked_by": "Amit Murarka",
+      "asked_by_role": "Analyst, Axis Capital",
+      "topic": "Electrical accessories product scope",
+      "evidence": "So, could you just clarify what exactly it means, what segments are being looked at? PVC conduit is an immediate thing that we are developing...",
+      "page": 7
+    },
+    {
+      "question": "Why did interest costs jump by about 22% quarter-on-quarter in the quarter?",
+      "answer": "Due to raising NCDs of INR5,000 crores at 7.25% held for 2 months.",
+      "asked_by": "Amit Murarka",
+      "asked_by_role": "Analyst, Axis Capital",
+      "topic": "Interest cost increase",
+      "evidence": "interest costs jumped quite a bit in the quarter, up 22% or so Q-o-Q. Could you just understand why that happened? Yes. I had raised NCDs of about INR5,000 crores at 7.25%",
+      "page": 7
+    },
+    {
+      "question": "Is the increase in net debt in Q2 versus Q1 related to dividend payments?",
+      "answer": "It was driven by multiple things including capex and a dividend slug paid out on a specific day.",
+      "asked_by": "Prateek Kumar",
+      "asked_by_role": "Analyst, Jefferies",
+      "topic": "Net debt increase and capex/dividends",
+      "evidence": "your net debt has increased in second quarter versus first. Is it related to dividend payment? Multiple things. It was more about capex. Dividend was one slug...",
+      "page": 8
+    },
+    {
+      "question": "What is the quantum increase in pricing in September and October vis-a-vis the second quarter average on a percentage, and what is the kcal cost of fuel in dollar terms and current INR terms?",
+      "answer": "Q2 average realization increased by about 5%, with spot realizations today 5% higher than 2Q. Kcal cost of fuel is between $140 to $150 per ton, and INR2.1 per kcal has moved to INR2.2, expected to sustain around INR2.2 for 3Q and 4Q.",
+      "asked_by": "Raashi",
+      "asked_by_role": "Analyst",
+      "topic": "Pricing and Fuel Costs",
+      "evidence": "Q2 average, say, about 5% is what we have seen an increase. Spot realization today are 5% higher than 2Q.",
+      "page": 8
+    },
+    {
+      "question": "Does the faster growth and ramp-up in cables and wires mean the pace of capital expenditure beyond INR1,800 crores?",
+      "answer": "No board sanction exists beyond INR1,800 crores. The focus is on ramping up with the INR1,100 crores already spent and committed to double production.",
+      "asked_by": "Raashi",
+      "asked_by_role": "Analyst",
+      "topic": "Cables and Wires Capex and Ramp-up",
+      "evidence": "No, there's no sanction. The Board hasn't approved anything beyond INR1,800 crores at the moment. Ramp-up is what I was referring to...",
+      "page": 9
+    },
+    {
+      "question": "Will Cable and Wire be reported in standalone financials as a division or subsidiary?",
+      "answer": "It is a division and therefore part of standalone financials.",
+      "asked_by": "Ashish Jain",
+      "asked_by_role": "Analyst, Macquarie",
+      "topic": "Cables and Wires Financial Reporting",
+      "evidence": "Cable and Wire will be reported in stand-alone financials from next quarter. It's not a subsidiary or something? It is a division. So, it's part of my financials.",
+      "page": 9
+    },
+    {
+      "question": "Given high capacity utilization in the North, is it an area of focus for incremental expansion in the next round of plans?",
+      "answer": "Yes, detailed plans will be presented before the end of the financial year.",
+      "asked_by": "Ashish Jain",
+      "asked_by_role": "Analyst, Macquarie",
+      "topic": "Capacity Expansion in North",
+      "evidence": "is that an area of focus for us from an incremental expansion point of view? Yes, please. ... We will come with our detailed plans before the end of this financial year.",
+      "page": 10
+    },
+    {
+      "question": "Do we plan to increase our payout ratios on a structural basis similar to this year regarding capital allocation plans?",
+      "answer": "The Board will decide at the end of the year, keeping a continuous review of dividend distribution year-on-year based on company performance.",
+      "asked_by": "Siddharth Mehrotra",
+      "asked_by_role": "Analyst, Kotak Securities",
+      "topic": "Capital Allocation and Dividend Payout",
+      "evidence": "I'll let the Board decide that at the end of the year. ... But the Board has taken a decision to keep reviewing its dividend distribution year-on-year...",
+      "page": 10
+    },
+    {
+      "question": "Is there any plan to upsize our capex in the Wires and Cables division, given that we've almost spent 2/3 of the planned capex?",
+      "answer": "Management stated they have spent INR1,100 crores to date including commitments made, with machinery still coming as part of the INR1,800 crores plan to help ramp up.",
+      "asked_by": "Siddharth Mehrotra",
+      "asked_by_role": "Analyst",
+      "topic": "Wires and Cables division capex",
+      "evidence": "is there any plan to upsize our capex in the Wires and Cables division... I think we've already mentioned in our presentation, we have spent INR1,100 crores to date.",
+      "page": 10
+    },
+    {
+      "question": "Can you just tell us about this corporate guarantee we've given to UHG Holdings? What is the sort of end use of this corporate guarantee?",
+      "answer": "UHG will use the borrowed money to buy aircraft and ships deployed for business use. UltraTech holds 41%, Grasim 9%, and Hindalco 50%. The guarantee helps them secure finer interest rates.",
+      "asked_by": "Siddharth Mehrotra",
+      "asked_by_role": "Analyst",
+      "topic": "Corporate guarantee to UHG Holdings",
+      "evidence": "Can you just tell us about this corporate guarantee we've given to UHG Holdings?... end use for UHG, essentially that company will be buying aircraft and ships",
+      "page": 10
+    },
+    {
+      "question": "How do you see the second half of this financial year and next financial year demand overall, both from trade and non-trade and especially from the rural segment, given weaker monsoon and household inflation?",
+      "answer": "Management noted demand remains strong and supported till March '29 due to data centres, private capex, semiconductors, urban housing, and government plans. Rural demand is also supported as 40% of rural markets are not dependent on agri and monsoons have been strong.",
+      "asked_by": "Jashandeep Singh Chadha",
+      "asked_by_role": "Analyst",
+      "topic": "Cement demand and rural segment outlook",
+      "evidence": "how do you see the second half of this financial year and next financial year demand overall... demand is what is the strongest support for the cement industry",
+      "page": 11
+    },
+    {
+      "question": "Will you be comfortable in sticking to your assumption that you gave last time around, let's say, 7%, 8% for Industry and double digit for UltraTech?",
+      "answer": "Management noted the industry is already at 7.5%, 8% for a supposedly weaker period, and the cement industry performs very well from November onwards.",
+      "asked_by": "Jashandeep Singh Chadha",
+      "asked_by_role": "Analyst",
+      "topic": "Industry and UltraTech growth assumptions",
+      "evidence": "will you be comfortable in sticking to your assumption that you gave last time around, let's say, 7%, 8% for Industry... industry will have a first half growth of 8% or thereabout.",
+      "page": 11
+    },
+    {
+      "question": "Whether demand is largely driven by non-trade and industrial and not housing, and do you see that happening next year also?",
+      "answer": "Trade ratios remain consistent between 65% and 67%, reflecting that retail demand is not losing its share of growth.",
+      "asked_by": "Jashandeep S. Chadha",
+      "asked_by_role": "Analyst",
+      "topic": "Demand and Trade Ratios",
+      "evidence": "Trade ratios are largely housing dependent, we are consistent in our trade ratios. So, whether it is 65.7% or 66% or 65.1%.",
+      "page": 11
+    },
+    {
+      "question": "How are you looking at domestic thermal coal availability and prices?",
+      "answer": "Domestic coal is squeezed because Coal India is first catering to the domestic TPP, making availability a constraint.",
+      "asked_by": "Jashandeep S. Chadha",
+      "asked_by_role": "Analyst",
+      "topic": "Domestic thermal coal",
+      "evidence": "Yes. Domestic coal is squeezed because Coal India is first catering to the domestic TPP. So, I think availability is a constraint.",
+      "page": 12
+    },
+    {
+      "question": "Do you think that pricing power is returning for the industry, or will cost savings continue to remain the key driver of margin expansion?",
+      "answer": "Prices are now leading the way as the industry is sold out, representing a sweet spot of price improvements, volume growth, and cost optimization.",
+      "asked_by": "Rahul Gupta",
+      "asked_by_role": "Analyst, Morgan Stanley",
+      "topic": "Pricing power vs cost savings",
+      "evidence": "Now prices are leading the way. So, this is a sweet spot to be in, price improvements, volume growth, cost optimization",
+      "page": 12
+    },
+    {
+      "question": "What kind of utilization and margins are you expecting when you say fiscal '28 should be a mature business for the Cable and Wire business (Ultravolt)?",
+      "answer": "The business is only 25 days old; April-June 2027 will be a quarter worth talking about, but right now the focus is on building the business.",
+      "asked_by": "Rahul Gupta",
+      "asked_by_role": "Analyst, Morgan Stanley",
+      "topic": "Ultravolt / Cable and Wire business",
+      "evidence": "It's just 25 days. The baby is just born... My sense is April-June 2027 will be a quarter worth talking about.",
+      "page": 12
+    },
+    {
+      "question": "Do we have any low-price contracts on fuel or polymer which will help better our cost curve placement versus the industry in H2?",
+      "answer": "Management stated they would not be able to reveal that on the call.",
+      "asked_by": "Ritesh Shah",
+      "asked_by_role": "Analyst, Investec India",
+      "topic": "Fuel and polymer low-price contracts",
+      "evidence": "I won't be able to reveal that to you on the call.",
+      "page": 13
+    },
+    {
+      "question": "Any sustainable cost improvement initiatives that we should look at for FY27, '28 besides the renewable energy stuff, specifically?",
+      "answer": "Ongoing steady-state programs are in place, alongside extensive use of AI to reduce manufacturing and logistics costs. India Cements will see major cost improvements towards a 4-digit mark through kiln shutdowns, upgradations, WHRS coolers, and preheater height increases.",
+      "asked_by": "Ritesh Shah",
+      "asked_by_role": "Analyst",
+      "topic": "Sustainable cost improvement initiatives and AI",
+      "evidence": "Any sustainable cost improvement initiatives that we should look at for FY27, '28 besides the renewable energy stuff... India Cements... will get a lot of cost improvement advantage now to take us to a 4-digit mark",
+      "page": 13
+    },
+    {
+      "question": "Do we assume the INR1,400 EBITDA per ton exit March '28 guidance is on hold until cost inflation peaks, or are you still confident of hitting it with price increases?",
+      "answer": "Expectation is to deliver the INR1,400 target under business as usual, and cost pressures will be covered by price increases.",
+      "asked_by": "Pinakin",
+      "asked_by_role": "Analyst",
+      "topic": "EBITDA per ton guidance for March 2028",
+      "evidence": "We had a INR1,400 EBITDA per ton exit March '28 vision or guidance... Business as usual is what my expectation is to deliver that INR1,400.",
+      "page": 13
+    },
+    {
+      "question": "How is demand strong in the South region given that infrastructure activities have been muted for the last 2 quarters as per presentation?",
+      "answer": "Capacities are fully sold out in the South. While infra was relatively slow, demand is strong due to commercial and rural sectors, recovery from temporary aggregate/movement issues in Kerala, Karnataka, and TN, metro construction in Chennai, housing in TN, auto sector, and data centers.",
+      "asked_by": "Sanjeev Kumar Singh",
+      "asked_by_role": "Analyst, Motilal Oswal Financial Services",
+      "topic": "South region demand drivers",
+      "evidence": "Our capacities are fully sold out in South. While infra activity might have been slow relatively as compared to the other sectors, but demand continues to be strong.",
+      "page": 14
+    },
+    {
+      "question": "For Ultravolt, what is the pin code presence (dealers/availability), and have we booked revenue given export and others revenue increased?",
+      "answer": "Material is available across 15,000 pin codes with built inventories, with the 80,000-plus network in a ramp-up mode, often reaching stock-out situations due to production limits.",
+      "asked_by": "Sanjeev Kumar Singh",
+      "asked_by_role": "Analyst, Motilal Oswal Financial Services",
+      "topic": "Ultravolt presence and revenue",
+      "evidence": "So, it's not 500 pin codes. If I remember it right, 15,000 pin codes. And yes, material has to be available at all those pin codes.",
+      "page": 14
+    },
+    {
+      "question": "Can you give the blended cement and premium share in this quarter?",
+      "answer": "Premium cement share is 37% and blended cement share is 67.3%.",
+      "asked_by": "Sanjeev Kumar Singh",
+      "asked_by_role": "Analyst, Motilal Oswal Financial Services",
+      "topic": "Product mix: premium and blended cement share",
+      "evidence": "37% is my premium cement and blended cement would be 67.3%.",
+      "page": 14
+    },
+    {
+      "question": "Is the South region transforming due to volume growth alone, or is it ripe for better pricing growth compared to other regions?",
+      "answer": "Pricing is strong, capacity utilization is very strong, volume grew between 15% and 20% on ~50 million tons capacity, prices are improving, products optimized, and costs going down.",
+      "asked_by": "Gaurav Nagori",
+      "asked_by_role": "Analyst, Avendus Spark",
+      "topic": "South region pricing and volume trends",
+      "evidence": "You've asked a question and answered it also yourself, Gaurav. So pricing is strong. Capacity utilization is very strong.",
+      "page": 14
+    },
+    {
+      "question": "Is it possible to quantify how much cement is sold from UBS outlets in terms of volume or value?",
+      "answer": "More than 25% of trade sales are through the UBS network.",
+      "asked_by": "Gaurav Nagori",
+      "asked_by_role": "Analyst, Avendus Spark",
+      "topic": "UBS outlet volume/value share",
+      "evidence": "It's a phenomenal number, more than 25% of trade sales is through UBS network.",
+      "page": 15
+    },
+    {
+      "question": "Do you foresee the store number becoming 50-50 over the next 4, 5 years for savings from a dealer margin point of view?",
+      "answer": "Reached about 6,500 store network, will reach 10,000 stores in the next 3 years (28-29), and UBS network contributes well to sales.",
+      "asked_by": "Gaurav Nagori",
+      "asked_by_role": "Analyst",
+      "topic": "Store Network and UBS",
+      "evidence": "And do you foresee this number, let's say, becoming 50-50, let's say, over the next 4, 5 years... Yes. So we have already reached about 6,500 store network.",
+      "page": 15
+    },
+    {
+      "question": "In terms of regions like South and East, how do you see price increases and profitability increase progressing? Will it be gradual or a timed event?",
+      "answer": "It will be a gradual ramp-up linked to demand, and a big delta in profitability is expected after the India Cements plants refurbishment or retrofit.",
+      "asked_by": "Pathanjali Srinivasan",
+      "asked_by_role": "Analyst, Sundaram Mutual Fund",
+      "topic": "Regional Demand and Profitability",
+      "evidence": "in terms of regions, you've been mentioning that South and East is where you expect things to get better over the next few years. But in terms of time line, how do you see this progressing... It will be a gradual ramp-up.",
+      "page": 15
+    },
+    {
+      "question": "Regarding Ultravolt, given capacity spends support INR17,000 crore to INR18,000 crore revenue and Wires & Cables has 22%-23% ROCE vs 13% company ROCE last year, will we target that ROCE or middle ground for market share?",
+      "answer": "Market is growing well with room to play, market share will come naturally, substantial presence gained in the first 25 days, and asked to give some time.",
+      "asked_by": "Pathanjali Srinivasan",
+      "asked_by_role": "Analyst, Sundaram Mutual Fund",
+      "topic": "Ultravolt Capital Allocation and Market Share",
+      "evidence": "And I have one more question, sir, on Ultravolt... No. The market is growing very well, and it's enough room for us to play.",
+      "page": 15
+    },
+    {
+      "question": "What is the strategy regarding the business and ROCE?",
+      "answer": "We are well capitalized, not playing this business from an ROCE averaging point of view, and it synergizes well with our business.",
+      "asked_by": "Pathanjali Srinivasan",
+      "asked_by_role": "Analyst",
+      "topic": "Strategy and Capitalization",
+      "evidence": "The strategy, I think we will be well capitalized for this business. Today, we have committed And we are not playing this business from ROCE averaging point of view.",
+      "page": 15
+    }
+  ],
+  "risks": [
+    {
+      "point": "West Asia conflict flared up and pushed fuel costs higher, increasing fuel costs quarter-on-quarter.",
+      "evidence": "West Asia conflict that flared up again and pushed fuel costs higher.",
+      "page": 2
+    },
+    {
+      "point": "West Asia crisis has caused pet coke prices to shoot through the roof, trading around $180 per ton.",
+      "evidence": "Pet coke prices have shot through the roof. They were trading around $180 per ton as I last checked.",
+      "page": 3
+    },
+    {
+      "point": "Tightened domestic availability of coal for industry as Coal India gives priority to the power sector and coal power plants are required to blend imported coal.",
+      "evidence": "Coal power plants are being required to blend imported coal. Coal India is giving priority to the power sector, which tightens the domestic availability for the industry.",
+      "page": 4
+    },
+    {
+      "point": "Industrial diesel prices have been continuously increased by the government, reaching an all-time high, impacting raw material, mining, and transportation costs.",
+      "evidence": "Industrial diesel prices have been continuously increased by the government. I believe they are at an all-time high as we speak, which impacts the raw material costs vis-a-vis the mining cost or the transportation costs.",
+      "page": 3
+    },
+    {
+      "point": "Indirect risks from the West Asia crisis include higher inflation, tighter monetary conditions, and less fiscal room if fuel costs do not come down.",
+      "evidence": "The indirect risks are higher inflation, tighter monetary conditions and less fiscal room if fuel does not come down in terms of costs.",
+      "page": 4
+    },
+    {
+      "point": "Cost remains a challenge amidst ongoing developments in West Asia.",
+      "evidence": "Cost remains a challenge whilst West Asia situation unfold on an everyday basis.",
+      "page": 5
+    },
+    {
+      "point": "Weaker monsoon and increasing household inflation impacting rural income and consumption.",
+      "evidence": "weaker monsoon and normally, the rural income or rural consumption, we have seen declines after the weaker monsoon. Plus, there is also household inflation, which is increasing.",
+      "page": 11
+    },
+    {
+      "point": "Bad drought conditions in specific pockets like South Maharashtra.",
+      "evidence": "really bad situations of drought, typical in South Maharashtra. These are standard pockets, 1 or 2 pockets in India go through a very bad drought condition.",
+      "page": 11
+    },
+    {
+      "point": "Domestic coal availability is a constraint as Coal India is first catering to domestic TPPs.",
+      "evidence": "Domestic coal is squeezed because Coal India is first catering to the domestic TPP. So, I think availability is a constraint.",
+      "page": 12
+    },
+    {
+      "point": "Cost pressures and inflation could impact margins if not covered by price increases.",
+      "evidence": "If the cost pressures come in, they will get covered by price increases.",
+      "page": 13
+    },
+    {
+      "point": "Production ramp-up constraints leading to stock-out situations for Ultravolt.",
+      "evidence": "In fact, because production is not ramping up, quite often, we are reaching a stock-out situation.",
+      "page": 14
+    }
+  ],
+  "strategic_initiatives": [
+    {
+      "point": "Reduced dependence on pet coke down to about 25% of overall consumption mix.",
+      "evidence": "pet coke, what we have done is we have reduced our dependence on pet coke since the last quarter. Today, we are down to about 25% of pet coke consumption in our overall mix.",
+      "page": 4
+    },
+    {
+      "point": "Expanding green power share, achieving 2 gigawatts of green power for captive consumption, and scaling up alternative fuel resources (AFR) systems.",
+      "evidence": "During the quarter, we also added 116 megawatts of renewable power, 10 megawatt of waste heat recovery. So our green power index keeps on rising, 47% of our power needs were met from non-fossil fuel sources. We have also achieved a unique status of having 2 gigawatts of green power for captive consumption as a manufacturing sector. We have commissioned AFR systems at 2 plants, taking our thermal substitution rate to about 7.2%.",
+      "page": 4
+    },
+    {
+      "point": "Entering the wires and cables space with brand Ultravolt, establishing a robust supply chain including mother plant in Jhagadia, regional distribution centres, branch warehouses, and extensive channel partner network.",
+      "evidence": "On 3rd September this year, we launched our Wires and Cables business under the brand Ultravolt... We have a mother plant at Jhagadia in Gujarat, 1 main warehouse with 5 regional distribution centres and 16-odd branch warehouses.",
+      "page": 5
+    },
+    {
+      "point": "Scaling up Ultravolt wires and cables business at a faster pace than planned with market parity pricing and product differentiation through Class 5 insulation and e-beam technology.",
+      "evidence": "So we are scaling up our business, and we will want to grow this business at a much faster pace than we had planned.",
+      "page": 6
+    },
+    {
+      "point": "Expanding product portfolio into immediate electrical accessories such as PVC conduits required for wires.",
+      "evidence": "PVC conduit is an immediate thing that we are developing, which is required for our wires.",
+      "page": 7
+    },
+    {
+      "point": "Ramping up cables and wires production capacity to double output from current levels, targeting number two position in installed capacity with INR1,100 crores spent and committed out of INR1,800 crores sanctioned.",
+      "evidence": "Ramp-up is what I was referring to because we have still spent and committed is INR1,100 crores, and we have to double the production from where we are today.",
+      "page": 9
+    },
+    {
+      "point": "Leveraging artificial intelligence to reduce manufacturing and logistics operating costs.",
+      "evidence": "we are doing a lot with AI, which is helping us reduce our operations costs, whether it is manufacturing or logistics.",
+      "page": 13
+    },
+    {
+      "point": "Upgrading India Cements kilns, attaching WHRS coolers, and increasing preheater height to achieve cost improvements.",
+      "evidence": "taking major shutdowns for India Cements kilns, for upgradation, for attaching WHRS coolers, increasing the preheater, height, etcetera",
+      "page": 13
+    },
+    {
+      "point": "Expanding Ultravolt presence across 15,000 pin codes supported by an 80,000-plus network in ramp-up mode.",
+      "evidence": "15,000 pin codes. And yes, material has to be available at all those pin codes. We have built inventories across our distribution network... The 80,000-plus network, which has been built till date, that is what is in a ramp-up mode.",
+      "page": 14
+    },
+    {
+      "point": "Expanding the store network to reach about 10,000 stores in the next 3 years (28-29).",
+      "evidence": "We will not stop before 10,000 stores, which should happen in the next 3 years which is 28-29, we should be reaching about 10,000 stores.",
+      "page": 15
+    },
+    {
+      "point": "Undertaking refurbishment or retrofit of India Cements plants to improve profitability.",
+      "evidence": "I think I'm waiting for the India Cements plants refurbishment or retrofit that we are undertaking now, you will see a big delta improve our profitability after that.",
+      "page": 15
+    },
+    {
+      "point": "Consuming over INR1,800 crores of capital (with cash spend slightly lesser at INR1,100 crores) to mature the business first before looking further.",
+      "evidence": "INR1,100 crores, which means cash spend is slightly lesser. Machines are still flowing in. So we will first consume over INR1,800 crores of capital, mature this business and then look further.",
+      "page": 10
+    },
+    {
+      "point": "Executing an organic growth plan that will take capacity beyond 240 million tons, ensuring execution stays within timelines and committed costs.",
+      "evidence": "It's organic growth plan that we are talking about. The plan is getting stitched... when we execute it, it remains within the time lines and within the cost that we commit.",
+      "page": 16
+    }
+  ],
+  "management_sentiment": {
+    "overall": "positive",
+    "confidence": 0.9,
+    "tone_score": null,
+    "rationale": "Management expresses strong confidence in resilient cement demand, robust volume growth outperforming the industry, accelerating ramp-up of the new Ultravolt business, and positive price realizations heading into the peak season."
+  },
+  "missing_fields": [],
+  "grounding": {
+    "points_checked": 157,
+    "points_dropped": 0,
+    "numeric_checks_failed": 0,
+    "forward_look_checks_failed": 2,
+    "verdict": "pass",
+    "notes": [
+      "page corrected to 2 for a tldr item",
+      "page corrected to 2 for a tldr item",
+      "page corrected to 2 for a tldr item",
+      "page corrected to 2 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 5 for a key_developments item",
+      "page corrected to 5 for a management_commentary item",
+      "page corrected to 4 for a management_commentary item",
+      "page corrected to 3 for a management_commentary item",
+      "page corrected to 4 for a management_commentary item",
+      "page corrected to 2 for a revenue_profitability item",
+      "page corrected to 4 for a guidance item",
+      "guidance item lacks forward-looking markers (kept, flagged): Deliver INR1,400 EBITDA per ton exit by March '28.",
+      "guidance item lacks forward-looking markers (kept, flagged): Expecting very good volume growth for cement till March 2029 (next 2.5 - 3 years",
+      "page corrected to 3 for a management_outlook item",
+      "page corrected to 2 for a management_outlook item",
+      "page corrected to 3 for a management_outlook item",
+      "page corrected to 4 for a management_outlook item",
+      "page corrected to 2 for a management_outlook item",
+      "page corrected to 4 for a management_outlook item",
+      "page corrected to 2 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 2 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "page corrected to 3 for metric Capacity utilization",
+      "page corrected to 3 for metric Project pipeline announcements",
+      "page corrected to 4 for a key_metrics item",
+      "page corrected to 4 for a key_metrics item",
+      "page corrected to 4 for a key_metrics item",
+      "page corrected to 5 for a key_metrics item",
+      "page corrected to 4 for a key_metrics item",
+      "page corrected to 5 for metric Thermal substitution rate",
+      "page corrected to 5 for metric Ultravolt retail reach",
+      "page corrected to 12 for a key_metrics item",
+      "page corrected to 2 for a risks item",
+      "page corrected to 3 for a risks item",
+      "page corrected to 4 for a risks item",
+      "page corrected to 3 for a risks item",
+      "page corrected to 4 for a risks item",
+      "page corrected to 5 for a risks item",
+      "page corrected to 4 for a strategic_initiatives item",
+      "page corrected to 4 for a strategic_initiatives item",
+      "page corrected to 5 for a strategic_initiatives item",
+      "page corrected to 10 for a strategic_initiatives item",
+      "page corrected to 16 for a strategic_initiatives item"
+    ]
+  },
+  "processing": {
+    "provider": "openai_compatible",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "2026-11-v1.2",
+    "chunks": 10,
+    "duration_s": 50.44,
+    "warnings": [
+      "digest for management_commentary capped from 17 to 12 items for TL;DR",
+      "digest for management_outlook capped from 16 to 10 items for TL;DR",
+      "digest for key_metrics capped from 41 to 20 items for TL;DR",
+      "digest for notable_qa capped from 31 to 10 items for TL;DR",
+      "digest for risks capped from 11 to 10 items for TL;DR",
+      "digest for strategic_initiatives capped from 13 to 10 items for TL;DR",
+      "digest compacted cleanly to 25954 chars for final stage"
+    ]
+  }
+}

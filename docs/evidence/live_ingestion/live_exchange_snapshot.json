@@ -1,0 +1,266 @@
+{
+  "captured_at_utc": "2026-11-27T12:26:43.341882+00:00",
+  "window_days": 60,
+  "companies": [
+    {
+      "company": "Wipro Limited",
+      "nse_symbol": "WIPRO",
+      "bse_code": "507685",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 2589.5,
+        "announcements_returned": 35,
+        "transcript_matches": 1,
+        "announcement_id": "106820253",
+        "posted_at": "2026-10-16T16:34:08+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/Wipro_Secretarial_16102026163132_SEIntimation16102026.pdf",
+        "downloaded_pdf_sha256": "ae48a45550a9199f63af07ec9be1831df5d6c753a76c1ce70d52d17de3c1790c"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 457.3,
+        "announcements_returned": 37,
+        "transcript_matches": 1,
+        "announcement_id": "3b31f99d-6697-4f1c-be40-b052a3713d78",
+        "posted_at": "2026-10-16T16:24:44.230000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6b741bc5-7ed0-4223-900a-412aaf529820.pdf",
+        "downloaded_pdf_sha256": "ae48a45550a9199f63af07ec9be1831df5d6c753a76c1ce70d52d17de3c1790c"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "HCL Technologies Limited",
+      "nse_symbol": "HCLTECH",
+      "bse_code": "532281",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 714.9,
+        "announcements_returned": 29,
+        "transcript_matches": 1,
+        "announcement_id": "106819385",
+        "posted_at": "2026-10-15T22:38:20+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/HCLTECH_15102026223802_Transcript.pdf",
+        "downloaded_pdf_sha256": "baf227e394b6f6be0659c3c482d707ffc62e98c9bfe248d417560d3527af75ed"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 323.2,
+        "announcements_returned": 30,
+        "transcript_matches": 1,
+        "announcement_id": "1f59db8e-d2cb-4859-9fe0-c4a838df924a",
+        "posted_at": "2026-10-15T22:42:28.480000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ccce0001-ff5d-4875-b1e5-5c558669f49c.pdf",
+        "downloaded_pdf_sha256": "baf227e394b6f6be0659c3c482d707ffc62e98c9bfe248d417560d3527af75ed"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "Tech Mahindra Limited",
+      "nse_symbol": "TECHM",
+      "bse_code": "532755",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 454.3,
+        "announcements_returned": 29,
+        "transcript_matches": 1,
+        "announcement_id": "106823950",
+        "posted_at": "2026-10-21T20:58:18+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_21102026205758_SeItimationtranscript_S.pdf",
+        "downloaded_pdf_sha256": "894530f424d514e7ec2ae205734a5d2c3e8495e2d955df2a8c8a9975753091a7"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 590.7,
+        "announcements_returned": 33,
+        "transcript_matches": 1,
+        "announcement_id": "d6ff2072-f4bd-4123-b8bf-a2c65ce3257a",
+        "posted_at": "2026-10-21T21:00:46.123000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/73a1ce37-8a16-4011-b2d6-cc4f3165de5f.pdf",
+        "downloaded_pdf_sha256": "894530f424d514e7ec2ae205734a5d2c3e8495e2d955df2a8c8a9975753091a7"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "Sun Pharmaceutical Industries Limited",
+      "nse_symbol": "SUNPHARMA",
+      "bse_code": "524715",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 598.7,
+        "announcements_returned": 31,
+        "transcript_matches": 1,
+        "announcement_id": "106845480",
+        "posted_at": "2026-11-04T19:15:34+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+        "downloaded_pdf_sha256": "b84e5abff1ac824625e0ede73942a42991a6d717177d32d1d2afe8f96a5afeff"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 681.7,
+        "announcements_returned": 31,
+        "transcript_matches": 1,
+        "announcement_id": "ecf46d00-c6c2-4c87-8431-cf9854103756",
+        "posted_at": "2026-11-04T19:19:52.503000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe431adc-0e1a-48ee-9c2b-b6e39cba04e4.pdf",
+        "downloaded_pdf_sha256": "b84e5abff1ac824625e0ede73942a42991a6d717177d32d1d2afe8f96a5afeff"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "Cipla Limited",
+      "nse_symbol": "CIPLA",
+      "bse_code": "500087",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 445.6,
+        "announcements_returned": 21,
+        "transcript_matches": 1,
+        "announcement_id": "106836862",
+        "posted_at": "2026-10-30T17:29:01+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/CIPLA_30102026172814_SE_Intimation_Earnings_Call_Transcript_20261027_signed.pdf",
+        "downloaded_pdf_sha256": "03d69e59f2c749f9caf68d36a156389f2633f54128ac5e98f64b5be7469ca2b4"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 1107.9,
+        "announcements_returned": 22,
+        "transcript_matches": 1,
+        "announcement_id": "ef671c48-68c9-439c-9409-d8ebd0a56672",
+        "posted_at": "2026-10-30T17:23:32.057000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b3ecbdbf-929d-4e28-9598-94a0069417b4.pdf",
+        "downloaded_pdf_sha256": "03d69e59f2c749f9caf68d36a156389f2633f54128ac5e98f64b5be7469ca2b4"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "Maruti Suzuki India Limited",
+      "nse_symbol": "MARUTI",
+      "bse_code": "532500",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 216.1,
+        "announcements_returned": 26,
+        "transcript_matches": 1,
+        "announcement_id": "106840686",
+        "posted_at": "2026-11-02T21:08:18+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_02112026210459_Transcript_27Oct026.pdf",
+        "downloaded_pdf_sha256": "5008ab40032e1cf1d773653c9ef3896e18b82e66cc3e56a4d15fd421f6a84421"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 228.2,
+        "announcements_returned": 29,
+        "transcript_matches": 1,
+        "announcement_id": "c758cb87-23f0-46d1-9eda-042224b9e9c1",
+        "posted_at": "2026-11-02T21:06:59.820000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4a189744-1646-4de4-809b-e936a67b6fe4.pdf",
+        "downloaded_pdf_sha256": "5008ab40032e1cf1d773653c9ef3896e18b82e66cc3e56a4d15fd421f6a84421"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "Mahindra & Mahindra Limited",
+      "nse_symbol": "M&M",
+      "bse_code": "500520",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 842.6,
+        "announcements_returned": 42,
+        "transcript_matches": 1,
+        "announcement_id": "106855618",
+        "posted_at": "2026-11-11T18:59:05+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/AmitDodani_11112026185839_Intimation_Transcript_Q2F27_Earningscall_05112026.pdf",
+        "downloaded_pdf_sha256": "28fce627dfaf9e657e656a5b53d36f825a11fc0997ab84f75e058ebdb01b25a9"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 390.4,
+        "announcements_returned": 40,
+        "transcript_matches": 1,
+        "announcement_id": "7abd2253-0611-413f-a6f4-2eb85ccb3ede",
+        "posted_at": "2026-11-11T18:51:55.227000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a0dfcb12-d8fa-46fa-b4b4-695c55bbe5de.pdf",
+        "downloaded_pdf_sha256": "28fce627dfaf9e657e656a5b53d36f825a11fc0997ab84f75e058ebdb01b25a9"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "UltraTech Cement Limited",
+      "nse_symbol": "ULTRACEMCO",
+      "bse_code": "532538",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 668.5,
+        "announcements_returned": 33,
+        "transcript_matches": 1,
+        "announcement_id": "106830077",
+        "posted_at": "2026-10-27T14:24:21+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_27102026142336_SE_Transcript.pdf",
+        "downloaded_pdf_sha256": "daddbec2943ae335187e17d18e2ef463f3c4d625eefb509ad66ccd4a1a598975"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 184.2,
+        "announcements_returned": 28,
+        "transcript_matches": 1,
+        "announcement_id": "e72a9cd2-4d8b-48c5-a092-4198876691eb",
+        "posted_at": "2026-10-27T14:31:29.537000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3892cb51-dbcd-43ad-955f-fe9fafe54003.pdf",
+        "downloaded_pdf_sha256": "daddbec2943ae335187e17d18e2ef463f3c4d625eefb509ad66ccd4a1a598975"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "ICICI Bank Limited",
+      "nse_symbol": "ICICIBANK",
+      "bse_code": "532174",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 1464.6,
+        "announcements_returned": 33,
+        "transcript_matches": 1,
+        "announcement_id": "106826781",
+        "posted_at": "2026-10-23T18:00:27+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_23102026175603_NSEBSE23102026.pdf",
+        "downloaded_pdf_sha256": "b762916a40dc6ed34e0a8d758cffef63ea53f6acffd17fae400a67116e0db4a2"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 336.4,
+        "announcements_returned": 32,
+        "transcript_matches": 1,
+        "announcement_id": "217ee68f-868b-4216-9304-675440632ce7",
+        "posted_at": "2026-10-23T18:02:46.093000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b0db888f-4420-4c21-9c36-9a91bdf5865e.pdf",
+        "downloaded_pdf_sha256": "b762916a40dc6ed34e0a8d758cffef63ea53f6acffd17fae400a67116e0db4a2"
+      },
+      "cross_exchange_sha256_match": true
+    },
+    {
+      "company": "Pidilite Industries Limited",
+      "nse_symbol": "PIDILITIND",
+      "bse_code": "500331",
+      "nse": {
+        "http_status": 200,
+        "latency_ms": 421.0,
+        "announcements_returned": 17,
+        "transcript_matches": 1,
+        "announcement_id": "106847798",
+        "posted_at": "2026-11-05T17:27:08+05:30",
+        "attachment_url": "https://nsearchives.nseindia.in/corporate/Nisha_05112026172520_SEintimationTranscriptQ2.pdf",
+        "downloaded_pdf_sha256": "cf87820950b9388a64719af732334b074c16dd69ff884e6fdcc903fb91b89e3a"
+      },
+      "bse": {
+        "http_status": 200,
+        "latency_ms": 459.6,
+        "announcements_returned": 19,
+        "transcript_matches": 1,
+        "announcement_id": "320108bd-0036-4db7-9f26-b55ee950854c",
+        "posted_at": "2026-11-05T17:26:17.413000+05:30",
+        "attachment_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ba30191-cee1-420b-a1c5-8e1864b29711.pdf",
+        "downloaded_pdf_sha256": "cf87820950b9388a64719af732334b074c16dd69ff884e6fdcc903fb91b89e3a"
+      },
+      "cross_exchange_sha256_match": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# dependencies / builds
+node_modules/
+.next/
+frontend/.next/
+**/__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+*.tsbuildinfo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# runtime data & secrets — never commit
+.env
+.env.*
+!.env.example
+backend/data/
+data/
+*.db
+*.sqlite*
+*.log
+
+# local sandbox artifacts
+samples_run.log
+samples_progress.log

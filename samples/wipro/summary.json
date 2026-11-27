@@ -1,0 +1,847 @@
+{
+  "schema_version": "1.1",
+  "company": "Wipro Limited",
+  "nse_symbol": "WIPRO",
+  "bse_code": "507685",
+  "scrip_code": "507685",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-15",
+  "source": "company-ir",
+  "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/q2fy27-earnings-transcript.pdf",
+  "tldr": [
+    {
+      "point": "Wipro reported Q2 FY27 IT services revenue of $2.61 billion, flat sequentially and up 0.6% YoY in constant currency, with an operating margin of 16.5%.",
+      "evidence": "In quarter 2, our IT services revenue stood at $2.61 billion, flat sequentially and up 0.6% year-on-year in constant currency. Our operating margin for the quarter was 16.5%, an improvement of 0.5% compared to last quarter.",
+      "page": 3
+    },
+    {
+      "point": "Q3 IT services revenue growth is guided between minus 1.5% and plus 0.5% in constant currency, reflecting seasonal furloughs.",
+      "evidence": "Q3 for us will remain impacted by seasonal furloughs. We are guiding for a sequential IT services revenue growth of minus 1.5% to plus 0.5% in constant currency.",
+      "page": 3
+    },
+    {
+      "point": "The company closed $2.6 billion in total contract value (TCV) and signed nine large deals during the quarter.",
+      "evidence": "This quarter, we closed $2.6 billion in total contract value and signed nine large deals.",
+      "page": 3
+    },
+    {
+      "point": "Notable headwinds include macroeconomic challenges, policy changes impacting US healthcare, and near-term margin impacts from ongoing strategic investments.",
+      "evidence": "We will continue to make these investments even when they create near-term margin headwinds. They enhance our strategic position",
+      "page": 4
+    }
+  ],
+  "key_developments": [
+    {
+      "point": "Wipro closed $2.6 billion in total contract value and signed nine large deals in the quarter.",
+      "evidence": "This quarter, we closed $2.6 billion in total contract value and signed nine large deals.",
+      "page": 3
+    },
+    {
+      "point": "Secured a consulting-led AI-powered transformation deal with a global financial institution to modernize software development and scale AI-powered ways of working.",
+      "evidence": "A global financial institution engaged Wipro to accelerate its transformation through an AI-enabled operating model.",
+      "page": 3
+    },
+    {
+      "point": "Selected by a global mid-market consumer products company to establish an AI capability center in India for ERP modernization, cloud-native platforms, and AI capabilities.",
+      "evidence": "As an example, a global mid-market consumer products company selected us to accelerate their technology transformation by establishing an AI capability center in India.",
+      "page": 3
+    },
+    {
+      "point": "Mindsprint strengthened position in food and agriculture, and HARMAN DTS boosted engineering capabilities and helped win new logos.",
+      "evidence": "Mindsprint has strengthened our position in food and agriculture... HARMAN DTS has boosted our engineering capabilities, helping us win new logos",
+      "page": 4
+    },
+    {
+      "point": "Launched AI native unit in April with over 2,000 engineers including forward deployed engineers (FDEs) for outcome-based deals.",
+      "evidence": "In April, if you recollect, we launched our AI native unit... With over 2,000 engineers, including FDEs, forward deployed engineers, we are seeing growing success",
+      "page": 4
+    },
+    {
+      "point": "Accelerated investments in AI services and solutions across five emerging growth themes: AI data centers, AI foundry services, physical AI, AI devices, and design-to-manufacturing.",
+      "evidence": "accelerated investments in AI services and solutions across five emerging AI growth themes: AI data centers, AI foundry services, physical AI, AI devices, and design-to-manufacturing.",
+      "page": 2
+    },
+    {
+      "point": "BFSI segment achieved 1% sequential growth and 1.3% year-on-year growth, with consulting-led transformation deal wins and previous mega deal ramp-ups starting.",
+      "evidence": "if you look at BFSI from a Wipro perspective, we grew 1% sequentially and 1.3% on a year-on-year basis. We had some good wins in this quarter",
+      "page": 7
+    },
+    {
+      "point": "Mindsprint acquisition was completed in the context of a deal with Olam, with one month's revenue included.",
+      "evidence": "Mindsprint. It was actually an acquisition that we did in the context of a deal because we found the capabilities to be something that could add value... We did have one month's revenue that came through.",
+      "page": 7
+    },
+    {
+      "point": "Certain confirmed order deals in quarter 2 experienced paperwork delays and did not get signed in the quarter, but are expected to be picked up in quarter 3.",
+      "evidence": "We had confirmed orders in quarter 2. Unfortunately, some paperwork did not get signed. So those deals, we will pick it up in quarter 3.",
+      "page": 11
+    }
+  ],
+  "management_commentary": [
+    {
+      "point": "Demand environment remained largely unchanged, with clients focusing on efficiency, productivity, and accelerating AI adoption.",
+      "evidence": "This quarter, demand environment has remained largely unchanged. Our clients remain focused on efficiency and productivity, while increasingly looking to accelerate AI adoption and drive long-term value.",
+      "page": 2,
+      "speaker": "Srini Pallia",
+      "tone": "neutral"
+    },
+    {
+      "point": "Strategic investments enhance the company's strategic position and expand addressable markets despite near-term margin headwinds.",
+      "evidence": "We will continue to make these investments even when they create near-term margin headwinds. They enhance our strategic position",
+      "page": 4,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Business remains resilient despite a challenging macro environment, with emerging opportunities across markets and AI expanding new growth avenues.",
+      "evidence": "Despite a challenging macro environment, our business remains resilient. We are very encouraged by emerging opportunities across markets.",
+      "page": 2,
+      "speaker": "Srini",
+      "tone": "optimistic"
+    },
+    {
+      "point": "Operating margin for the quarter was 16.5%, driven by operational improvements and rupee depreciation, offset by investments.",
+      "evidence": "Our operating margin for the quarter was 16.5%, an expansion of 0.5% sequentially. Operational improvements, rupee depreciation, offset by our continuing investments in business have been the underlying factors driving this improvement.",
+      "page": 3,
+      "speaker": "Aparna",
+      "tone": "neutral"
+    },
+    {
+      "point": "TCV for quarter two had a few deals where contracts could not be signed on time, slipping to the current quarter, but the pipeline is very robust.",
+      "evidence": "As far as our TCV of quarter two is concerned, we had few deals where the contract could not be signed on time, because of which they're slipping to this quarter.",
+      "page": 6,
+      "speaker": "Srini",
+      "tone": "optimistic"
+    },
+    {
+      "point": "The company partners with clients across all GCC opportunity areas: greenfield AI transformation, brownfield capability enhancement, and monetization opportunities.",
+      "evidence": "As far as we are concerned, we partner with our clients in all, whether it's greenfield, brownfield, or any monetization opportunities.",
+      "page": 6,
+      "speaker": "Srini",
+      "tone": "neutral"
+    },
+    {
+      "point": "Salary increase was just rolled out effectively March 1, 2026, so another salary increase is not under consideration right now.",
+      "evidence": "You would note we just gave a salary increase effective 1st March 2025 -- sorry, 2026. So it's been just a few months since we rolled out. So right now, it's not under consideration.",
+      "page": 6,
+      "speaker": "Srini",
+      "tone": "neutral"
+    },
+    {
+      "point": "Growth strategy remains both organic and inorganic, focusing on acquisitions that are consulting-led and AI-powered within priority sectors and markets.",
+      "evidence": "As far as the inorganic play is concerned, we look for opportunities which can enhance our strategy, which is consulting-led and AI-powered",
+      "page": 6,
+      "speaker": "Srini",
+      "tone": "neutral"
+    },
+    {
+      "point": "BFSI sector technology spending remains resilient, and AI and data investments are growing meaningfully through reallocation and productivity takeout.",
+      "evidence": "technology spending in BFSI remains resilient, and AI and data investments are growing meaningfully.",
+      "page": 4,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Very optimistic about BFSI as a sector for Wipro and the industry.",
+      "evidence": "I'm very optimistic about BFSI as a sector for us and for the industry as well.",
+      "page": 8,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Client-specific issues previously highlighted are largely behind us, with Q3 seeing a large part of it completed.",
+      "evidence": "the client-specific issues that we had highlighted are largely behind us, and if at all Q3 we should be you know, large part of it should be done.",
+      "page": 8,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Our endeavor is to continuously improve margins from where we are, though we rolled out a hike and margins came down, and we will continue to invest in the AI-Native Unit and for growth without putting a specific timeline to return to the band.",
+      "evidence": "Sandeep, we our endeavor is to continuously improve margins from where we are.",
+      "page": 9,
+      "speaker": "Sandeep",
+      "tone": "neutral"
+    },
+    {
+      "point": "There is no change in the demand environment, but client discussions are increasingly about accelerating AI adoption, deployment, and innovation to create long-term business value and ROI.",
+      "evidence": "So Girish, like I said, there is no change in the demand environment.",
+      "page": 9,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "The pipeline for quarter three, quarter four, and the year ahead is extremely strong, and quarter three should have very good bookings.",
+      "evidence": "In this context, what I would say is I would look into our pipeline today. The pipeline for quarter three, quarter four, and year ahead, it is extremely strong",
+      "page": 9,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Healthcare sector in the US is impacted by policy changes, with large payers focused on cost takeout and operational efficiencies due to slowing membership growth and margin pressure.",
+      "evidence": "As far as health as a sector, especially in the US, it is impacted by policy changes, and large US payers despite this, very intensely focused on cost takeout",
+      "page": 11,
+      "speaker": "Srini",
+      "tone": "neutral"
+    },
+    {
+      "point": "Wipro has built end-to-end platform-based services combining ACA, Medicare, and Medicaid under a single platform, acting as a major differentiator.",
+      "evidence": "we have built our end-to-end platform-based services, which again obviously resonating well with our customers, and this is a major differentiator",
+      "page": 11,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Pipeline for quarter 3 is very robust and optimistic, with closed deals expected to provide revenue upside in quarter 4.",
+      "evidence": "Also, like I said, the pipeline for quarter 3 is very robust. We are very optimistic on the deals that we have at this point in time",
+      "page": 11,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Confident about the deal pipeline flow, expecting to close some deals early in the quarter to increase confidence for the Q4 outlook.",
+      "evidence": "We are very confident about the deal pipeline flow, and like Srini said, expecting to close some of those deals in the early half of this quarter",
+      "page": 12,
+      "speaker": "Management",
+      "tone": "confident"
+    },
+    {
+      "point": "Headcount year-on-year is flattish, first half campus hiring was not done, but campuses will be visited in the second half given volume growth.",
+      "evidence": "From the headcount, if you look at it, year-on-year it's flattish. So and particularly in this year this quarter, if you look at it, first half, we didn't go on campus.",
+      "page": 13,
+      "speaker": "Saurabh Govil",
+      "tone": "neutral"
+    },
+    {
+      "point": "Productivity is being driven from AI projects impacting headcount numbers.",
+      "evidence": "We're also driving productivity from AI projects. So that is also coming",
+      "page": 13,
+      "speaker": "Saurabh Govil",
+      "tone": "neutral"
+    },
+    {
+      "point": "Furloughs are expected in Q3, playing out seasonally, broadly in line with last year and baked into guidance.",
+      "evidence": "In terms of the furloughs, they are they come every quarter three for us, and that's the seasonality that plays out... They will be they are expected to be broadly in line with what was there last year",
+      "page": 13,
+      "speaker": "Management",
+      "tone": "neutral"
+    },
+    {
+      "point": "Detailing the Wipro Intelligence Stack execution perspective consisting of Build AI, Run AI, and Reimagine AI categories.",
+      "evidence": "Second, we called out Wipro Intelligence Stack as from an execution perspective. There, we had three categories.",
+      "page": 14,
+      "speaker": "Srini",
+      "tone": "confident"
+    },
+    {
+      "point": "Confirming that deal wins getting bunched up in Q3 could have a positive influence on Q4 revenue conversion metrics.",
+      "evidence": "Yes, Gaurav. The short answer to that is yes, it will have a positive impact on the quarter four outlook for revenue.",
+      "page": 14,
+      "speaker": "Management",
+      "tone": "constructive"
+    }
+  ],
+  "financial_performance": [
+    {
+      "point": "IT services revenue stood at $2.61 billion, flat sequentially and up 0.6% year-on-year in constant currency for Q2.",
+      "evidence": "In quarter 2, our IT services revenue stood at $2.61 billion, flat sequentially and up 0.6% year-on-year in constant currency.",
+      "page": 3
+    },
+    {
+      "point": "Operating margin for the quarter was 16.5%, an improvement of 0.5% compared to the last quarter.",
+      "evidence": "Our operating margin for the quarter was 16.5%, an improvement of 0.5% compared to last quarter.",
+      "page": 3
+    },
+    {
+      "point": "IT services revenue grew 0.6% year-on-year in constant currency terms and was flat sequentially.",
+      "evidence": "Our IT services revenue grew 0.6% year-on-year in constant currency terms. Revenues was flat sequentially in constant currency terms.",
+      "page": 3
+    },
+    {
+      "point": "Operating margin for the quarter was 16.5%, expanding 0.5% sequentially.",
+      "evidence": "Our operating margin for the quarter was 16.5%, an expansion of 0.5% sequentially.",
+      "page": 3
+    },
+    {
+      "point": "Net other income declined 68% sequentially due to reduced investable surplus following the buyback completion in June 2026.",
+      "evidence": "net other income, which includes the interest income, declined 68% sequentially, primarily because the investable surplus reduced quarter-on-quarter owing to completion of our buyback in June 2026.",
+      "page": 5
+    },
+    {
+      "point": "Net income was reported at INR32 billion for the quarter, declining sequentially by 5%.",
+      "evidence": "our net income was reported at INR32 billion for the quarter. It declined sequentially by 5%.",
+      "page": 3
+    },
+    {
+      "point": "EPS for the quarter was INR3.23, increasing 0.9% sequentially and 4.2% year-on-year.",
+      "evidence": "the EPS... for the quarter was at INR3.23, which it increased 0.9% sequentially and 4.2% on a year-on-year basis.",
+      "page": 5
+    },
+    {
+      "point": "Generated 166% of net income in operating cash flows for quarter two; gross cash as of 30th September was $4.6 billion.",
+      "evidence": "We generated 166% of net income. With this, our gross cash as of 30th September was at 4.6 billion.",
+      "page": 5
+    },
+    {
+      "point": "Effective tax rate was 23.9%, flattish compared to the same quarter last year.",
+      "evidence": "Our effective tax rate was at 23.9%, flattish compared to same quarter last year.",
+      "page": 3
+    },
+    {
+      "point": "Accounting yield for average investments held in India was 7.1%.",
+      "evidence": "Accounting yield for the average investments held in India was at 7.1%.",
+      "page": 5
+    }
+  ],
+  "revenue_profitability": [
+    {
+      "point": "IT services revenue reported at $2.61 billion, flat sequentially and up 0.6% YoY in constant currency, with an operating margin of 16.5%.",
+      "evidence": "In quarter 2, our IT services revenue stood at $2.61 billion, flat sequentially and up 0.6% year-on-year in constant currency. Our operating margin for the quarter was 16.5%, an improvement of 0.5% compared to last quarter.",
+      "page": 3
+    },
+    {
+      "point": "IT services revenue grew 0.6% YoY in CC; flat sequentially in CC.",
+      "evidence": "Our IT services revenue grew 0.6% year-on-year in constant currency terms. Revenues was flat sequentially in constant currency terms.",
+      "page": 3
+    },
+    {
+      "point": "Operating margin reached 16.5%, a 0.5% sequential expansion.",
+      "evidence": "Our operating margin for the quarter was 16.5%, an expansion of 0.5% sequentially.",
+      "page": 3
+    },
+    {
+      "point": "Net income stood at INR32 billion (down 5% QoQ).",
+      "evidence": "our net income was reported at INR32 billion for the quarter. It declined sequentially by 5%.",
+      "page": 3
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Americas 1",
+      "notes": "Declined sequentially due to client-specific issues and softness in healthcare.",
+      "evidence": "Americas 1 declined sequentially due to client-specific issues and softness in healthcare.",
+      "page": 3
+    },
+    {
+      "segment": "Americas 2",
+      "notes": "Grew sequentially, driven by EMR with encouraging momentum in BFSI.",
+      "evidence": "Americas 2 grew sequentially, driven by EMR with encouraging momentum in BFSI.",
+      "page": 3
+    },
+    {
+      "segment": "Europe",
+      "notes": "Grew sequentially and year-on-year, delivering broad-based growth led by BFSI, Consumer, and EMR.",
+      "evidence": "Europe grew sequentially and year-on-year, delivering broad-based growth led by BFSI, Consumer, and EMR.",
+      "page": 3
+    },
+    {
+      "segment": "APMEA",
+      "notes": "Maintained strong traction, growing sequentially and year-on-year, fueled by Consumer, Tech, and Comms.",
+      "evidence": "APMEA maintained strong traction, growing sequentially and year-on-year. Growth was fueled by Consumer, Tech, and Comms.",
+      "page": 3
+    },
+    {
+      "segment": "Americas 2",
+      "notes": "Grew 0.9% sequentially and declined 4.7% YoY in constant currency.",
+      "evidence": "Americas 2 grew 0.9% sequentially, declined 4.7% on a year-on-year basis.",
+      "page": 3
+    },
+    {
+      "segment": "Americas 1",
+      "notes": "Soft, declined 2.1% sequentially and 2.7% YoY in constant currency.",
+      "evidence": "Our Americas 1 business was soft and declined 2.1% sequentially and 2.7% on a year-on-year basis.",
+      "page": 3
+    },
+    {
+      "segment": "BFSI",
+      "notes": "Grew 1% sequentially and 1.3% year-on-year. Capco performed well with growth across APMEA, Continental Europe, and UK.",
+      "evidence": "we grew 1% sequentially and 1.3% on a year-on-year basis... Also, Capco, which is our consulting arm for BFSI, has done a very good performance, including growth across continents, APMEA, Continental Europe, and UK.",
+      "page": 7
+    },
+    {
+      "segment": "BFSI and Tech",
+      "notes": "BFSI and Tech could be the two sectors competing for growth at Wipro. Tech space sees multiple opportunities including AI moving into infrastructure, products, physical operations, AI data centers, AI factories, and AI foundry services (physical AI and autonomous business aspects).",
+      "evidence": "BFSI, I was optimistic. Now if you look at Tech, which I just said that BFSI and Tech could be the 2 sectors who could compete for the growth for at Wipro.",
+      "page": 5
+    },
+    {
+      "segment": "EMR (Energy, Natural Resources & Utilities)",
+      "notes": "Had a good quarter with very strong traction, especially in the energy segment. EMR overall grew sequentially and showed traction from previous quarter wins.",
+      "evidence": "I talked about EMR. It was a good quarter, and we're seeing very strong traction, especially in the energy segment within EMR",
+      "page": 9
+    },
+    {
+      "segment": "Healthcare",
+      "notes": "Experienced weakness and a decline/lower growth in the quarter. Impacted by US policy changes, tighter discretionary spend by payers, and regulatory mandates like program interoperability and prior authorization reforms. Seeing demand from first-time outsourcers due to sustained cost pressures, and expected to benefit from seasonality in quarter 3.",
+      "evidence": "Healthcare is a vertical where I think a lot of companies in our space are very excited about... we saw a weakness in this quarter, and it's been kind of continuing for some time for us.",
+      "page": 11
+    },
+    {
+      "segment": "Healthcare",
+      "notes": "Impacted by policy-related changes to some US payers and drop in health exchange enrollments, though past performance has been strong and deal pipeline continues to build.",
+      "evidence": "we did have an impact because of some of the policy-related changes that happened to some of the payer US payers.",
+      "page": 12
+    }
+  ],
+  "guidance": [
+    {
+      "point": "Q3 IT services revenue growth expected to be minus 1.5% to plus 0.5% in constant currency, impacted by seasonal furloughs.",
+      "evidence": "Q3 for us will remain impacted by seasonal furloughs. We are guiding for a sequential IT services revenue growth of minus 1.5% to plus 0.5% in constant currency.",
+      "page": 3,
+      "area": "revenue",
+      "timeline": "Q3"
+    },
+    {
+      "point": "Expected Q3 revenues to be in the range of $2.571 billion to $2.625 billion.",
+      "evidence": "we expect our revenues to be in the range of $2.571 billion to $2.625 billion. This translates to a sequential guidance of negative 1.5 to a positive 0.5%",
+      "page": 5,
+      "area": "revenue",
+      "timeline": "Q3"
+    }
+  ],
+  "management_outlook": [
+    {
+      "point": "Healthcare in the US continues to be affected by policy changes, while cost pressures across payers and providers create new outsourcing opportunities.",
+      "evidence": "However, healthcare in US continues to be affected by policy changes. At the same time, cost pressures across payers and providers are creating new outsourcing opportunities.",
+      "page": 3
+    },
+    {
+      "point": "AI will expand new growth avenues and accelerate demand for higher-value transformation.",
+      "evidence": "AI will expand new growth avenues and accelerate demand for higher-value transformation. Signs of this are already evident in the momentum we are seeing across our new AI services.",
+      "page": 3
+    },
+    {
+      "point": "The pipeline for quarter three is very strong, and management is very optimistic of better closure in quarter three regarding TCV.",
+      "evidence": "And in addition to this deal -- these two deals, we have a very strong pipeline for quarter three itself. And we are very optimistic of better closure in quarter three as far as TCV is concerned",
+      "page": 6
+    },
+    {
+      "point": "Growth leadership for the coming year is expected to be between BFSI and Tech verticals.",
+      "evidence": "It is between BFSI and Tech.",
+      "page": 8
+    },
+    {
+      "point": "The pipeline for Q3, Q4, and the year ahead is extremely strong, with Q3 expected to have very good bookings including deals that rolled over from the previous quarter.",
+      "evidence": "The pipeline for quarter three, quarter four, and year ahead, it is extremely strong, and like I said, quarter 3, we should have a very good bookings",
+      "page": 9
+    },
+    {
+      "point": "With contract tenors averaging 2 to 2.5 years and having been in this deflationary cycle for 1.5 to 2 years, many contracts have been refreshed and renewed, implying an approach to the inflection curve in a few quarters.",
+      "evidence": "Typically, our contracts are about 2 to 2.5 years in terms of the average tenor, right? And we've been in this cycle for at least last 2 years and or thereabouts, 1.5 to 2 years.",
+      "page": 10
+    },
+    {
+      "point": "Health sector is expected to benefit on account of seasonality in quarter 3, though not to the extent seen in previous years.",
+      "evidence": "We expect health to benefit on account of seasonality in quarter 3, though not to the extent seen previous years, Vibhor.",
+      "page": 11
+    },
+    {
+      "point": "The pipeline for quarter 3 is robust and positive, with expected revenue upside in quarter 4 upon closing.",
+      "evidence": "Also, like I said, the pipeline for quarter 3 is very robust. We are very optimistic on the deals that we have at this point in time... should give us revenue upside in quarter 4 as well.",
+      "page": 11
+    },
+    {
+      "point": "Endeavor is to grow the business consistently and sequentially in terms of organic growth.",
+      "evidence": "That is the endeavor. We would certainly we are trying to grow the business consistently, sequentially in terms of the organic growth, and that will be the endeavor.",
+      "page": 13
+    },
+    {
+      "point": "Q3 guidance is largely driven by furloughs and lower working days, with a range to operate that could benefit from in-quarter deal execution.",
+      "evidence": "what is really largely leaving this is basically the furloughs and lower working days. And outside of that... assuming we are able to convert some of these deals... that should also help in in-quarter execution of quarter three.",
+      "page": 14
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Gross cash",
+      "value": "$4.6 billion",
+      "change_yoy": null,
+      "period": "As of 30th September 2026",
+      "context": "Gross cash position",
+      "evidence": "our gross cash as of 30th September was at 4.6 billion.",
+      "page": 5
+    },
+    {
+      "metric": "Operating margin",
+      "value": "16.5%",
+      "change_yoy": "+0.5% sequentially",
+      "period": "Q2 FY27",
+      "context": "Operating margin expansion sequentially",
+      "evidence": "Our operating margin for the quarter was 16.5%, an expansion of 0.5% sequentially.",
+      "page": 3
+    },
+    {
+      "metric": "IT services revenue growth (YoY, CC)",
+      "value": "0.6%",
+      "change_yoy": "0.6%",
+      "period": "Q2 FY27",
+      "context": "Constant currency terms",
+      "evidence": "Our IT services revenue grew 0.6% year-on-year in constant currency terms.",
+      "page": 3
+    },
+    {
+      "metric": "Net income",
+      "value": "INR32 billion",
+      "change_yoy": "-5% sequentially",
+      "period": "Q2 FY27",
+      "context": "Reported net income",
+      "evidence": "our net income was reported at INR32 billion for the quarter. It declined sequentially by 5%.",
+      "page": 5
+    },
+    {
+      "metric": "EPS",
+      "value": "INR3.23",
+      "change_yoy": "4.2%",
+      "period": "Q2 FY27",
+      "context": "EPS increased 0.9% sequentially and 4.2% YoY",
+      "evidence": "the EPS... for the quarter was at INR3.23, which it increased 0.9% sequentially and 4.2% on a year-on-year basis.",
+      "page": 5
+    },
+    {
+      "metric": "Effective tax rate",
+      "value": "23.9%",
+      "change_yoy": "Flattish",
+      "period": "Q2 FY27",
+      "context": "Compared to same quarter last year",
+      "evidence": "Our effective tax rate was at 23.9%, flattish compared to same quarter last year.",
+      "page": 5
+    },
+    {
+      "metric": "Accounting yield for average investments held in India",
+      "value": "7.1%",
+      "change_yoy": null,
+      "period": "Q2 FY27",
+      "context": "Yield on India investments",
+      "evidence": "Accounting yield for the average investments held in India was at 7.1%.",
+      "page": 5
+    },
+    {
+      "metric": "Q3 revenue guidance range",
+      "value": "$2.571 billion to $2.625 billion",
+      "change_yoy": null,
+      "period": "Q3 FY27",
+      "context": "Sequential constant currency growth guidance of -1.5% to +0.5%",
+      "evidence": "we expect our revenues to be in the range of $2.571 billion to $2.625 billion. This translates to a sequential guidance of negative 1.5 to a positive 0.5%",
+      "page": 5
+    },
+    {
+      "metric": "BFSI sequential revenue growth",
+      "value": "1%",
+      "change_yoy": "1.3%",
+      "period": "Quarter 2",
+      "context": "Sequential and year-on-year growth for Wipro's BFSI segment",
+      "evidence": "we grew 1% sequentially and 1.3% on a year-on-year basis.",
+      "page": 7
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Wanted to ask about the TCV number, which is down quarter-on-quarter quite a bit both from large deal and the total TCV perspective. Were these numbers up to your expectations? If not, what exactly transpired in the quarter?",
+      "answer": "Few deals had contracts that could not be signed on time and slipped to the next quarter, but both will get signed. The pipeline for quarter three is robust.",
+      "asked_by": "Girish Pai",
+      "asked_by_role": "Analyst, BOB Capital Markets",
+      "topic": "TCV numbers and deal slippages",
+      "evidence": "As far as our TCV of quarter two is concerned, we had few deals where the contract could not be signed on time, because of which they're slipping to this quarter.",
+      "page": 5
+    },
+    {
+      "question": "Are there many more customers wanting to sell off the GCCs for whatever reason?",
+      "answer": "The company engages in all four GCC opportunity areas: greenfield AI enhancement, brownfield capability enhancement, and monetization opportunities.",
+      "asked_by": "Girish Pai",
+      "asked_by_role": "Analyst, BOB Capital Markets",
+      "topic": "GCC monetization and pipeline",
+      "evidence": "As far as we are concerned, we partner with our clients in all, whether it's greenfield, brownfield, or any monetization opportunities.",
+      "page": 6
+    },
+    {
+      "question": "When is the salary increase going to happen?",
+      "answer": "Salary increase was just rolled out effective March 1, 2026, so it is not under consideration right now.",
+      "asked_by": "Girish Pai",
+      "asked_by_role": "Analyst, BOB Capital Markets",
+      "topic": "Salary hike timeline",
+      "evidence": "Girish, you would note we just gave a salary increase effective 1st March 2025 -- sorry, 2026. So it's been just a few months since we rolled out. So right now, it's not under consideration.",
+      "page": 6
+    },
+    {
+      "question": "Any thoughts on using your cash-rich balance sheet to make very big bang acquisitions like we had done in the cloud wave, be it the likes of Capco, Rizing, etc.?",
+      "answer": "Growth strategy is both organic and inorganic, looking for consulting-led and AI-powered opportunities in priority sectors and markets, similar to past acquisitions like Harman DTS and Mindsprint.",
+      "asked_by": "Sudheer Guntupalli",
+      "asked_by_role": "Analyst, Kotak Mahindra AMC",
+      "topic": "M&A strategy and cash balance deployment",
+      "evidence": "As far as the inorganic play is concerned, we look for opportunities which can enhance our strategy, which is consulting-led and AI-powered, within the sectors -- our priority sectors and the markets that we go after.",
+      "page": 6
+    },
+    {
+      "question": "Is anything holding Wipro back in BFSI, such as client-specific issues or consulting not picking up, while peers benefit?",
+      "answer": "Wipro grew 1% sequentially and 1.3% YoY in BFSI, won consulting-led transformation deals, and previous delayed mega deals and captive-related headwinds are resolving with good momentum.",
+      "asked_by": "Ravi Menon",
+      "asked_by_role": "Analyst",
+      "topic": "BFSI segment growth and performance",
+      "evidence": "if you look at BFSI from a Wipro perspective, we grew 1% sequentially and 1.3% on a year-on-year basis. We had some good wins in this quarter",
+      "page": 7
+    },
+    {
+      "question": "Are client-specific issues largely behind us or will they impact H2, and can you quantify inorganic acquisition-led growth from Alpha Net / Mindsprint?",
+      "answer": "Client-specific issues are largely behind with Q3 wrapping up the rest. Mindsprint had one month of revenue included, and Alpha Net was a minor tuck-in not called out separately.",
+      "asked_by": "Sandeep Shah",
+      "asked_by_role": "Analyst, Equirus Securities",
+      "topic": "Client-specific issues and inorganic growth quantification",
+      "evidence": "the client-specific issues that we had highlighted are largely behind us, and if at all Q3 we should be you know, large part of it should be done.",
+      "page": 8
+    },
+    {
+      "question": "Going forward, may margins keep increasing despite investment, and will Q4 be back in the target range of 17% to 17.5%?",
+      "answer": "Management stated the endeavor is to continuously improve margins from current levels following a wage hike rollout, while continuing investments in the AI-Native Unit and for clients. Management wants to get back to the band as quickly as possible without specifying a timeline.",
+      "asked_by": "Sandeep Shah",
+      "asked_by_role": "Analyst",
+      "topic": "Margins and Target Band",
+      "evidence": "Sandeep Shah: Okay. And just the last question, you also said that going forward margins may keep increasing despite investment?",
+      "page": 9
+    },
+    {
+      "question": "What is the industry demand outlook over the next 12 months compared to the last 12 months, and where are we in the deflationary cycle?",
+      "answer": "Demand environment has no change, but clients focus heavily on accelerating AI adoption, AI deployment, innovation, cost optimization, and vendor consolidation. Pipeline for Q3 and Q4 is extremely strong. On deflation, contracts have a 2 to 2.5 year tenor, and having been in the cycle for 1.5 to 2 years, many contracts are renewed, suggesting an inflection curve in a few quarters.",
+      "asked_by": "Girish Pai",
+      "asked_by_role": "Analyst, BOB Capital Markets",
+      "topic": "Industry Demand and Deflationary Pressures",
+      "evidence": "Girish Pai: Yeah, thanks for the follow-up opportunity. Srini, this is more to do with the industry, not so much about Wipro. What do you see as an outlook for demand over the next 12 months?",
+      "page": 9
+    },
+    {
+      "question": "What are the reasons for the lower growth or decline in the healthcare vertical this quarter, and how is the vertical expected to perform over the next few quarters?",
+      "answer": "US healthcare is impacted by policy changes, discretionary spend tightening, and focus on AI and automation. Wipro has built platform-based services and sees demand from first-time outsourcers, expecting some seasonality benefit in Q3.",
+      "asked_by": "Vibhor Singhal",
+      "asked_by_role": "Analyst",
+      "topic": "Healthcare segment performance and outlook",
+      "evidence": "Healthcare is a vertical where I think a lot of companies in our space are very excited about... How do -- what does our takeaway in this sector, reasons for our slightly low, I understand, lower growth or decline in this quarter",
+      "page": 11
+    },
+    {
+      "question": "Were deal wins in the quarter impacted by slippages or slow decision-making towards the end of the quarter?",
+      "answer": "Confirmed orders in Q2 experienced paperwork delays and were not signed, but these deals will be picked up in Q3. The Q3 pipeline is robust.",
+      "asked_by": "Vibhor Singhal",
+      "asked_by_role": "Analyst",
+      "topic": "Deal wins and slippages",
+      "evidence": "So, was it purely because of the -- I mean, some slippages that we saw in this quarter towards the end maybe which could possibly come in the next quarter",
+      "page": 11
+    },
+    {
+      "question": "How big is the health exchange enrollment business in the healthcare vertical, how will it play out in Q3, and what was the context of the headcount cuts given improved deal flows?",
+      "answer": "Management stated they do not call out specific health numbers, noted an impact from US payer policy changes, and explained headcount cuts were due to no campus hiring in H1 and driving productivity from AI projects.",
+      "asked_by": "Ashwin Mehta",
+      "asked_by_role": "Analyst",
+      "topic": "Healthcare vertical and Headcount drivers",
+      "evidence": "As far as we are concerned, we don't call out that specific number, Ashwin. We just give the overall health numbers.",
+      "page": 12
+    },
+    {
+      "question": "How do you expect furloughs to play out, are the two delayed deals closed yet, and can we expect sequential growth returning?",
+      "answer": "Furloughs will come in Q3 in line with last year and baked into guidance. The two large deals are in the process of being signed and expected to be secured. Sequential organic growth is the endeavor.",
+      "asked_by": "Dipesh Mehta",
+      "asked_by_role": "Analyst, Emkay Global",
+      "topic": "Furloughs, Deal status, and Sequential growth",
+      "evidence": "In terms of the furloughs, they are they come every quarter three for us, and that's the seasonality that plays out...",
+      "page": 13
+    },
+    {
+      "question": "Where are various service lines in terms of transformation led by AI infusion across the board?",
+      "answer": "Explained the strategy of consulting-led, AI-powered Wipro and the Wipro Intelligence Stack execution perspective involving Build AI, Run AI, and Reimagine AI.",
+      "asked_by": "Gaurav Rateria",
+      "asked_by_role": "Analyst",
+      "topic": "AI Transformation & Service Lines",
+      "evidence": "Srini, just wanted to understand, you know, various service lines that we have, at what stage of the journey we are in in terms of transformation led by the AI infusion",
+      "page": 14
+    },
+    {
+      "question": "Does 3Q guidance include an element of deals getting pushed out, and could deal wins bunched up in 3Q have a positive influence on 4Q revenue conversion?",
+      "answer": "Confirmed that conversion of deals would have a positive impact on Q4 revenue outlook, and Q3 guidance factors in ranges with furloughs and lower working days as primary drivers.",
+      "asked_by": "Gaurav Rateria",
+      "asked_by_role": "Analyst",
+      "topic": "Q3 Guidance and Deal Pushouts",
+      "evidence": "Is there also an element of the deals getting pushed out, which kind of has an impact on the guidance in 3Q, and if the deal wins get bunched up in 3Q, could that have a positive influence on the 4Q revenue conversion metrics?",
+      "page": 14
+    }
+  ],
+  "risks": [
+    {
+      "point": "Healthcare sector in the US continues to be impacted by policy changes.",
+      "evidence": "However, healthcare in US continues to be affected by policy changes.",
+      "page": 3
+    },
+    {
+      "point": "Strategic investments create near-term margin headwinds.",
+      "evidence": "We will continue to make these investments even when they create near-term margin headwinds.",
+      "page": 2
+    },
+    {
+      "point": "Challenging macro environment impacting businesses.",
+      "evidence": "Despite a challenging macro environment, our business remains resilient.",
+      "page": 4
+    },
+    {
+      "point": "Q3 revenue expected to be impacted by seasonal furloughs.",
+      "evidence": "Q3 for us will remain impacted by seasonal furloughs.",
+      "page": 4
+    },
+    {
+      "point": "Previous customer impact in BFSI Europe where work was moved to a captive facility.",
+      "evidence": "a specific customer in BFSI Europe had earlier decided to move part of the work to their captive, which impacted our revenue.",
+      "page": 7
+    },
+    {
+      "point": "Deflationary pressures continue in the industry alongside client focus on cost optimization and vendor consolidation.",
+      "evidence": "cost optimization and vendor consolidation continue to be other drivers for our clients.",
+      "page": 9
+    },
+    {
+      "point": "Healthcare sector in the US is impacted by policy changes, with membership growth slowing and margins under pressure leading to tightened discretionary spend.",
+      "evidence": "As far as health as a sector, especially in the US, it is impacted by policy changes, and large US payers... membership growth is slowing down, and their margins are remaining continues to remain under pressure.",
+      "page": 11
+    },
+    {
+      "point": "Impact on healthcare vertical due to policy-related changes to some US payers and drop in health exchange enrollments.",
+      "evidence": "we did have an impact because of some of the policy-related changes that happened to some of the payer US payers.",
+      "page": 12
+    },
+    {
+      "point": "Q3 seasonality includes lower working days and furloughs.",
+      "evidence": "they come every quarter three for us, and that's the seasonality that plays out, both in terms of lower number of working days and the furlough.",
+      "page": 13
+    }
+  ],
+  "strategic_initiatives": [
+    {
+      "point": "Scaling agentic AI across enterprises, engineering value chain investments in custom silicon, design-to-manufacture, and physical AI.",
+      "evidence": "Clients are focused on cost optimization, legacy modernization, and scaling agentic AI across their enterprise. Investments in custom silicon, design-to-manufacture, and physical AI are creating opportunities across the engineering value chain.",
+      "page": 2
+    },
+    {
+      "point": "Leveraging a consulting-led strategy to originate larger transformation and AI-powered deals.",
+      "evidence": "This win, among others, including a large deal in Energy last quarter, reflects growing impact of our consulting-led strategy in originating larger opportunities.",
+      "page": 3
+    },
+    {
+      "point": "Launched AI native unit in April to help clients transition from traditional delivery models to AI native enterprises, deploying over 2,000 engineers.",
+      "evidence": "In April, if you recollect, we launched our AI native unit to help clients transition from traditional delivery models to AI native enterprises... With over 2,000 engineers, including FDEs",
+      "page": 4
+    },
+    {
+      "point": "Accelerated investments in AI services and solutions across five emerging AI growth themes: AI data centers, AI foundry services, physical AI, AI devices, and design-to-manufacturing.",
+      "evidence": "accelerated investments in AI services and solutions across five emerging AI growth themes: AI data centers, AI foundry services, physical AI, AI devices, and design-to-manufacturing.",
+      "page": 2
+    },
+    {
+      "point": "Pursuing both organic and inorganic growth strategies, targeting consulting-led and AI-powered opportunities within priority sectors and target markets.",
+      "evidence": "As far as the inorganic play is concerned, we look for opportunities which can enhance our strategy, which is consulting-led and AI-powered, within the sectors -- our priority sectors and the markets that we go after.",
+      "page": 6
+    },
+    {
+      "point": "Acquisition of Mindsprint done in the context of a deal with Olam to acquire useful capabilities for Wipro overall.",
+      "evidence": "Mindsprint. It was actually an acquisition that we did in the context of a deal because we found the capabilities to be something that could add value to Wipro at an overall basis as well.",
+      "page": 7
+    },
+    {
+      "point": "Continued investment in the AI-Native Unit and in clients and business as needed.",
+      "evidence": "One is, of course, in terms of you know, the AI-Native Unit that we've called out, that will be a place where we will continue to invest.",
+      "page": 9
+    },
+    {
+      "point": "Focus on physical AI and autonomous business aspects, helping bring AI into machines and real-world operations for productivity, safety, and responsiveness.",
+      "evidence": "that's why I called out physical AI, and autonomous business aspects, because we are helping bring AI into machines and physical operations",
+      "page": 9
+    },
+    {
+      "point": "Building end-to-end platform-based services combining ACA, Medicare, and Medicaid under a single platform to serve healthcare clients.",
+      "evidence": "we have built our end-to-end platform-based services, which again obviously resonating well with our customers, and this is a major differentiator, because we are able to bring in ACA, Medicare, and Medicaid together in a under a single platform.",
+      "page": 11
+    },
+    {
+      "point": "Proactively creating newer deals and targeting first-time outsourcers considering outsourcing due to cost pressures.",
+      "evidence": "The idea here is to look at proactively creating some of the new -- newer deals, and first-time outsourcers were also considering taking the especially because of the cost pressures",
+      "page": 12
+    },
+    {
+      "point": "Driving productivity from AI projects affecting headcount.",
+      "evidence": "We're also driving productivity from AI projects. So that is also coming",
+      "page": 13
+    },
+    {
+      "point": "Executing the Wipro Intelligence Stack across Build AI (WEGA platform for SDLC), Run AI (WINGS platform for productivity), and Reimagine AI (AI consulting, new AI services, and AI-Native Unit for industry platforms).",
+      "evidence": "Second, we called out Wipro Intelligence Stack as from an execution perspective. There, we had three categories. Build AI... Run AI... And then, we called out Reimagine AI.",
+      "page": 14
+    }
+  ],
+  "management_sentiment": {
+    "overall": "positive",
+    "confidence": 0.85,
+    "tone_score": null,
+    "rationale": "Management expresses resilience and optimism regarding robust pipelines and strategic AI traction, despite acknowledging macro headwinds and seasonal furlough impacts."
+  },
+  "missing_fields": [],
+  "grounding": {
+    "points_checked": 118,
+    "points_dropped": 1,
+    "numeric_checks_failed": 1,
+    "forward_look_checks_failed": 0,
+    "verdict": "warning",
+    "notes": [
+      "page corrected to 3 for a tldr item",
+      "page corrected to 3 for a tldr item",
+      "page corrected to 4 for a tldr item",
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 3 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 4 for a key_developments item",
+      "page corrected to 2 for a key_developments item",
+      "page corrected to 7 for a key_developments item",
+      "page corrected to 4 for a management_commentary item",
+      "page corrected to 2 for a management_commentary item",
+      "page corrected to 6 for a management_commentary item",
+      "page corrected to 4 for a management_commentary item",
+      "page corrected to 3 for a financial_performance item",
+      "page corrected to 3 for a financial_performance item",
+      "page corrected to 5 for a financial_performance item",
+      "page corrected to 5 for a financial_performance item",
+      "page corrected to 5 for a financial_performance item",
+      "page corrected to 5 for a financial_performance item",
+      "page corrected to 3 for a revenue_profitability item",
+      "page corrected to 3 for a segment_performance item",
+      "page corrected to 3 for a segment_performance item",
+      "page corrected to 3 for a segment_performance item",
+      "page corrected to 3 for a segment_performance item",
+      "page corrected to 5 for a segment_performance item",
+      "page corrected to 5 for a guidance item",
+      "page corrected to 3 for a management_outlook item",
+      "page corrected to 6 for a management_outlook item",
+      "page corrected to 5 for a key_metrics item",
+      "page corrected to 3 for a key_metrics item",
+      "dropped key_metric (numbers absent from document): Large Deals Signed=9",
+      "page corrected to 5 for metric Net income",
+      "page corrected to 5 for a key_metrics item",
+      "page corrected to 5 for metric Effective tax rate",
+      "page corrected to 5 for a key_metrics item",
+      "page corrected to 5 for a key_metrics item",
+      "page corrected to 3 for a risks item",
+      "page corrected to 2 for a risks item",
+      "page corrected to 4 for a risks item",
+      "page corrected to 4 for a risks item",
+      "page corrected to 3 for a strategic_initiatives item",
+      "page corrected to 4 for a strategic_initiatives item",
+      "page corrected to 2 for a strategic_initiatives item",
+      "page corrected to 7 for a strategic_initiatives item"
+    ]
+  },
+  "processing": {
+    "provider": "openai_compatible",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "2026-11-v1.2",
+    "chunks": 9,
+    "duration_s": 19.35,
+    "warnings": [
+      "digest for management_commentary capped from 23 to 12 items for TL;DR",
+      "digest for notable_qa capped from 14 to 10 items for TL;DR",
+      "digest for strategic_initiatives capped from 12 to 10 items for TL;DR",
+      "digest compacted cleanly to 25935 chars for final stage"
+    ]
+  }
+}

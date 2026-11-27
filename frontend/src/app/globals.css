@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #070b14;
+  --color-ink-900: #0b1220;
+  --color-ink-850: #101a2e;
+  --color-ink-800: #16223c;
+  --color-ink-700: #1f2f52;
+  --color-ink-600: #2c3f6b;
+  --color-mist-400: #8ea0c4;
+  --color-mist-300: #b6c3dd;
+  --color-mist-200: #d7e0f2;
+  --color-accent-500: #10b981;
+  --color-accent-400: #34d399;
+  --color-accent-600: #059669;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html,
+body {
+  background: var(--color-ink-950);
+  color: var(--color-mist-200);
+}
+
+* {
+  scrollbar-color: var(--color-ink-700) transparent;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-ink-700);
+  background: linear-gradient(180deg, var(--color-ink-850), var(--color-ink-900));
+}
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-ink-800);
+}
+.shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.06),
+    transparent
+  );
+  animation: shimmer 1.6s infinite;
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
